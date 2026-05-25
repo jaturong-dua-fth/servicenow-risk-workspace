@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent display_value="Record Default">deeda07f0e688b108028aa0df93c2fce</macroponent>
+        <macroponent_config>{}</macroponent_config>
+        <screen/>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 04:48:00</sys_created_on>
+        <sys_id>5592c3143b380350bc1ccdd643e45ac0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_5592c3143b380350bc1ccdd643e45ac0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 04:48:00</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

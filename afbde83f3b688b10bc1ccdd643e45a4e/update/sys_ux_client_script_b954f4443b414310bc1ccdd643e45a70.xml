@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Record Default copy">b396f5b33b24cb10bc1ccdd643e45a20</macroponent>
+        <name>stylized_text_17/text</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+
+    return (
+        api.data.look_up_u_risk_event.result.u_feedback_channel.displayValue ||
+        '-'
+    );
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 10:32:51</sys_created_on>
+        <sys_id>b954f4443b414310bc1ccdd643e45a70</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>stylized_text_17/text</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_ux_client_script_b954f4443b414310bc1ccdd643e45a70</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 10:32:51</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+</record_update>

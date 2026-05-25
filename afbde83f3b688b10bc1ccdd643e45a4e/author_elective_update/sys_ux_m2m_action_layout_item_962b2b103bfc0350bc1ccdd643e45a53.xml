@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_m2m_action_layout_item">
+    <sys_ux_m2m_action_layout_item action="DELETE">
+        <active>true</active>
+        <animate_icon>false</animate_icon>
+        <display_type>1</display_type>
+        <icon/>
+        <order>100</order>
+        <sys_class_name>sys_ux_m2m_action_layout_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 07:45:18</sys_created_on>
+        <sys_id>962b2b103bfc0350bc1ccdd643e45a53</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_ux_m2m_action_layout_item_962b2b103bfc0350bc1ccdd643e45a53</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 07:45:18</sys_updated_on>
+        <table/>
+        <ux_form_action_layout display_value="">effaefdc3bbc0350bc1ccdd643e45a7e</ux_form_action_layout>
+        <ux_form_action_layout_item display_value="Compose Email">04dd22af93b9121004e40b27648918dd</ux_form_action_layout_item>
+        <variant>secondary</variant>
+    </sys_ux_m2m_action_layout_item>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sys_ux_m2m_action_layout_item_962b2b103bfc0350bc1ccdd643e45a53</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_m2m_action_layout_item"><sys_ux_m2m_action_layout_item action="INSERT_OR_UPDATE"><active>true</active><animate_icon>false</animate_icon><display_type>1</display_type><icon/><order>100</order><sys_class_name>sys_ux_m2m_action_layout_item</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-08 07:45:18</sys_created_on><sys_id>962b2b103bfc0350bc1ccdd643e45a53</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package><sys_policy/><sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope><sys_update_name>sys_ux_m2m_action_layout_item_962b2b103bfc0350bc1ccdd643e45a53</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-08 07:45:18</sys_updated_on><table/><ux_form_action_layout display_value="">effaefdc3bbc0350bc1ccdd643e45a7e</ux_form_action_layout><ux_form_action_layout_item display_value="Compose Email">04dd22af93b9121004e40b27648918dd</ux_form_action_layout_item><variant>secondary</variant></sys_ux_m2m_action_layout_item></record_update>]]></payload>
+        <payload_hash>-424595973</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 07:45:18</sys_created_on>
+        <sys_id>962b2b103bfc0350bc1ccdd643e45a57</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e068c4db40000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 07:45:18</sys_updated_on>
+        <type>Sys Ux M2m Action Layout Item</type>
+        <update_guid>562b2b1002fc03506d9fc2ee11498a56</update_guid>
+        <update_guid_history>562b2b1002fc03506d9fc2ee11498a56:-424595973</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:01:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_m2m_action_layout_item">sys_ux_m2m_action_layout_item</sys_db_object>
+        <sys_id>106f09c3ed1448a0ad1a0e759da5e510</sys_id>
+        <sys_metadata>962b2b103bfc0350bc1ccdd643e45a53</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sys_ux_m2m_action_layout_item_962b2b103bfc0350bc1ccdd643e45a53</sys_update_name>
+        <sys_update_version display_value="sys_ux_m2m_action_layout_item_962b2b103bfc0350bc1ccdd643e45a53">962b2b103bfc0350bc1ccdd643e45a57</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 09:01:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

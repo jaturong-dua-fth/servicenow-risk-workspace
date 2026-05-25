@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Overview" section_id="eef6597f3bec8b10bc1ccdd643e45adb" sys_domain="global" table="x_1896436_risk_w_0_risk_event" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sys_mod_count</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-06 08:14:42</sys_created_on>
+            <sys_id>2dbed9bf3b20cb10bc1ccdd643e45a77</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Overview" display_value="Overview" name="x_1896436_risk_w_0_risk_event" sys_domain="global" view="Default view">eef6597f3bec8b10bc1ccdd643e45adb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-06 08:14:42</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>document_id.document_id</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-06 08:14:42</sys_created_on>
+            <sys_id>a9bed9bf3b20cb10bc1ccdd643e45a78</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Overview" display_value="Overview" name="x_1896436_risk_w_0_risk_event" sys_domain="global" view="Default view">eef6597f3bec8b10bc1ccdd643e45adb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-06 08:14:42</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>risks.active</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-06 08:14:42</sys_created_on>
+            <sys_id>29bed9bf3b20cb10bc1ccdd643e45a79</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Overview" display_value="Overview" name="x_1896436_risk_w_0_risk_event" sys_domain="global" view="Default view">eef6597f3bec8b10bc1ccdd643e45adb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-06 08:14:42</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Overview</caption>
+            <header>false</header>
+            <name>x_1896436_risk_w_0_risk_event</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-06 07:40:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>eef6597f3bec8b10bc1ccdd643e45adb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1896436_risk_w_0_risk_event</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+            <sys_update_name>sys_ui_section_eef6597f3bec8b10bc1ccdd643e45adb</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-06 07:40:54</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sys_ui_section_eef6597f3bec8b10bc1ccdd643e45adb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Overview" section_id="eef6597f3bec8b10bc1ccdd643e45adb" sys_domain="global" table="x_1896436_risk_w_0_risk_event" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>sys_mod_count</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-06 08:14:42</sys_created_on><sys_id>2dbed9bf3b20cb10bc1ccdd643e45a77</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Overview" display_value="Overview" name="x_1896436_risk_w_0_risk_event" sys_domain="global" view="Default view">eef6597f3bec8b10bc1ccdd643e45adb</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-06 08:14:42</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>document_id.document_id</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-06 08:14:42</sys_created_on><sys_id>a9bed9bf3b20cb10bc1ccdd643e45a78</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Overview" display_value="Overview" name="x_1896436_risk_w_0_risk_event" sys_domain="global" view="Default view">eef6597f3bec8b10bc1ccdd643e45adb</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-06 08:14:42</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>risks.active</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-06 08:14:42</sys_created_on><sys_id>29bed9bf3b20cb10bc1ccdd643e45a79</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Overview" display_value="Overview" name="x_1896436_risk_w_0_risk_event" sys_domain="global" view="Default view">eef6597f3bec8b10bc1ccdd643e45adb</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-06 08:14:42</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Overview</caption><header>false</header><name>x_1896436_risk_w_0_risk_event</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-06 07:40:54</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>eef6597f3bec8b10bc1ccdd643e45adb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1896436_risk_w_0_risk_event</sys_name><sys_overrides/><sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package><sys_policy/><sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope><sys_update_name>sys_ui_section_eef6597f3bec8b10bc1ccdd643e45adb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-06 07:40:54</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>248073404</payload_hash>
+        <record_name>Risk Event</record_name>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-06 08:14:42</sys_created_on>
+        <sys_id>e9bed9bf3b20cb10bc1ccdd643e45a7d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19dfc5a7ff20000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-06 08:14:42</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>e9bed9bf3920cb106d21031f6f88307c</update_guid>
+        <update_guid_history>e9bed9bf3920cb106d21031f6f88307c:248073404,6ef6997f11ec8b106cd15181fc14ad7e:-376407207</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 10:35:03</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>96556ea94e3746f19cecb1f930948381</sys_id>
+        <sys_metadata>eef6597f3bec8b10bc1ccdd643e45adb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Overview</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent display_value="">ddc381733b6c8b10bc1ccdd643e45a8b</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sys_ui_section_eef6597f3bec8b10bc1ccdd643e45adb</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_eef6597f3bec8b10bc1ccdd643e45adb">e9bed9bf3b20cb10bc1ccdd643e45a7d</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 10:35:03</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

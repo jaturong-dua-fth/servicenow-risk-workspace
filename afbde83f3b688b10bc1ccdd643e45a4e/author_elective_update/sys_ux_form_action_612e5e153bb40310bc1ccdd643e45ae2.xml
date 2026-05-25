@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_form_action">
+    <sys_ux_form_action action="DELETE">
+        <action_type>ui_action</action_type>
+        <active>true</active>
+        <declarative_action/>
+        <description/>
+        <name>Approve</name>
+        <specificity>10</specificity>
+        <sys_class_name>sys_ux_form_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 04:42:46</sys_created_on>
+        <sys_id>612e5e153bb40310bc1ccdd643e45ae2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Approve</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_ux_form_action_612e5e153bb40310bc1ccdd643e45ae2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 04:42:46</sys_updated_on>
+        <table>sysapproval_approver</table>
+        <ui_action/>
+    </sys_ux_form_action>
+    <sys_translated_text action="DELETE" query="documentkey=612e5e153bb40310bc1ccdd643e45ae2"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sys_ux_form_action_612e5e153bb40310bc1ccdd643e45ae2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_form_action"><sys_ux_form_action action="INSERT_OR_UPDATE"><action_type>ui_action</action_type><active>true</active><declarative_action/><description/><name>Approve</name><specificity>10</specificity><sys_class_name>sys_ux_form_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-11 04:42:46</sys_created_on><sys_id>612e5e153bb40310bc1ccdd643e45ae2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Approve</sys_name><sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package><sys_policy/><sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope><sys_update_name>sys_ux_form_action_612e5e153bb40310bc1ccdd643e45ae2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-11 04:42:46</sys_updated_on><table>sysapproval_approver</table><ui_action/></sys_ux_form_action><sys_translated_text action="delete_multiple" query="documentkey=612e5e153bb40310bc1ccdd643e45ae2"/></record_update>]]></payload>
+        <payload_hash>-422121393</payload_hash>
+        <record_name>Approve</record_name>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 06:39:01</sys_created_on>
+        <sys_id>68c8b21d3bb80310bc1ccdd643e45a27</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e15c2aff00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 06:39:01</sys_updated_on>
+        <type>UX Form Actions</type>
+        <update_guid>ed2e5e1555b40310d0e51bcb95604ae4</update_guid>
+        <update_guid_history>ed2e5e1555b40310d0e51bcb95604ae4:-1641749505,ed2e5e1555b40310d0e51bcb95604ae4:-1641749505</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 03:58:48</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_form_action">sys_ux_form_action</sys_db_object>
+        <sys_id>02bbfbaa480c4388803234a8e79e5e10</sys_id>
+        <sys_metadata>612e5e153bb40310bc1ccdd643e45ae2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Approve</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sys_ux_form_action_612e5e153bb40310bc1ccdd643e45ae2</sys_update_name>
+        <sys_update_version display_value="sys_ux_form_action_612e5e153bb40310bc1ccdd643e45ae2">68c8b21d3bb80310bc1ccdd643e45a27</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 03:58:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

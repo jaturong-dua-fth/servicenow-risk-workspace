@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="m2m_sp_ng_pro_sp_widget">
+    <m2m_sp_ng_pro_sp_widget action="DELETE">
+        <sp_angular_provider display_value="addUibTabAccessibility">ba2c64e253022010bcd5ddeeff7b12b4</sp_angular_provider>
+        <sp_widget display_value="Copy of My Requests">4bfbe0d83bc1c310bc1ccdd643e45a25</sp_widget>
+        <sys_class_name>m2m_sp_ng_pro_sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-20 04:05:45</sys_created_on>
+        <sys_id>d7fb64d83bc1c310bc1ccdd643e45a5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>addUibTabAccessibility.Copy of My Requests</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>m2m_sp_ng_pro_sp_widget_d7fb64d83bc1c310bc1ccdd643e45a5d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-20 04:05:45</sys_updated_on>
+    </m2m_sp_ng_pro_sp_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>m2m_sp_ng_pro_sp_widget_d7fb64d83bc1c310bc1ccdd643e45a5d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="m2m_sp_ng_pro_sp_widget"><m2m_sp_ng_pro_sp_widget action="INSERT_OR_UPDATE"><sp_angular_provider display_value="addUibTabAccessibility">ba2c64e253022010bcd5ddeeff7b12b4</sp_angular_provider><sp_widget display_value="Copy of My Requests">4bfbe0d83bc1c310bc1ccdd643e45a25</sp_widget><sys_class_name>m2m_sp_ng_pro_sp_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-20 04:05:45</sys_created_on><sys_id>d7fb64d83bc1c310bc1ccdd643e45a5d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>addUibTabAccessibility.Copy of My Requests</sys_name><sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package><sys_policy/><sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope><sys_update_name>m2m_sp_ng_pro_sp_widget_d7fb64d83bc1c310bc1ccdd643e45a5d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-20 04:05:45</sys_updated_on></m2m_sp_ng_pro_sp_widget></record_update>]]></payload>
+        <payload_hash>-291805887</payload_hash>
+        <record_name>addUibTabAccessibility.Copy of My Requests</record_name>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-20 04:05:46</sys_created_on>
+        <sys_id>e3fb64d83bc1c310bc1ccdd643e45a62</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e438fa0a00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-20 04:05:46</sys_updated_on>
+        <type>Angular Providers</type>
+        <update_guid>a3fb64d8c4c1c31063cdc25453d27561</update_guid>
+        <update_guid_history>a3fb64d8c4c1c31063cdc25453d27561:-291805887</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="addUibTabAccessibility.Copy of My Requests">adf078943b05c310bc1ccdd643e45a09</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-20 04:27:28</sys_created_on>
+        <sys_db_object display_value="" name="m2m_sp_ng_pro_sp_widget">m2m_sp_ng_pro_sp_widget</sys_db_object>
+        <sys_id>07ad103cbd8c4e8b8048d7e40ff70ec1</sys_id>
+        <sys_metadata>d7fb64d83bc1c310bc1ccdd643e45a5d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>addUibTabAccessibility.Copy of My Requests</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>m2m_sp_ng_pro_sp_widget_d7fb64d83bc1c310bc1ccdd643e45a5d</sys_update_name>
+        <sys_update_version display_value="m2m_sp_ng_pro_sp_widget_d7fb64d83bc1c310bc1ccdd643e45a5d">e3fb64d83bc1c310bc1ccdd643e45a62</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-20 04:27:28</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

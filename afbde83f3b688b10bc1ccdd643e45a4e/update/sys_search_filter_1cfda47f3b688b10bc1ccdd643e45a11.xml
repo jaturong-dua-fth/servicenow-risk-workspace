@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="Task">c2de04b33b648b10bc1ccdd643e45a33</ais_search_source>
+        <label>Task</label>
+        <name>Task</name>
+        <order>100</order>
+        <search_context_config display_value="Risk Workspace AI Search Configuration">deeda07fa9688b10f719ef87077e01d5</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-06 04:41:38</sys_created_on>
+        <sys_id>1cfda47f3b688b10bc1ccdd643e45a11</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Task</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_search_filter_1cfda47f3b688b10bc1ccdd643e45a11</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-06 04:41:38</sys_updated_on>
+    </sys_search_filter>
+</record_update>

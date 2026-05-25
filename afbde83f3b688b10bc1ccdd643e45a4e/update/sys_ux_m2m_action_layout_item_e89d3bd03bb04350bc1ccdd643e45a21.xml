@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_m2m_action_layout_item">
+    <sys_ux_m2m_action_layout_item action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <animate_icon>false</animate_icon>
+        <display_type>0</display_type>
+        <icon/>
+        <order>100</order>
+        <sys_class_name>sys_ux_m2m_action_layout_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:05:44</sys_created_on>
+        <sys_id>e89d3bd03bb04350bc1ccdd643e45a21</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_ux_m2m_action_layout_item_e89d3bd03bb04350bc1ccdd643e45a21</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 09:05:44</sys_updated_on>
+        <table/>
+        <ux_form_action_layout display_value="Reject">836d73903bb04350bc1ccdd643e45a79</ux_form_action_layout>
+        <ux_form_action_layout_item display_value="Save">0cdd22af93b9121004e40b27648918e4</ux_form_action_layout_item>
+        <variant>secondary</variant>
+    </sys_ux_m2m_action_layout_item>
+</record_update>

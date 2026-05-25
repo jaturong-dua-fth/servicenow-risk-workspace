@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>User_form</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-21 04:02:11</sys_created_on>
+        <sys_id>70c4312c3b8d4710bc1ccdd643e45a76</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>User form</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_ui_view_70c4312c3b8d4710bc1ccdd643e45a76</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-21 04:02:11</sys_updated_on>
+        <title>User form</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

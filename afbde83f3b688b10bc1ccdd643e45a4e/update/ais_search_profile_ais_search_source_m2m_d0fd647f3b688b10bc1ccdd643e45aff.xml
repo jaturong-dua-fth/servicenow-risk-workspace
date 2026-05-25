@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>false</exclude_in_regular_search>
+        <profile display_value="risk-custom-workspace Search Profile">16eda07fa0688b10abb43e645b3140df</profile>
+        <search_source display_value="Task">c2de04b33b648b10bc1ccdd643e45a33</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-06 04:41:38</sys_created_on>
+        <sys_id>d0fd647f3b688b10bc1ccdd643e45aff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>risk-custom-workspace Search Profile.Task</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_d0fd647f3b688b10bc1ccdd643e45aff</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-06 04:41:38</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+</record_update>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_workspace_declarative_action_exclusion">
+    <sys_workspace_declarative_action_exclusion action="DELETE">
+        <action_assignment display_value="test">1cb12b9d3bb04310bc1ccdd643e45a1d</action_assignment>
+        <exclude_all_child_tables>false</exclude_all_child_tables>
+        <exclude_self>false</exclude_self>
+        <sys_class_name>sys_workspace_declarative_action_exclusion</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 09:41:47</sys_created_on>
+        <sys_id>f162af513bf04310bc1ccdd643e45a42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_workspace_declarative_action_exclusion_f162af513bf04310bc1ccdd643e45a42</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 09:41:47</sys_updated_on>
+        <table/>
+        <view display_value="Approval" name="approval">0cebef090a0006d40188d968934d3e9a</view>
+    </sys_workspace_declarative_action_exclusion>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sys_workspace_declarative_action_exclusion_f162af513bf04310bc1ccdd643e45a42</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_workspace_declarative_action_exclusion"><sys_workspace_declarative_action_exclusion action="INSERT_OR_UPDATE"><action_assignment display_value="test">1cb12b9d3bb04310bc1ccdd643e45a1d</action_assignment><exclude_all_child_tables>false</exclude_all_child_tables><exclude_self>false</exclude_self><sys_class_name>sys_workspace_declarative_action_exclusion</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-11 09:41:47</sys_created_on><sys_id>f162af513bf04310bc1ccdd643e45a42</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package><sys_policy/><sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope><sys_update_name>sys_workspace_declarative_action_exclusion_f162af513bf04310bc1ccdd643e45a42</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-11 09:41:47</sys_updated_on><table/><view display_value="Approval" name="approval">0cebef090a0006d40188d968934d3e9a</view></sys_workspace_declarative_action_exclusion></record_update>]]></payload>
+        <payload_hash>-1102242628</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 09:41:47</sys_created_on>
+        <sys_id>359267913bf04310bc1ccdd643e45ab5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e166a05cd0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 09:41:47</sys_updated_on>
+        <type>Action Exclusion</type>
+        <update_guid>f19267915bf04310bc9ec817caf10ab4</update_guid>
+        <update_guid_history>f19267915bf04310bc9ec817caf10ab4:-1102242628</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 09:42:20</sys_created_on>
+        <sys_db_object display_value="" name="sys_workspace_declarative_action_exclusion">sys_workspace_declarative_action_exclusion</sys_db_object>
+        <sys_id>254d8c80b7d845e084523384349da400</sys_id>
+        <sys_metadata>f162af513bf04310bc1ccdd643e45a42</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sys_workspace_declarative_action_exclusion_f162af513bf04310bc1ccdd643e45a42</sys_update_name>
+        <sys_update_version display_value="sys_workspace_declarative_action_exclusion_f162af513bf04310bc1ccdd643e45a42">359267913bf04310bc1ccdd643e45ab5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 09:42:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_declarative_action_assignment">
+    <sys_declarative_action_assignment action="DELETE">
+        <action/>
+        <action_attributes/>
+        <action_name>request_more_information</action_name>
+        <action_payload/>
+        <action_type>type</action_type>
+        <active>true</active>
+        <animate_icon>false</animate_icon>
+        <button_position>right</button_position>
+        <button_type>primary</button_type>
+        <client_action/>
+        <client_conditions/>
+        <client_conditions_on_fields/>
+        <client_script><![CDATA[function onClick() { }]]></client_script>
+        <confirmation_message/>
+        <confirmation_required>false</confirmation_required>
+        <create_access>false</create_access>
+        <declarative_action_render_mode/>
+        <declarative_action_type>server_script</declarative_action_type>
+        <delete_access>false</delete_access>
+        <dependency/>
+        <description>For Risk Workspace</description>
+        <design_icon/>
+        <dynamic_record_condition/>
+        <dynamic_script_condition/>
+        <enable_dynamic_evaluation>false</enable_dynamic_evaluation>
+        <enable_for_all_experiences>true</enable_for_all_experiences>
+        <enabled>true</enabled>
+        <experience_restricted>false</experience_restricted>
+        <field_name/>
+        <field_type>glide_date</field_type>
+        <form_fields_required>false</form_fields_required>
+        <form_position>action_bar</form_position>
+        <group/>
+        <group_by>false</group_by>
+        <icon/>
+        <interaction/>
+        <interaction_input_map/>
+        <label>Request more information</label>
+        <model display_value="Form">360935e9534723003eddddeeff7b127d</model>
+        <model_conditions/>
+        <model_field_required/>
+        <order>-200</order>
+        <payload_map/>
+        <read_access>true</read_access>
+        <record_conditions/>
+        <record_selection_required>false</record_selection_required>
+        <required_roles/>
+        <required_translations/>
+        <required_user_role_names>snc_internal</required_user_role_names>
+        <requires_value>false</requires_value>
+        <script_condition/>
+        <scripted_client_condition/>
+        <server_script/>
+        <specificity>21</specificity>
+        <sys_class_name>sys_declarative_action_assignment</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 08:20:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>17233b943b304350bc1ccdd643e45ace</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>request_more_information</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_declarative_action_assignment_17233b943b304350bc1ccdd643e45ace</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 09:25:34</sys_updated_on>
+        <table>x_1896436_risk_w_0_u_risk_event</table>
+        <tooltip/>
+        <ui_component/>
+        <view/>
+        <workspace/>
+        <write_access>false</write_access>
+    </sys_declarative_action_assignment>
+    <sys_translated_text action="DELETE" query="documentkey=17233b943b304350bc1ccdd643e45ace"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sys_declarative_action_assignment_17233b943b304350bc1ccdd643e45ace</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_declarative_action_assignment"&gt;&lt;sys_declarative_action_assignment action="INSERT_OR_UPDATE"&gt;&lt;action/&gt;&lt;action_attributes/&gt;&lt;action_name&gt;request_more_information&lt;/action_name&gt;&lt;action_payload/&gt;&lt;action_type&gt;type&lt;/action_type&gt;&lt;active&gt;true&lt;/active&gt;&lt;animate_icon&gt;false&lt;/animate_icon&gt;&lt;button_position&gt;right&lt;/button_position&gt;&lt;button_type&gt;primary&lt;/button_type&gt;&lt;client_action/&gt;&lt;client_conditions/&gt;&lt;client_conditions_on_fields/&gt;&lt;client_script&gt;&lt;![CDATA[function onClick() { }]]&gt;&lt;/client_script&gt;&lt;confirmation_message/&gt;&lt;confirmation_required&gt;false&lt;/confirmation_required&gt;&lt;create_access&gt;false&lt;/create_access&gt;&lt;declarative_action_render_mode/&gt;&lt;declarative_action_type&gt;server_script&lt;/declarative_action_type&gt;&lt;delete_access&gt;false&lt;/delete_access&gt;&lt;dependency/&gt;&lt;description&gt;For Risk Workspace&lt;/description&gt;&lt;design_icon/&gt;&lt;dynamic_record_condition/&gt;&lt;dynamic_script_condition/&gt;&lt;enable_dynamic_evaluation&gt;false&lt;/enable_dynamic_evaluation&gt;&lt;enable_for_all_experiences&gt;true&lt;/enable_for_all_experiences&gt;&lt;enabled&gt;true&lt;/enabled&gt;&lt;experience_restricted&gt;false&lt;/experience_restricted&gt;&lt;field_name/&gt;&lt;field_type&gt;glide_date&lt;/field_type&gt;&lt;form_fields_required&gt;false&lt;/form_fields_required&gt;&lt;form_position&gt;action_bar&lt;/form_position&gt;&lt;group/&gt;&lt;group_by&gt;false&lt;/group_by&gt;&lt;icon/&gt;&lt;interaction/&gt;&lt;interaction_input_map/&gt;&lt;label&gt;Request more information&lt;/label&gt;&lt;model display_value="Form"&gt;360935e9534723003eddddeeff7b127d&lt;/model&gt;&lt;model_conditions/&gt;&lt;model_field_required/&gt;&lt;order&gt;-200&lt;/order&gt;&lt;payload_map/&gt;&lt;read_access&gt;true&lt;/read_access&gt;&lt;record_conditions/&gt;&lt;record_selection_required&gt;false&lt;/record_selection_required&gt;&lt;required_roles/&gt;&lt;required_translations/&gt;&lt;required_user_role_names&gt;snc_internal&lt;/required_user_role_names&gt;&lt;requires_value&gt;false&lt;/requires_value&gt;&lt;script_condition/&gt;&lt;scripted_client_condition/&gt;&lt;server_script/&gt;&lt;specificity&gt;21&lt;/specificity&gt;&lt;sys_class_name&gt;sys_declarative_action_assignment&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-08 08:20:59&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;17233b943b304350bc1ccdd643e45ace&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;request_more_information&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0"&gt;afbde83f3b688b10bc1ccdd643e45a4e&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Risk Workspace"&gt;afbde83f3b688b10bc1ccdd643e45a4e&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_declarative_action_assignment_17233b943b304350bc1ccdd643e45ace&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-08 09:25:34&lt;/sys_updated_on&gt;&lt;table&gt;x_1896436_risk_w_0_u_risk_event&lt;/table&gt;&lt;tooltip/&gt;&lt;ui_component/&gt;&lt;view/&gt;&lt;workspace/&gt;&lt;write_access&gt;false&lt;/write_access&gt;&lt;/sys_declarative_action_assignment&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=17233b943b304350bc1ccdd643e45ace"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>2136490302</payload_hash>
+        <record_name>request_more_information</record_name>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:25:34</sys_created_on>
+        <sys_id>d312ccec3bb04350bc1ccdd643e45aa5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e06e81a310000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 09:25:34</sys_updated_on>
+        <type>Action Assignment</type>
+        <update_guid>8312ccece4b04350f4adfcec206ce0a4</update_guid>
+        <update_guid_history>8312ccece4b04350f4adfcec206ce0a4:2136490302,9f7b3b5c4670435034f47c5b7fb11a75:2043963481,ab67b3d022704350d6a036f38e445f41:-839982760,7db3b7580c3043503a2587dab4313750:-517181299,b183bf186e3043508799480cf69d9931:-1763292801,8553f718f7304350d94157eae2523820:-365246296</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:36:19</sys_created_on>
+        <sys_db_object display_value="" name="sys_declarative_action_assignment">sys_declarative_action_assignment</sys_db_object>
+        <sys_id>32de75d0d51d4f74b0a0d46249ec9a10</sys_id>
+        <sys_metadata>17233b943b304350bc1ccdd643e45ace</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>request_more_information</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sys_declarative_action_assignment_17233b943b304350bc1ccdd643e45ace</sys_update_name>
+        <sys_update_version display_value="sys_declarative_action_assignment_17233b943b304350bc1ccdd643e45ace">d312ccec3bb04350bc1ccdd643e45aa5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 09:36:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

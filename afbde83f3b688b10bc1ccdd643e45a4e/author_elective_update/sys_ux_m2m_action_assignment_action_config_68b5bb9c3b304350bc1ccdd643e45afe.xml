@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_m2m_action_assignment_action_config">
+    <sys_ux_m2m_action_assignment_action_config action="DELETE">
+        <action_assignment display_value="request_more_information">17233b943b304350bc1ccdd643e45ace</action_assignment>
+        <action_configuration display_value="navigation_payload">53a5bb9c3b304350bc1ccdd643e45a79</action_configuration>
+        <sys_class_name>sys_ux_m2m_action_assignment_action_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 08:31:19</sys_created_on>
+        <sys_id>68b5bb9c3b304350bc1ccdd643e45afe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_ux_m2m_action_assignment_action_config_68b5bb9c3b304350bc1ccdd643e45afe</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 08:31:19</sys_updated_on>
+    </sys_ux_m2m_action_assignment_action_config>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sys_ux_m2m_action_assignment_action_config_68b5bb9c3b304350bc1ccdd643e45afe</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_m2m_action_assignment_action_config"><sys_ux_m2m_action_assignment_action_config action="INSERT_OR_UPDATE"><action_assignment display_value="request_more_information">17233b943b304350bc1ccdd643e45ace</action_assignment><action_configuration display_value="navigation_payload">53a5bb9c3b304350bc1ccdd643e45a79</action_configuration><sys_class_name>sys_ux_m2m_action_assignment_action_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-08 08:31:19</sys_created_on><sys_id>68b5bb9c3b304350bc1ccdd643e45afe</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package><sys_policy/><sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope><sys_update_name>sys_ux_m2m_action_assignment_action_config_68b5bb9c3b304350bc1ccdd643e45afe</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-08 08:31:19</sys_updated_on></sys_ux_m2m_action_assignment_action_config></record_update>]]></payload>
+        <payload_hash>1359585800</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 08:31:19</sys_created_on>
+        <sys_id>24b5fb9c3b304350bc1ccdd643e45a02</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e06b66e9e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 08:31:19</sys_updated_on>
+        <type>M2m Action Assig Ux Action Config</type>
+        <update_guid>e0b5fb9c5b304350d3b6c4324cb62801</update_guid>
+        <update_guid_history>e0b5fb9c5b304350d3b6c4324cb62801:1359585800</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:36:19</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_m2m_action_assignment_action_config">sys_ux_m2m_action_assignment_action_config</sys_db_object>
+        <sys_id>0075fc777e644b088476a49d45e05d84</sys_id>
+        <sys_metadata>68b5bb9c3b304350bc1ccdd643e45afe</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sys_ux_m2m_action_assignment_action_config_68b5bb9c3b304350bc1ccdd643e45afe</sys_update_name>
+        <sys_update_version display_value="sys_ux_m2m_action_assignment_action_config_68b5bb9c3b304350bc1ccdd643e45afe">24b5fb9c3b304350bc1ccdd643e45a02</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 09:36:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

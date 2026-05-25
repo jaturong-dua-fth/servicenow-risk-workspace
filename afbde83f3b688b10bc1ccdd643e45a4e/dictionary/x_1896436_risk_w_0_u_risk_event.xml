@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f825bf1c3b304350bc1ccdd643e45a1f" extends="task" label="U Risk Event" max_length="40" name="x_1896436_risk_w_0_u_risk_event" type="collection">
+        <element choice="1" label="Risk Domain Level 2" max_length="40" name="u_risk_domain_level_2" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="กระบวนการคัดเลือกพนักงาน" sequence="3" value="employee_selection_process"/>
+                <element inactive_on_update="false" label="เวชระเบียน" sequence="0" value="medical_records"/>
+                <element inactive_on_update="false" label="การเคลื่อนย้าย" sequence="2" value="moving"/>
+                <element inactive_on_update="false" label="การนัดหมาย" sequence="1" value="appointments"/>
+                <element inactive_on_update="false" label="การบาดเจ็บจากการทำงาน" sequence="4" value="work_injuries"/>
+            </choice>
+        </element>
+        <element choice="3" label="ผลกระทบ" max_length="40" name="u_impact" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="สารน้ำ/ เลือดและส่วนประกอบของเลือด" sequence="1" value="impact_2"/>
+                <element inactive_on_update="false" label="สิ่งแวดล้อม" sequence="4" value="impact_5"/>
+                <element inactive_on_update="false" label="ชื่อเสียง/ ภาพลักษณ์" sequence="3" value="impact_4"/>
+                <element inactive_on_update="false" label="ค่าใช้จ่าย/ ค่าชดใช้" sequence="2" value="impact_3"/>
+                <element inactive_on_update="false" label="การรักษาพยาบาลยา" sequence="0" value="impact_1"/>
+            </choice>
+        </element>
+        <element choice="1" label="ระดับความรุนแรง" max_length="40" name="u_severity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="ระดับที่ 4 Major" sequence="3" value="severity_4"/>
+                <element inactive_on_update="false" label="ระดับที่ 1 Negligible / Insignificant" sequence="0" value="severity_1"/>
+                <element inactive_on_update="false" label="ระดับที่ 3 Moderate" sequence="2" value="severity_3"/>
+                <element inactive_on_update="false" label="ระดับที่ 2 Minor" sequence="1" value="severity_2"/>
+                <element inactive_on_update="false" label="ระดับที่ 5 Catastrophic" sequence="4" value="severity_5"/>
+            </choice>
+        </element>
+        <element choice="3" label="ประเภทเหตุการณ์" max_length="40" name="u_occurrence_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Occurrence" sequence="0" value="occurrence"/>
+                <element inactive_on_update="false" label="Customer Feedback" sequence="1" value="customer_feedback"/>
+            </choice>
+        </element>
+        <element label="Tasks" max_length="32" name="tasks" reference="x_1896436_risk_w_0_risk_task" type="reference"/>
+        <element choice="3" label="หน่วยงาน" max_length="255" name="u_department" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="คลินิกตรวจสุขภาพ" sequence="0" value="้health_check"/>
+                <element inactive_on_update="false" label="ศูนย์ตา" sequence="2" value="optic"/>
+                <element inactive_on_update="false" label="คลินิกผู้ป่วยฉุกเฉิน" sequence="1" value="emergency"/>
+            </choice>
+        </element>
+        <element choice="3" label="ผู้เสียหาย" max_length="40" name="u_effected_to" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="บุคลากร" sequence="2" value="บุคลากร"/>
+                <element inactive_on_update="false" label="ผู้ป่วย" sequence="0" value="ผู้ป่วย"/>
+                <element inactive_on_update="false" label="ญาติ" sequence="1" value="ญาติ"/>
+                <element inactive_on_update="false" label="องค์กร" sequence="3" value="องค์กร"/>
+            </choice>
+        </element>
+        <element label="วันที่บันทึก" max_length="255" name="u_sys_created_on" type="glide_date"/>
+        <element label="HN Number" max_length="40" name="u_hn_number" type="string"/>
+        <element default="False" label="Is Task Closed" max_length="255" name="is_task_closed" type="boolean"/>
+        <element choice="3" label="Risk Domain Level 1" max_length="40" name="u_risk_domain_level_1" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="กระบวนการทำงาน (Operational)" sequence="0" value="operational"/>
+                <element inactive_on_update="false" label="อันตราย/ความเสี่ยงต่างๆ ที่เกิดจากอาคาร/สถานที่/สิ่งแวดล้อม(Hazard)" sequence="3" value="hazard"/>
+                <element inactive_on_update="false" label="การดูแลรักษา/ความปลอดภัยของผู้ป่วย (Clinical/Patient safety)" sequence="2" value="clinical_patient_safety"/>
+                <element inactive_on_update="false" label="บุคลากร (Human capital)" sequence="1" value="human_capital"/>
+            </choice>
+        </element>
+        <element label="Approvers" max_length="32" name="approvers" reference="sysapproval_approver" type="reference"/>
+        <element choice="3" label="ช่องทาง" max_length="40" name="u_feedback_channel" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Direct" sequence="2" value="direct"/>
+                <element inactive_on_update="false" label="E-mail" sequence="0" value="e_mail"/>
+                <element inactive_on_update="false" label="Positive" sequence="4" value="positive"/>
+                <element inactive_on_update="false" label="Telephone" sequence="1" value="telephone"/>
+                <element inactive_on_update="false" label="Letter" sequence="3" value="letter"/>
+            </choice>
+        </element>
+        <element choice="3" label="IPSG" max_length="40" name="u_ipsg" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="N/A" sequence="0" value="ipsg_0"/>
+                <element inactive_on_update="false" label="IPSG5 Reduce the Risk of Health Care-Associated Infections" sequence="5" value="ipsg_5"/>
+                <element inactive_on_update="false" label="IPSG2 Improve Effective Communication" sequence="2" value="ipsg_2"/>
+                <element inactive_on_update="false" label="IPSG1 Identify Patients Correctly" sequence="1" value="ipsg_1"/>
+                <element inactive_on_update="false" label="IPSG4 Ensure Correct-Site, Correct-Procedure, Correct-Patient Surgery" sequence="4" value="ipsg_4"/>
+                <element inactive_on_update="false" label="IPSG3 Improve the Safety of High-Alert Medications" sequence="3" value="ipsg_3"/>
+            </choice>
+        </element>
+        <element label="Title" max_length="255" name="title" type="string"/>
+        <element label="สถานที่เกิดเหตุ" max_length="40" name="u_place_of_discover" type="string"/>
+        <element choice="1" label="Risk Domain Level 3" max_length="40" name="u_risk_domain_level_3" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="ผิด HN" sequence="0" value="wrong_hn"/>
+                <element inactive_on_update="false" label="ร้องเรียน/แนะนำ" sequence="2" value="complain"/>
+                <element inactive_on_update="false" label="เอกสารปน" sequence="1" value="mixed_docs"/>
+            </choice>
+        </element>
+        <element label="แนวทางการป้องกันการเกิดเหตุการณ์ซ้ำ" max_length="4000" name="u_prevention_guideline" type="string"/>
+        <element choice="3" label="Sentinel event" max_length="255" name="u_sentinel_event" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="ผู้ป่วยฆ่าตัวตายภายใน รพ. หรือภายใน 72 ชม. หลังจำหน่าย" sequence="4" value="sentinent_event_4"/>
+                <element inactive_on_update="false" label="สิ่งแปลกปลอมค้างในร่างกายผู้ป่วยหลังผ่าตัด" sequence="3" value="sentinent_event_3"/>
+                <element inactive_on_update="false" label="การติดเชื้อรุนแรงที่ส่งผลให้เสียชีวิตหรือพิการ" sequence="7" value="sentinent_event_7"/>
+                <element inactive_on_update="false" label="N/A" sequence="0" value="sentinent_event_0"/>
+                <element inactive_on_update="false" label="ผู้ป่วยเสียชีวิตหรือพิการถาวรจากการหกล้ม" sequence="1" value="sentinent_event_1"/>
+                <element inactive_on_update="false" label="ทารกถูกส่งมอบผิดคน" sequence="6" value="sentinent_event_6"/>
+                <element inactive_on_update="false" label="การผ่าตัดผิดผู้ป่วย ผิดตำแหน่ง หรือผิดหัตถการ" sequence="2" value="sentinent_event_2"/>
+                <element inactive_on_update="false" label="ผู้ป่วยได้รับเลือด/ส่วนประกอบของเลือดผิดหมู่" sequence="5" value="sentinent_event_5"/>
+            </choice>
+        </element>
+        <element label="วันที่และเวลาเกิดเหตุ" max_length="255" name="u_discovered_on" type="glide_date_time"/>
+    </element>
+</database>

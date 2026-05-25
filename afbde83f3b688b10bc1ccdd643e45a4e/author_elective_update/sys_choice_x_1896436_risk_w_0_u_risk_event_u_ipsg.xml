@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="u_ipsg" table="x_1896436_risk_w_0_u_risk_event" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>u_ipsg</element>
+            <name>x_1896436_risk_w_0_u_risk_event</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-11 09:18:22</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>u_ipsg</sys_name>
+            <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+            <sys_update_name>sys_choice_x_1896436_risk_w_0_u_risk_event_u_ipsg</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-11 09:18:22</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_ipsg</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>N/A</label>
+            <language>en</language>
+            <name>x_1896436_risk_w_0_u_risk_event</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-11 09:18:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-11 09:18:22</sys_updated_on>
+            <value>ipsg_0</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_ipsg</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>IPSG1 Identify Patients Correctly</label>
+            <language>en</language>
+            <name>x_1896436_risk_w_0_u_risk_event</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-11 09:18:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-11 09:18:22</sys_updated_on>
+            <value>ipsg_1</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_ipsg</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>IPSG2 Improve Effective Communication</label>
+            <language>en</language>
+            <name>x_1896436_risk_w_0_u_risk_event</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-11 09:18:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-11 09:18:22</sys_updated_on>
+            <value>ipsg_2</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_ipsg</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>IPSG3 Improve the Safety of High-Alert Medications</label>
+            <language>en</language>
+            <name>x_1896436_risk_w_0_u_risk_event</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-11 09:18:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-11 09:18:22</sys_updated_on>
+            <value>ipsg_3</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_ipsg</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>IPSG4 Ensure Correct-Site, Correct-Procedure, Correct-Patient Surgery</label>
+            <language>en</language>
+            <name>x_1896436_risk_w_0_u_risk_event</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-11 09:18:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-11 09:18:22</sys_updated_on>
+            <value>ipsg_4</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_ipsg</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>IPSG5 Reduce the Risk of Health Care-Associated Infections</label>
+            <language>en</language>
+            <name>x_1896436_risk_w_0_u_risk_event</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-11 09:18:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-11 09:18:22</sys_updated_on>
+            <value>ipsg_5</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

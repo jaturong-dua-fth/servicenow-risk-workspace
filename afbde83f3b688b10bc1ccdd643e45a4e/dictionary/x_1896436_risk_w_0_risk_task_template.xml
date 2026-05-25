@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="78ea2b9d3b344310bc1ccdd643e45a62" label="Risk Task Template" max_length="40" name="x_1896436_risk_w_0_risk_task_template" type="collection">
+        <element label="Description" max_length="1024" name="description" type="string"/>
+        <element label="Title" max_length="255" name="title" type="string"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

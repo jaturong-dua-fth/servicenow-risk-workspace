@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[function ($scope, spUtil) {
+	spUtil.recordWatch($scope, $scope.data.table, "sys_id=" + $scope.data.sys_id);
+}]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.options-btn {
+    border:none;
+    background-image:none;
+    background-color:transparent;
+    -webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    font-size: 18px;
+}
+
+.pre-wrap {
+  white-space: pre-wrap;
+}
+
+.ticket-fields {
+  margin-left: -7px;
+  margin-right: -8px;
+  -webkit-margin-before: 0;
+  -webkit-margin-after: 0;
+  display: flex;
+  flex-wrap: wrap;
+
+  dt {
+    //font-weight: normal;
+    margin-bottom: 10px;
+  }
+  dd {
+    margin-bottom: 10px;
+  }
+.multi-lines {
+  white-space: pre-line;
+  word-break: break-word;
+  border: none;
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  font-family: "SourceSansPro", Helvetica, Arial, sans-serif;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>ticket_siph_fields</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Ticket SiPH Fields</name>
+        <option_schema>[{"name":"pickup_msg","section":"Presentation","label":"Pickup message","type":"string"}]</option_schema>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+	data.pickupMsg = gs.getMessage(options.pickup_msg);
+	var gr = $sp.getRecord();
+	if (gr == null)
+		return;
+
+	data.canRead = gr.canRead();
+	if (!data.canRead)
+		return;
+
+	var agent = "";
+	var a = $sp.getField(gr, 'assigned_to');
+	if (a != null)
+		agent = a.display_value;
+
+	// Dynamically fetch fields from your specific backend form view layout
+	var fields = $sp.getFields(gr, options.fields);
+
+	data.tableLabel = gr.getLabel();
+	data.fields = fields;
+	data.variables = new global.GlobalServiceCatalogUtil().getVariablesForTask(gr, true);
+	data.agent = agent;
+	data.agentPossible = gr.isValidField("assigned_to");
+	data.table = gr.getTableName();
+	data.sys_id = gr.getUniqueValue();
+	
+	// Safe fallback check if fields are returned
+	if (fields && fields.length > 0) {
+		data.variableSummarizerWidget = $sp.getWidget('sc-variable-summarizer', {
+			'variables' : data.variables, 
+			'toggle' : true, 
+			'task' : fields[0].value
+		});
+	}
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-22 06:01:29</sys_created_on>
+        <sys_id>42a9977c3bc90b10bc1ccdd643e45a83</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>Ticket SiPH Fields</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sp_widget_42a9977c3bc90b10bc1ccdd643e45a83</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-25 05:44:57</sys_updated_on>
+        <template><![CDATA[<div ng-if="data.canRead" class="panel b">
+  <div class="panel-body">
+    <dl class="ticket-fields" ng-if="data.fields.length > 0">
+        <dt class= "col-xs-12 break-word" style="margin-bottom: 0"
+            ng-if="field.value && (field.type != 'decimal' || field.type == 'decimal' && field.value != 0)"
+            ng-repeat-start="field in data.fields">{{field.label}}</dt>
+        <dd class= "col-xs-12 break-word" style="margin-bottom: 12px"
+            ng-repeat-end ng-switch="field.type"
+            ng-if="field.value && (field.type != 'decimal' || field.type == 'decimal' && field.value != 0)">
+          <div ng-switch-when="glide_date_time" title="{{field.display_value}}">
+            <sn-time-ago timestamp="::field.value"></sn-time-ago>
+          </div>
+          <div ng-switch-when="multi_small"><pre class="multi-lines">{{field.display_value}}</pre></div>
+          <div ng-switch-default><span class="pre-wrap">{{field.display_value}}</span></div>
+        </dd>
+    </dl>
+    <sp-widget widget="data.variableSummarizerWidget"></sp-widget>
+  </div>
+
+  <div ng-if="data.agentPossible && !data.agent && options.pickup_msg" class="panel-footer">
+    <div id="ticket_fields_footer" class="text-center text-muted" style="font-style: italic;" ng-bind-html="data.pickupMsg">
+    </div>
+  </div>
+
+</div>]]></template>
+    </sp_widget>
+</record_update>

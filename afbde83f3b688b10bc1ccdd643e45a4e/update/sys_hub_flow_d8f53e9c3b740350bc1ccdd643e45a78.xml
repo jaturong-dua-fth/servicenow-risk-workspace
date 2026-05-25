@@ -1,0 +1,2044 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=950578000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description>SiPH_Risk_Flow</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>siph_risk_flow</internal_name>
+        <label_cache>[{"name":"ffff389f-d076-4fc8-93b9-6bc0d75e8a78.approval_state","label":"5 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"b241a2f6-0c24-4b13-93e1-333630a33f3c":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.8af5c8a83bf04350bc1ccdd643e45a96}}","label":"Risk Event Approver","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"ffff389f-d076-4fc8-93b9-6bc0d75e8a78":["approval_conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛U Risk Event Record","reference":"x_1896436_risk_w_0_u_risk_event","reference_display":"U Risk Event","type":"reference","base_type":"reference","usedInstances":{"8feea552-108b-479d-b19b-fa3c18bc058b":["record"],"ab8f1418-1217-4552-b5b6-030fc151c365":["risk_event"],"dd1877ad-5c4b-47c4-aebc-a123cbe34885":["record"],"86a96623-ed8d-4aa5-a6d0-b0932ac6adbc":["record"],"ffff389f-d076-4fc8-93b9-6bc0d75e8a78":["record"],"fa43ec4b-bd1f-48cd-9eaf-783b4000a7cd":["tasks"],"377fd104-381d-49a1-842c-ba4f96dce976":["record"],"04ff2fc4-843d-4840-ae16-4c9dcdcfe3c7":["record"],"f450539e-ccf7-4f22-810f-08f3643193a3":["record"],"82b7c41a-028d-47d4-92ee-690be9e0b893":["risk_event_sys_id"],"ce208a5b-5606-45cb-8169-91c1b2bdfbde":["record"],"91090a3c-a1d7-433f-be12-096c29d74171":["record",null],"4666045f-bcbf-4bf5-928e-9d3a2306affe":["record"]},"attributes":{}},{"name":"fa43ec4b-bd1f-48cd-9eaf-783b4000a7cd.Record","label":"10 - Create Task➛Risk Task Record","reference":"x_1896436_risk_w_0_risk_task","reference_display":"Risk Task","type":"reference","base_type":"reference","usedInstances":{"377fd104-381d-49a1-842c-ba4f96dce976":["tasks"],"be69bcec-5214-4789-8e75-498f26e8b41e":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.019ad92ec7230010393d265c95c260dd}}","label":"Analytics Settings Managers","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"ffff389f-d076-4fc8-93b9-6bc0d75e8a78":["approval_conditions"]}},{"name":"{{static.6816f79cc0a8016401c5a33be04be441}}","label":"System Administrator","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"ffff389f-d076-4fc8-93b9-6bc0d75e8a78":["approval_conditions"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛U Risk Event Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"sys_id","usedInstances":{"82b7c41a-028d-47d4-92ee-690be9e0b893":["risk_event_sys_id"]}},{"name":"Created_1.current.opened_by.email","label":"Trigger - Record Created➛U Risk Event Record➛Opened by➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":["ah_to"]}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛U Risk Event Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"number","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null,"ah_subject"]}},{"name":"Created_1.current.u_department","label":"Trigger - Record Created➛U Risk Event Record➛หน่วยงาน","reference":"","reference_display":"หน่วยงาน","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_department","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"คลินิคตรวจสุขภาพ"}},"sequence":0.0,"label":"คลินิคตรวจสุขภาพ","image":"","selected":false,"used":false,"rawLabel":"คลินิคตรวจสุขภาพ","missing":false,"reference":false,"value":"้health_check"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"คลินิคผู้ป่วยฉุกเฉิน"}},"sequence":1.0,"label":"คลินิคผู้ป่วยฉุกเฉิน","image":"","selected":false,"used":false,"rawLabel":"คลินิคผู้ป่วยฉุกเฉิน","missing":false,"reference":false,"value":"emergency"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ศูนย์ตา"}},"sequence":2.0,"label":"ศูนย์ตา","image":"","selected":false,"used":false,"rawLabel":"ศูนย์ตา","missing":false,"reference":false,"value":"optic"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_place_of_discover","label":"Trigger - Record Created➛U Risk Event Record➛สถานที่เกิดเหตุ","reference":"","reference_display":"สถานที่เกิดเหตุ","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_place_of_discover","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_sys_created_on","label":"Trigger - Record Created➛U Risk Event Record➛วันที่บันทึก","reference":"","reference_display":"วันที่บันทึก","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_sys_created_on","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_discovered_on","label":"Trigger - Record Created➛U Risk Event Record➛วันที่และเวลาเกิดเหตุ","reference":"","reference_display":"วันที่และเวลาเกิดเหตุ","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_discovered_on","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_effected_to","label":"Trigger - Record Created➛U Risk Event Record➛ผู้เสียหาย","reference":"","reference_display":"ผู้เสียหาย","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_effected_to","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ผู้ป่วย"}},"sequence":0.0,"label":"ผู้ป่วย","image":"","selected":false,"used":false,"rawLabel":"ผู้ป่วย","missing":false,"reference":false,"value":"ผู้ป่วย"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ญาติ"}},"sequence":1.0,"label":"ญาติ","image":"","selected":false,"used":false,"rawLabel":"ญาติ","missing":false,"reference":false,"value":"ญาติ"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"บุคลากร"}},"sequence":2.0,"label":"บุคลากร","image":"","selected":false,"used":false,"rawLabel":"บุคลากร","missing":false,"reference":false,"value":"บุคลากร"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"องค์กร"}},"sequence":3.0,"label":"องค์กร","image":"","selected":false,"used":false,"rawLabel":"องค์กร","missing":false,"reference":false,"value":"องค์กร"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_hn_number","label":"Trigger - Record Created➛U Risk Event Record➛HN Number","reference":"","reference_display":"HN Number","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_hn_number","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_occurrence_type","label":"Trigger - Record Created➛U Risk Event Record➛ประเภทเหตุการณ์","reference":"","reference_display":"ประเภทเหตุการณ์","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_occurrence_type","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Occurrence"}},"sequence":0.0,"label":"Occurrence","image":"","selected":false,"used":false,"rawLabel":"Occurrence","missing":false,"reference":false,"value":"occurrence"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Customer Feedback"}},"sequence":1.0,"label":"Customer Feedback","image":"","selected":false,"used":false,"rawLabel":"Customer Feedback","missing":false,"reference":false,"value":"customer_feedback"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_feedback_channel","label":"Trigger - Record Created➛U Risk Event Record➛ช่องทาง","reference":"","reference_display":"ช่องทาง","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_feedback_channel","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"E-mail"}},"sequence":0.0,"label":"E-mail","image":"","selected":false,"used":false,"rawLabel":"E-mail","missing":false,"reference":false,"value":"e_mail"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Telephone"}},"sequence":1.0,"label":"Telephone","image":"","selected":false,"used":false,"rawLabel":"Telephone","missing":false,"reference":false,"value":"telephone"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Direct"}},"sequence":2.0,"label":"Direct","image":"","selected":false,"used":false,"rawLabel":"Direct","missing":false,"reference":false,"value":"direct"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Letter"}},"sequence":3.0,"label":"Letter","image":"","selected":false,"used":false,"rawLabel":"Letter","missing":false,"reference":false,"value":"letter"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Positive"}},"sequence":4.0,"label":"Positive","image":"","selected":false,"used":false,"rawLabel":"Positive","missing":false,"reference":false,"value":"positive"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_sentinel_event","label":"Trigger - Record Created➛U Risk Event Record➛Sentinel event","reference":"","reference_display":"Sentinel event","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_sentinel_event","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ผู้ป่วยเสียชีวิตหรือพิการถาวรจากการหกล้ม"}},"sequence":0.0,"label":"ผู้ป่วยเสียชีวิตหรือพิการถาวรจากการหกล้ม","image":"","selected":false,"used":false,"rawLabel":"ผู้ป่วยเสียชีวิตหรือพิการถาวรจากการหกล้ม","missing":false,"reference":false,"value":"sentinent_event_1"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การผ่าตัดผิดผู้ป่วย ผิดตำแหน่ง หรือผิดหัตถการ"}},"sequence":1.0,"label":"การผ่าตัดผิดผู้ป่วย ผิดตำแหน่ง หรือผิดหัตถการ","image":"","selected":false,"used":false,"rawLabel":"การผ่าตัดผิดผู้ป่วย ผิดตำแหน่ง หรือผิดหัตถการ","missing":false,"reference":false,"value":"sentinent_event_2"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"สิ่งแปลกปลอมค้างในร่างกายผู้ป่วยหลังผ่าตัด"}},"sequence":2.0,"label":"สิ่งแปลกปลอมค้างในร่างกายผู้ป่วยหลังผ่าตัด","image":"","selected":false,"used":false,"rawLabel":"สิ่งแปลกปลอมค้างในร่างกายผู้ป่วยหลังผ่าตัด","missing":false,"reference":false,"value":"sentinent_event_3"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ผู้ป่วยฆ่าตัวตายภายใน รพ. หรือภายใน 72 ชม. หลังจำหน่าย"}},"sequence":3.0,"label":"ผู้ป่วยฆ่าตัวตายภายใน รพ. หรือภายใน 72 ชม. หลังจำหน่าย","image":"","selected":false,"used":false,"rawLabel":"ผู้ป่วยฆ่าตัวตายภายใน รพ. หรือภายใน 72 ชม. หลังจำหน่าย","missing":false,"reference":false,"value":"sentinent_event_4"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ผู้ป่วยได้รับเลือด/ส่วนประกอบของเลือดผิดหมู่"}},"sequence":4.0,"label":"ผู้ป่วยได้รับเลือด/ส่วนประกอบของเลือดผิดหมู่","image":"","selected":false,"used":false,"rawLabel":"ผู้ป่วยได้รับเลือด/ส่วนประกอบของเลือดผิดหมู่","missing":false,"reference":false,"value":"sentinent_event_5"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ทารกถูกส่งมอบผิดคน"}},"sequence":5.0,"label":"ทารกถูกส่งมอบผิดคน","image":"","selected":false,"used":false,"rawLabel":"ทารกถูกส่งมอบผิดคน","missing":false,"reference":false,"value":"sentinent_event_6"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การติดเชื้อรุนแรงที่ส่งผลให้เสียชีวิตหรือพิการ"}},"sequence":6.0,"label":"การติดเชื้อรุนแรงที่ส่งผลให้เสียชีวิตหรือพิการ","image":"","selected":false,"used":false,"rawLabel":"การติดเชื้อรุนแรงที่ส่งผลให้เสียชีวิตหรือพิการ","missing":false,"reference":false,"value":"sentinent_event_7"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_ipsg","label":"Trigger - Record Created➛U Risk Event Record➛IPSG","reference":"","reference_display":"IPSG","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_ipsg","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"N/A"}},"sequence":0.0,"label":"N/A","image":"","selected":false,"used":false,"rawLabel":"N/A","missing":false,"reference":false,"value":"ipsg_0"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"IPSG1 Identify Patients Correctly"}},"sequence":1.0,"label":"IPSG1 Identify Patients Correctly","image":"","selected":false,"used":false,"rawLabel":"IPSG1 Identify Patients Correctly","missing":false,"reference":false,"value":"ipsg_1"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"IPSG2 Improve Effective Communication"}},"sequence":2.0,"label":"IPSG2 Improve Effective Communication","image":"","selected":false,"used":false,"rawLabel":"IPSG2 Improve Effective Communication","missing":false,"reference":false,"value":"ipsg_2"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"IPSG3 Improve the Safety of High-Alert Medications"}},"sequence":3.0,"label":"IPSG3 Improve the Safety of High-Alert Medications","image":"","selected":false,"used":false,"rawLabel":"IPSG3 Improve the Safety of High-Alert Medications","missing":false,"reference":false,"value":"ipsg_3"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"IPSG4 Ensure Correct-Site, Correct-Procedure, Correct-Patient Surgery"}},"sequence":4.0,"label":"IPSG4 Ensure Correct-Site, Correct-Procedure, Correct-Patient Surgery","image":"","selected":false,"used":false,"rawLabel":"IPSG4 Ensure Correct-Site, Correct-Procedure, Correct-Patient Surgery","missing":false,"reference":false,"value":"ipsg_4"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"IPSG5 Reduce the Risk of Health Care-Associated Infections"}},"sequence":5.0,"label":"IPSG5 Reduce the Risk of Health Care-Associated Infections","image":"","selected":false,"used":false,"rawLabel":"IPSG5 Reduce the Risk of Health Care-Associated Infections","missing":false,"reference":false,"value":"ipsg_5"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_risk_domain_level_1","label":"Trigger - Record Created➛U Risk Event Record➛Risk Domain Level 1","reference":"","reference_display":"Risk Domain Level 1","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_risk_domain_level_1","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"กระบวนการทำงาน (Operational)"}},"sequence":0.0,"label":"กระบวนการทำงาน (Operational)","image":"","selected":false,"used":false,"rawLabel":"กระบวนการทำงาน (Operational)","missing":false,"reference":false,"value":"operational"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"บุคลากร (Human capital)"}},"sequence":1.0,"label":"บุคลากร (Human capital)","image":"","selected":false,"used":false,"rawLabel":"บุคลากร (Human capital)","missing":false,"reference":false,"value":"human_capital"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การดูแลรักษา/ความปลอดภัยของผู้ป่วย (Clinical/Patient safety)"}},"sequence":2.0,"label":"การดูแลรักษา/ความปลอดภัยของผู้ป่วย (Clinical/Patient safety)","image":"","selected":false,"used":false,"rawLabel":"การดูแลรักษา/ความปลอดภัยของผู้ป่วย (Clinical/Patient safety)","missing":false,"reference":false,"value":"clinical_patient_safety"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"อันตราย/ความเสี่ยงต่างๆ ที่เกิดจากอาคาร/สถานที่/สิ่งแวดล้อม(Hazard)"}},"sequence":3.0,"label":"อันตราย/ความเสี่ยงต่างๆ ที่เกิดจากอาคาร/สถานที่/สิ่งแวดล้อม(Hazard)","image":"","selected":false,"used":false,"rawLabel":"อันตราย/ความเสี่ยงต่างๆ ที่เกิดจากอาคาร/สถานที่/สิ่งแวดล้อม(Hazard)","missing":false,"reference":false,"value":"hazard"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_risk_domain_level_2","label":"Trigger - Record Created➛U Risk Event Record➛Risk Domain Level 2","reference":"","reference_display":"Risk Domain Level 2","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_risk_domain_level_2","choices":[{"label":"-- None --","sequence":-1.0,"image":"","selected":false,"used":false,"rawLabel":"-- None --","missing":false,"reference":false,"value":""},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"เวชระเบียน"}},"sequence":0.0,"label":"เวชระเบียน","image":"","selected":false,"used":false,"rawLabel":"เวชระเบียน","missing":false,"reference":false,"value":"medical_records"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การนัดหมาย"}},"sequence":1.0,"label":"การนัดหมาย","image":"","selected":false,"used":false,"rawLabel":"การนัดหมาย","missing":false,"reference":false,"value":"appointments"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การเคลื่อนย้าย"}},"sequence":2.0,"label":"การเคลื่อนย้าย","image":"","selected":false,"used":false,"rawLabel":"การเคลื่อนย้าย","missing":false,"reference":false,"value":"moving"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"กระบวนการคัดเลือกพนักงาน"}},"sequence":3.0,"label":"กระบวนการคัดเลือกพนักงาน","image":"","selected":false,"used":false,"rawLabel":"กระบวนการคัดเลือกพนักงาน","missing":false,"reference":false,"value":"employee_selection_process"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การบาดเจ็บจากการทำงาน"}},"sequence":4.0,"label":"การบาดเจ็บจากการทำงาน","image":"","selected":false,"used":false,"rawLabel":"การบาดเจ็บจากการทำงาน","missing":false,"reference":false,"value":"work_injuries"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_risk_domain_level_3","label":"Trigger - Record Created➛U Risk Event Record➛Risk Domain Level 3","reference":"","reference_display":"Risk Domain Level 3","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_risk_domain_level_3","choices":[{"label":"-- None --","sequence":-1.0,"image":"","selected":false,"used":false,"rawLabel":"-- None --","missing":false,"reference":false,"value":""},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ผิด HN"}},"sequence":0.0,"label":"ผิด HN","image":"","selected":false,"used":false,"rawLabel":"ผิด HN","missing":false,"reference":false,"value":"wrong_hn"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"เอกสารปน"}},"sequence":1.0,"label":"เอกสารปน","image":"","selected":false,"used":false,"rawLabel":"เอกสารปน","missing":false,"reference":false,"value":"mixed_docs"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ร้องเรียน/แนะนำ"}},"sequence":2.0,"label":"ร้องเรียน/แนะนำ","image":"","selected":false,"used":false,"rawLabel":"ร้องเรียน/แนะนำ","missing":false,"reference":false,"value":"complain"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.title","label":"Trigger - Record Created➛U Risk Event Record➛Title","reference":"","reference_display":"Title","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"title","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.description","label":"Trigger - Record Created➛U Risk Event Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"description","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_prevention_guideline","label":"Trigger - Record Created➛U Risk Event Record➛แนวทางการป้องกันการเกิดเหตุการณ์ซ้ำ","reference":"","reference_display":"แนวทางการป้องกันการเกิดเหตุการณ์ซ้ำ","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_prevention_guideline","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_impact","label":"Trigger - Record Created➛U Risk Event Record➛ผลกระทบ","reference":"","reference_display":"ผลกระทบ","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_impact","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การรักษาพยาบาลยา"}},"sequence":0.0,"label":"การรักษาพยาบาลยา","image":"","selected":false,"used":false,"rawLabel":"การรักษาพยาบาลยา","missing":false,"reference":false,"value":"impact_1"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"สารน้ำ/ เลือดและส่วนประกอบของเลือด"}},"sequence":1.0,"label":"สารน้ำ/ เลือดและส่วนประกอบของเลือด","image":"","selected":false,"used":false,"rawLabel":"สารน้ำ/ เลือดและส่วนประกอบของเลือด","missing":false,"reference":false,"value":"impact_2"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ค่าใช้จ่าย/ ค่าชดใช้"}},"sequence":2.0,"label":"ค่าใช้จ่าย/ ค่าชดใช้","image":"","selected":false,"used":false,"rawLabel":"ค่าใช้จ่าย/ ค่าชดใช้","missing":false,"reference":false,"value":"impact_3"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ชื่อเสียง/ ภาพลักษณ์"}},"sequence":3.0,"label":"ชื่อเสียง/ ภาพลักษณ์","image":"","selected":false,"used":false,"rawLabel":"ชื่อเสียง/ ภาพลักษณ์","missing":false,"reference":false,"value":"impact_4"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"สิ่งแวดล้อม"}},"sequence":4.0,"label":"สิ่งแวดล้อม","image":"","selected":false,"used":false,"rawLabel":"สิ่งแวดล้อม","missing":false,"reference":false,"value":"impact_5"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_severity","label":"Trigger - Record Created➛U Risk Event Record➛ระดับความรุนแรง","reference":"","reference_display":"ระดับความรุนแรง","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_severity","choices":[{"label":"-- None --","sequence":-1.0,"image":"","selected":false,"used":false,"rawLabel":"-- None --","missing":false,"reference":false,"value":""},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ระดับที่ 1 Negligible / Insignificant"}},"sequence":0.0,"label":"ระดับที่ 1 Negligible / Insignificant","image":"","selected":false,"used":false,"rawLabel":"ระดับที่ 1 Negligible / Insignificant","missing":false,"reference":false,"value":"severity_1"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ระดับที่ 2 Minor"}},"sequence":1.0,"label":"ระดับที่ 2 Minor","image":"","selected":false,"used":false,"rawLabel":"ระดับที่ 2 Minor","missing":false,"reference":false,"value":"severity_2"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ระดับที่ 3 Moderate"}},"sequence":2.0,"label":"ระดับที่ 3 Moderate","image":"","selected":false,"used":false,"rawLabel":"ระดับที่ 3 Moderate","missing":false,"reference":false,"value":"severity_3"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ระดับที่ 4 Major"}},"sequence":3.0,"label":"ระดับที่ 4 Major","image":"","selected":false,"used":false,"rawLabel":"ระดับที่ 4 Major","missing":false,"reference":false,"value":"severity_4"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ระดับที่ 5 Catastrophic"}},"sequence":4.0,"label":"ระดับที่ 5 Catastrophic","image":"","selected":false,"used":false,"rawLabel":"ระดับที่ 5 Catastrophic","missing":false,"reference":false,"value":"severity_5"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}}]</label_cache>
+        <master_snapshot>ccc9abd83bbc0350bc1ccdd643e45a90</master_snapshot>
+        <master_snapshot_digest/>
+        <name>SiPH_Risk_Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>e9206f373b340310bc1ccdd643e45adc</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 03:52:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d8f53e9c3b740350bc1ccdd643e45a78</sys_id>
+        <sys_mod_count>147</sys_mod_count>
+        <sys_name>SiPH_Risk_Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_hub_flow_d8f53e9c3b740350bc1ccdd643e45a78</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:55</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>aa20ef373b340310bc1ccdd643e45a38</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=d8f53e9c3b740350bc1ccdd643e45a78"/>
+    <sys_variable_value action="delete_multiple" query="document_key=d8f53e9c3b740350bc1ccdd643e45a78"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1896436_risk_w_0_u_risk_event">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 03:55:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e9206f373b340310bc1ccdd643e45adc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:55</sys_updated_on>
+        <table>x_1896436_risk_w_0_u_risk_event</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>d8f53e9c3b740350bc1ccdd643e45a78</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 03:55:55</sys_created_on>
+        <sys_id>25206f373b340310bc1ccdd643e45ade</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:55</sys_updated_on>
+        <trigger display_value="">e9206f373b340310bc1ccdd643e45adc</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=d8f53e9c3b740350bc1ccdd643e45a78^sys_idNOT IN25206f373b340310bc1ccdd643e45ade"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=d8f53e9c3b740350bc1ccdd643e45a78"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=d8f53e9c3b740350bc1ccdd643e45a78^sys_idNOT IN14f53e9c3b740350bc1ccdd643e45a7d"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>d8f53e9c3b740350bc1ccdd643e45a78</id>
+        <name>SiPH_Risk_Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 03:52:47</sys_created_on>
+        <sys_id>14f53e9c3b740350bc1ccdd643e45a7d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 03:52:47</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=14f53e9c3b740350bc1ccdd643e45a7d"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=d8f53e9c3b740350bc1ccdd643e45a78^sys_idNOT INc94cb2543bf40350bc1ccdd643e45a29,f04c72543bf40350bc1ccdd643e45a9d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</model>
+        <model_id>d8f53e9c3b740350bc1ccdd643e45a78</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d8f53e9c3b740350bc1ccdd643e45a78</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 04:20:24</sys_created_on>
+        <sys_id>c94cb2543bf40350bc1ccdd643e45a29</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 07:39:07</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c94cb2543bf40350bc1ccdd643e45a29"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</model>
+        <model_id>d8f53e9c3b740350bc1ccdd643e45a78</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d8f53e9c3b740350bc1ccdd643e45a78</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 04:20:24</sys_created_on>
+        <sys_id>f04c72543bf40350bc1ccdd643e45a9d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 07:39:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f04c72543bf40350bc1ccdd643e45a9d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=d8f53e9c3b740350bc1ccdd643e45a78"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d8f53e9c3b740350bc1ccdd643e45a78"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=d8f53e9c3b740350bc1ccdd643e45a78^sys_idNOT INe44c3e143bf40350bc1ccdd643e45a52"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 04:20:23</sys_created_on>
+        <sys_id>e44c3e143bf40350bc1ccdd643e45a52</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 09:08:55</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227bOBD9FUFPu4AL6OJr3trExQboNljb2X0IUoGSSJsoTboSpcRb5N93qIst6+LYsdx1nhKREnnm8MyZoR9+6gy5mOlX+gy5DOsdnXKJA47YbL3CMCzVsMPRUs0tEfeRFMFav5JBhDs6CcRyhpcrhiS8TBALYVAEPg70K7Ojx4hFeLoOb31YCb5PlsnW1LNpeH52zOGo37X7TkDD786TYzhR+i+OMZfwpk9D2GP9d/bBvTaBWW2czXoLyvwAc/3q4bGjr1AA20gF4WdpiiocHvHQyMKGZ5u2ZRmGNeyabt92Tcu3ETYMWLDMSQm3rKFmGzR+lpj72N/wUWEtwMi/42y9eWMBpKcMLdFzSP+F1YeGeo9gwO7hdG7z6GR0pMPeQlAP360kFTwdSXGmk4JFS/41xa+IxARFTOZEwkgUwnp4pSArEBkiMl2Ip0m+4WfKk+iySSY8xDZPSMqAupHEoSKcUAbUOyk3oYiCBP1kfH03uXH++Ti7/mM8cSbj6Wxyez0b3+gvSVzOj0itmCLMsDhpOC+b0/9MMVMHyKOlC2g6eugFdCU/epLGufpeOltFXwvu04SViqq9fCrcVXUe/T5ZG0ajsL3Cjrm4v43/qgo4HTxOt/0+Qj5GDbp1SUG3xchroMkaEorR7VNwNnKIhLuG8T+JODOnt2r4CXEZOlI4yPedAkuQ8rCwClH4mN1s94NxOp+D7ClfRTJ8VdRpbC+vKjiIOHzgbM6jquOEtg1/X2gIaB4gC6f4R5SS/gEsieRUZfjJl2yDScQ1wTUvCoAjqcExa/lmWgJSSYPcLtE8IxoWZtiTBW2Q+7D49CcNQ8rnhWCasCQvVMGwdRFRbrmnYHhsM8WrRxKX4iml+tF5bpqEuJhYxkBluWnYLjGNgdFDxLcNw7MKeV4F04hSlgRzlnw/LtvDRKrsgNMvU5yBN4q5cpCU4908yElQEslM5bodaGZL0CwFrWSO9lHuuJFlOnyzq859obXcGSA/RvCFn8d4SOU/wB8JE0/gu6d7IxEBngci4n7ZlNQWGoW/O2+cxxVd5H3fj2L7hvZbdqi/X5pDbg8llzXi6xa80SamO8JdbIAl2uCGbm80cj1kETLoD7BllrxxC6MW27vwxFeOPa7TTZM/1go5rtP/Ec54AsCKSx4N8HR/zIRZ647p3PvwwacF5g5ADRymnK5ih3NGfZzPtZvtla3jbX6fmvFkOPJ65mDgDeDGAxlPuthFZtfqodGgbw97pYyvQNkHU9Yw80vuQeE6TIA0uMF9OnVZF/tzyjbEUqpydHINTz5H6X6F8qlOSEv8RQSaYle73b6oTTEUw+RifK6aLuSiUs0ByScY30GiOsOvgn+oQXfGixiHm8IhxDUgu7Teo6SoePcQTr6d4e6wNyJ2vR+RUZ0fbcE0w7z4XuRAKcSNoqprSg5NzLg2vxu7iDfkVkkmxfZiT//TFilm66RY5yPFPrnnynOx8Ur6FrDvqN4lTUhrRU9w7AhSa9uUaNlPk9jX3LUmFxi4ZdBlw86agnHGupJ2z5WqB8Na1vycraCpMymTciM0mNCCX0LLeapaSTft3q2xP0C9nt3QaY/Kd+s6QK/gvfgad7RE4jrF7S10x61bXrO21BUSalcRBxaxVqOur2SnRV1by16L+vQqte+XgRoUF1p/Hv8DEDId4+QfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=d8f53e9c3b740350bc1ccdd643e45a78^sys_idNOT IN449548683bf04350bc1ccdd643e45a7c,53ecb3103bb04350bc1ccdd643e45ac2,8449fcb73bf84310bc1ccdd643e45a1d,8a48c76d3b34c310bc1ccdd643e45a40,a8b500a83bf04350bc1ccdd643e45a0d,b026d8683bb44350bc1ccdd643e45a34,b0790ad53bb00310bc1ccdd643e45ae5,b85fb4713bb80710bc1ccdd643e45a19,caffd3373b340310bc1ccdd643e45a26,eb3890203bf44350bc1ccdd643e45a91,f56814603bf44350bc1ccdd643e45abb"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:40:39</sys_created_on>
+        <sys_id>449548683bf04350bc1ccdd643e45a7c</sys_id>
+        <sys_mod_count>37</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:39</sys_updated_on>
+        <ui_id>86a96623-ed8d-4aa5-a6d0-b0932ac6adbc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW/iOBSG/0qVa8zGiROc3o2Aait1pxIwsxezo8jxR7HWJEw+2rKo/32dxCGBUKbdoZUq7R05/uA97zkPh3zbWpJZlxYKKMcEQTyCjm1D2/ddSmAUuT6N7Igja2DFZMX1zpTTJGX6+Z6oogxst+OUk5yzEA5pkaY8zp+e9DqT2VqRzVezTUfoUiqm163Lb98H1pqk+sacp9bl9mDppZIUibjSW2eNpkON+WZdPrOEFiutK5RN8MacnJiVi+uJXtGHSjlwYPHHnMeMax2CqIwPrBWJGcmTdGNd5mmhAzpndhurzW7HUsZ5neeKPGbyH/3FrlPuE1wnRo0Hu8fQ+FOHxYTkZK5vpnmR7uxKJOVZbQnjghQqH3dj9YbbdS6TuD6Sk0g1pxNVrOLPtSHW7oJOOYpMi+DrMs9SeZ2WmC+Th1kj8krGlSMmRZVQonZPJM9TGRV5KWdrFXJxzOw6fNxuIZUuf1iJDrOkSCuTZtPx7WwS/vlpMf59Ogtn0/lidj1eTMsTXPHq6hVZr2V8F67T5F5WCnW+q+Gd0g9DoZIHnVgm7+IhoaU5Q106MrzS8UkV/kpSWX7pH/oafbhU+SWWPwp+XTWeENCFvg8gtF2AYOSDAHMP2NwjyHOQ7/mO9TSwsk02ViTLWo91ccMfRWlR7bjxNqzKU6dZdWh5mKZynX/S8u65cfRp0MDonex80jZ6584WyMcQ4sBHrh+mMvs7fAjtsKg/8vuy0j00v1zM9OrF1Ky+EtOfi20wXVTdeVy8IbUXu+mevfhcLxhOndOcmkgLat3hRzjF9gfi1KT166Dueb3P6Z7bMgvrbjWiq1vfC0ZH9zJGkQvcCHkABUIAbGMEECc29Rw2QpD+Bxh/iuDp4SPaLqZJzGSZV9ZBMMv1QPyrsG2X4T5vB6tnHYuiw9u4K+2YXANdL3Zz7AIDnXuu4Yhs+yNhd67xuGf2PnV7dr8LXZxhP/JsDLjAGCB3hEEAHQf4PmEQIsqE/bajzmanull0/nfmcsWTIg+FIncd0uw+Xs3v0+u4eoGShqtpXP08GkXPSjR0RUmiOIkP55lup9+ujFKDFnrlPDvF1gci62wDrXX6YJp1vX4XriglWI8nAgKXcoD8iAIsqAAujzzhehGORvYbTC16uoeDfquyIiVVFVuizvDq9gIdDUuTVsDz0gxJVW0O4zf9iwxO3v84/RJOPbsP3uXahbdiaqnPTcgmK7tCM9ynjEMy8qLy9YwA5AQQkAA5IPD5iCOBfZcEb0AZhie7W/RbOaNLzgrFz0vZC3Q0lM1bAc9LM5S1jb4P2KwTN4T5ZyMM9/4M0lXcFXeMt05WH5I7MeckpcsryVVZT/Mm9gyN3bLsg9gtzPtMN8eBLuMUQKb/OiLHdwB20QiMAhzZSLde5PIzcvf9XyEc7WalFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=449548683bf04350bc1ccdd643e45a7c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:02:55</sys_created_on>
+        <sys_id>53ecb3103bb04350bc1ccdd643e45ac2</sys_id>
+        <sys_mod_count>36</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:39</sys_updated_on>
+        <ui_id>dd1877ad-5c4b-47c4-aebc-a123cbe34885</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPEYoJRJS3CYY0qR9Su/WlVJZjX6g152O2Q8sQ/303jkNRizoq9WHVeML3wz7n+B7nbkuUJBMyBBnTM5qKhCbJII4H4yHN0iSjA5lwAEoiUvAcsNKAKI3E9Zrruglst1MD3IFktC9qY6Bwux3mpbKV5pvbUIYR8aC0xDyZ3N1HpOIGd3RgyGT7InUqJM0z0Fh63WF6idFtqmYtS1HniIupLngeOmch0/s2www2NXBoHBF4clBIQCBLri1EJOeF5K40GzJxpsYAkpZXhd7sKx5U4VqiOX+y6jeePIybuiUgMxFE2C9ZEKgNL2fc8RvcWbja7PUqlQDbaiJhyWvtpoextuCqcqos2hbHM911l7rOi8tWEbLf4OA+aosgoGp4NshbWsubh/LxugM5V4WXJFDUpeB6v+LOGZXVroGzJaDBa5zzqlLFilWmXCvfjFDy/krjor/U5SOeadWq6HPR4O6jqrw/x/jMh2+5UQ2JC9wGm3cRsRs71dzaZyqoIftVN0haYoEC8yp4CZifhKZZGFW5L3jUGgLwXRSGPhu9NWHi7HmgDvZ8HvwnRsdn6TBJmVH2J3tkMavbv7BuBH1lgR+9a8z2vobs++xwAtjODt/9EBwHHxzxKnZ+2Nu7bBPBD6MP88P4M/kh0Pj0hvibDeLBmw/twST5ybcHFkAQiNCzXJmyrhZ1HCdyu+gmf0EmC+KH/oIXfAXGLki0aNt9bgBpxnGyR4mgcYLNePAYRimnVMTj4cCXI198uU+sP/Lp+UdRvs//J9xS5/+5Ai3tkWvrzA850nbA2mt88QCEZO82JPcfxQ97BWga+98negv+m2/j/R/uk4ChEgoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=53ecb3103bb04350bc1ccdd643e45ac2"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 15:46:43</sys_created_on>
+        <sys_id>8449fcb73bf84310bc1ccdd643e45a1d</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:39</sys_updated_on>
+        <ui_id>91090a3c-a1d7-433f-be12-096c29d74171</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1dW4/cNpr9K0I9NzukSN06Txl7PTHg2EHak31IggJFUt3aqEo1KpXbHaOBxDDgzcy8TWYGTgaLXBAYSBBgJ9kk5df9JYX9JUtSUl26q8uS3a6UqggYcIvi7SO/851DliS+96AT885Bh3AfumFEqAexjSH07SAIcRBB3wsgYryz1+nTnpA5M8HSTF3fo8lIJTx4cC0TNBe8i/bZKMtEPz87k/d5PBwk9PTdMptMYcdxwuX9zsF7H+x1BjSTNeYi6xw8OHerbpcSGopEZr1LsyORW+9UXTvf1fx0oK55ykY92b1uXCXeKiu4Xt6xbl6Xd2Qh1Su41xH3c9HnQnYnoslQ7HV6tM9pnman0xRpO7/TT2YJx3E/l1W+MRymLJbjMrTyY2GJHo0T6yTOjy1qFR3b76j67g/jj2TnsK2qioQcA6b6GvdZzGWPOnPJ3XJI5e2bs9vRdZrTwzwbsXyUTUc6jZkYFqPJRURHSX5tPq3IcGeQx2m/KJLTMKlKp8mo179dDGJnWsHcTI6GsjNioMZGGSsbl4ZHh8fpyTtVZ2/EfT2K5agkKaPJ9Co6FDRjxzdikaip7o96ocy716F5nsXhKFfdlE6RyFyzdrq6q6otmVMkQk9ljw4Gcf+oO8jSe7FuUHa/t3+UyIv9KElPZPlhfNTfp0zZui9nj+7fkOnXdfK7NIuV4W/JamThs73O8HR4LaHD4cx8Of7dP45U74vBWOyOKt3VDqcKsywe5G/Ipu6J0tizvRJiKFjlz5zM/HauzhnM7neRH7gEu90sHn7YPenC7qj4U9wrHOEc4P5gvSPvWv9W3m0GvhqdnYFPOc7yzpfAu5B2a76sdbu4UcIONYRd4Xwl6u5KqOVFNChAZuVl96ZI8+Ei0i5B2GYga4qX2tBahNCrgYl0kmG38PXSNt34C8DneaCBrhuGbuh4eOaHAYu4F0Yu9Rie+d2JDLVZj2YSDyrUziEHXcRGGUSaYaJGXypMyPCcjLiw/r3q1Kp+liAJ01TGu/55hMievnZDj+4UIfZLEVPhmlaeWnIyk1NJR9MuqcQZWeXHNLfioTWUs7Vv3U2tuLRqrsSedZqOrN5omMtsubyzAL4FhiObi7vSHcrU60t9pRXAvHoAOquJgM4cmx5383S1LtxPZdsyITzd1y52dmZdxGbtcs3QW8OQKaOlF60qQTqUc9g/OofRwyqxxCdejc+CsC7Ac46g4OZCpS1IUB1P4l6sHaLA8NWDg6/0KQEX3IixOXBcwfqoRuOVQ1+7drEnTRyavBjhGI9unUejlYtu4S74UXjVLl2j9cqlf3fOp8PGTu0Yp94Rp3ZWuxVbcKThKPwPwfI5xz6M337TusMKLcKE1LaDNMstVqiUA2uZYCl2NJbtg71kbQ1Fz/MtrwB1OLV72Vg0AZZr5M9vjqurBxFd6UqRvRiNU346h6D3RxBiNrBUn0Ee9097TGRpmodyYD7UN/n7nfeLbGIyfjgZ/zAZfz4ZP5qMx5PxXyfj7ybjnybj7yfjbybjf+lbDyfPPtXZvpqMn03G3xZNhFlRx+LV5NnHMoeu9x+T8c+TZ/+pUx7peovGHk8bs/Rfv8pUq6hlOKB9i6mRrHqqzOhK6KmxG8RJ8n7HGuaniZjeL1z0QC6Yk7gvXpf3WdqXiJCojrWvVTn1EMvbemBUVXrEqrsPHkS8m2e0P4zSrHfghMzxkItAEHkYEOIGgMKIAuxHQeCQ0A0QOTurhnF152VTlkUZE4N8OGuiG4362ruGsk+yo8qL71cF4ZrNKL1FDPOYV1UpuL8t67/J65ipuwLKPuv/qZyO7HlFValhnUyyc/fzaUfTNMnjAZh1Vi8ddeLddHA+W9mrKu/dLD46EpkFyh8xrJIEtA/a7lH+ujW/n1vlmt29rSmiVq+HOc3yKudlDRc1vKaqqFElzbL0pP6UaM4BTCIob1pooaX/+68vLunnXML+/v6G9ajZ2MogXdVeTvKLNiA5J0/71sxDLwK/G1FGuejWAamKB/O9vbQ2q5/OxRi16xhLB+tYirKKQayquCMpyZpmtap6rEHMPpROKhOtyxxWjvwShMjUesgoQjUoGBDEEp5LSiyP8v1Ux/jSAT7+c+35Keaj2RxeTBiUV/2SZSvOk8T22WT8tWbInzVz/qgvJRH+t+a/H3S6TPnM0ln/pWnwiWbIT5dXPkoWr5O44uzvVUlJrOOnusrHurUnB5vGodSOEPOx9GsUhYC4LgU05Ax4ju9Fgkhlg9wWcGhdMwyHNuHQy7zYsOpWs+ql074Gnq0D5Jbw7Iuip73MW7HfRTaU68q/F9YvLjk/mYz/R3Gt+luO1t/kknPjKJI5OLQ9AYEPiQ8IciAIsO0CW2AXeSGPiO+1gCLrmmEoshlFNnBtw5tbzptNfGENZFoH8q0h0yvE2TYy7FO9Xp0bG7UpPE35RY7TxhErQT5nLkIAUpcAIgIOfDfyAYcwRAQxx3H8FhBrXTMMsTYj1ud7tOHTLefTGi6wBhqtA/DW0OjLo2on2PPZJ3Mbw0/13z+2ZsXqUOp53CHAt6F0WIe6IESIAxYJhgPsCBQFLSDWumYYYn1JYm3i7IZzd41zG3nHGui4TlhoLx1fJRa3j6nn+j1zFTUfIFKvToKBF49Czu7fH3w0AHbgBLicxHP+0E9PwFyxAmZlztVjqkrqUT0W8dGxJItMheznl7nQ2gIlZNKbqHKnmcOOxMW7vXQ0FOm98pGHabYKuv9Uj349+1S7yHfVj9nfF79zb5xIiSC3WUgkghFlgBDPBVRgBBCCke9DjJDLWyBS6pphREozkbLKl40G2XINsnLy1yAx6oC6NRLjZZDUXgXxakRHQxHx5u3yOdSNY18MOY4osoHjcx8QN1QiGlPAQuT4iLnQtnEL2LeuGYZ9m7Dv1G0N0W410c7meQ2cWgeqLeHU2vjYIvq8lBzLax7fez47LrG+zjLehe4uLeO/0A+nFztAX6qdobktH70P9KPO8NfJs79snK4IGHVg6CJAItcGxOcI+JS5EvTYxgFHPgnCFuiKumYYXdFsVd/AtY322Grt0cwX1qBP6kC+JfrkSnG2RRqmntsuVSQFPrT/1hAFc35+WdNSLy0KqFew/dBG8fMn/UxK8Qb6P7SfPt44keNGUHCHeoCGhAGC5VKGRowAGNkeJ+pnJ9qGBxfrmmFETjORs8SFjZjZcjGzbM7XIFrqQLg1ouUFcLNL4sQIBNn6ofQZ2bHE0h953jhlgAizQ8Ip8D3PA4RJKIbI9QEOiMcRkniEogXKoK4ZRhk0UQaLvmskwVZLgnOTvQYtUAe0LdECzZBiRMCOiYCbbx/+fuOonwvMCRYeCImD1cu2BFCKA+A4LnciDn3I2/A1urpmGOpvQv3KYw3hbzXh6yleA83XAWhLaL4OKgy57xi5a0e5nvYkGVi3pP5LLLRxXE8JJIQgG2AU+IBgjIEPEQUeIzYMbJvBqA3L/LpmGK5vwvVLHNhQ/1ZT/7IZX4MSqAPfliiBF8CMEQY7LwzsjRMGtoAodF0BRGh7gJAwANRBDghsL4Ak8u0At+G1irpmGGHwcsLANsJgx4SBvQ5hUAe+rRUGz8WMEQY7LwzwxgmD0Ak9YdsBiBAMAXEEA1QEDCA7tG07Yq7HUQuEQV0zjDB4OWGAjTDYMWGA1yEM6sC3tcLguZgxwmDHhMGKt16Wf0NaHX73iz5Ib/NO6vGo69qEUeA6GAHiQghCSgWwuY9sx0dU2G1QEHXNMAqiiYK4G+eJMJphqzVDMcdrUAl1INoSlVALF0YX7JouUN+8/kb/+7o6BfA7fTlWr86uUA3Tr3NO01XKJ/rzWo/0Ibwf68p/rU7jfazq2UxBQT0PkZBygD3fBYRCBwSYMmB72I0cGwZewFogKOqaYQRFE0FxXRThMF4aDI2s2B5ZMT/TaxAXdeDaEnHRACNGYuyaxFC64In+gnf5KuuclPhiTh18Un0AfCooln/r+8L+xZ91JT9tnKyAGNo2IT5gLorUK8kcBBHiwIeeQIyGKHTbcPhEXTOMrGj0cYR1wcKIlq0WLevzozVIojqhpiWSaGPwbQTXrgku9Z3zb7W76C+fKf/7fOPEke2wCEcOBVRQrL40J/+i0AYBEXbEvDAUXiueD61phhFHjQ+9OO/CRshst5BZOudrEB11INwW0fEiuDECYe660ce7q1H+TEu4zyfjR1rvSZH2VfUbyhOtA7/ZxG83+hD5jkMhCDxXACKQC/wgoCDixIHUxzDkbTh2qq4ZhoGbMXAD1zbMvOXM3MQX1sDYdSDfGsa+Qpy1l8kvfAN6lqBDUj8cDl6/LO8FUn9tVMyZ6OxVFr6rGKRzUBjIBpVjP9S7MMWwj9XGinr64Se95/JNNSMPq82ar9TxYeNvS3fNrNcW3Hd6rTdtvtV1zz9Z+UjX/bDa9ikbtPRfv8rUK5QHV8PYG0OIhly2mFzWd+ySEzLHQy4CQeTJdR5xA0BhRAH2oyBwSOgGqC2fC9r2M5cGi/G8CtfPHmqi/FqH4p91iC4eWZseE/1DdarjZ1bFqY/15roMw58ur7ziiuKqohJNAU/0Z5if6gof67au9Nk1E6ZNmG5LmL4MD+sI3NSOEPOxDNwoCgFx1QZdyBnwHN+LBME2Rm5LAvelw7i1oXzxF7hZeJVa+O+F7ctfQJr75dPEXBNzdzPmNgDJOgIxc3BoewICHxJffXATggDbLrAFdpEX8oj4XmsCcZOx3bno/LR6KKUaGbURMk35RY6SCcomKO9mUH4+NtYRiwnyOXMRApC6BBARcOC7kQ84hCEiiDmO057zjmoMqQnB0zfuFDM91X//aCSzic4mOq+Mzk1gs47A7VDqedwhwLehDNwOdUGIEAcsEgwH2BEoas0zzi852jsW0+d6vfRk3YEXj0LO7t8ffDQA6sRCXD1utKEPLVeY+6f6YVS9+P2xXlYVO/DfF5vzhokME+0mE61CxTqIJoLcZiGRHIMoA4R4LqACI4AQjHwfYoTc9jwls3Iwt5ZHXgX1NKSSN29bxa/NJpCbQL6LgXwKgHXEbAw5jiiygeNzHxA3VIsDTAELkeMj5kLbbsu7CLNx253wfEnwnT3TWP/dgjnb6ywWXOi2ZLFQPfKqmPxLtXC8/B1XQzmGcnaRchqBZB20FDDqwNBF6u04GxCfI+BT5kqWwjYOOPJJELaElpqN7e5QVz23XUpFBT60/9Zggzk/v6zpFU/4LxJrExb6LTnvT/o3reLB//JrEIbbDLftJrctAcM6OMyNoOAO9QANCVPflnEBjRgBMLI9TtR2O23PD+bLxtBw1avbBVsrXxzKyZZ1JpZQ026IwhDFLhLFIgrWwRCIMDsknALf8zxAmCSHELk+wAHxOEKSIWBbTpE9N3iGGraEGm6+ffh7QwiGEHaREJTvr4MGuMCcYOGBkDhYveVAAKU4AI7jcifi0Ie8Le8J6yEzwX9Lgv+So+ENFxgu2EUuWAKFdVADJZAQgmyAUeADgjEGPkQUeIzYMLBtBqO2rBCWjaBhiq1lCtswhWEKwxQaCutgCltAFLquACK0PUBIGADqIAcEthdAEvl2gNvyINeyETRMsbVMgQ1TGKYwTGFOojcn0RummH+KaUOOkDeUYiilLZRiDio3B5XvOm20/YRxwzeGb9rCN+YEa3OCteGeuSVLC4+eNnxj+KYtfGMOH95MNjOHDxuubLxOe8WnBhteM7zWGl4zZ9Gas2h/K74ol+7tOInWRHUT1dsT1c05pq8u2ptzTPGqc0z/98vLspzjgfnDS9lxnHAZjTsH732w15GBmfZELrLOwYNzt2LeOehQ7kM3jAj1ILYxhL4dBCEOIuh7AUSRLSvUfiCz/i7lp/KyL+tTBY+7YZGQnw5UwnHeS8qrW2WJN+++dUsmydlW7Xt7HRkvJbaEbFgf173X6dG+BHeanU5TpM/wO/3kdC7L/WH8kWzBdRzsqgyRkDYw1WZn7rJbzmeRHF2XMeMwz0YsH2VlVnacxkwMC+u5iOgoya/NpxUZ7ugd3aKIPmK8LJ0mo17/dmF9Z1pBdUisTBkN1YtgA2VhP5/2Pzo8Tk/eqXp5Q51nnk1vJimjyfSK5nkWS6dS/XnQEYnoKVLtSVzG/aPuIEvvxbqw7Etv/yiRF/tRkp7IRofxUX+fakjuq2i5f0OmX9fJ7yowSyvektXIwtIlTrjN5fJvUNomB0l0zvY6w9PhNYWomYlybLt/HKkOFgaXpnWL0VFFNNrekO3eE1MrikRlQeUj8s8lOc/Ozj74f1qTslAxJgEA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8449fcb73bf84310bc1ccdd643e45a1d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Assign Risk Action">9bd5bb1d3bb44310bc1ccdd643e45ad8</action_type>
+        <action_type_parent display_value="Assign Risk Action">64733f553bb44310bc1ccdd643e45a87</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9bd5bb1d3bb44310bc1ccdd643e45ad8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 02:25:19</sys_created_on>
+        <sys_id>8a48c76d3b34c310bc1ccdd643e45a40</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:39</sys_updated_on>
+        <ui_id>82b7c41a-028d-47d4-92ee-690be9e0b893</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1T0WrbMBT9Fz3bxnbs1MlbSSkMthXWrS+lmCvpOhGTZVeW02Yh/76r2klGQ0sKexp71Ln3Suecq3O/ZUqyOZNc5pwncsJ5lk2SmItECCmn2QSzHCSygBmokTqt6n6WuEbjym7TlTQdsDXo3te224VFcCjLJBK9tdQUDU27HbVJ1bUaNnfndYuV0pJANr9/CFgLlt53aNl8+6p0rgANHPUbCt4R5zatL3XOKrMcz5/Hq273YGOlp5YEDJ8dGonEqQLdYcBqMBJcYzcHhFTLG6OPwEoZR7cx3/zcqV/0XhHHse+skHQKHKqHYzlaOcDVFTggKr1wvR1bxapRArvBIYkV9Not/sSGhpvWqcYMIw643k83uq/N18EUdrhgvzlC+o5IYOuleu6jkOp21Tx927O8VubFlbGoGwH6cAJH3vHeeT5b1qvvr2wekBOjUWPt11ND2xJStrZZq5dXiHQdLTUdoko3T8SuU0sTgfAKI1oBRNeEX73Ad2CVl/uFrqFh/9wPox57/OQ/U5GnKaQ5D6e8SMKs4NNwVhU8jHGG0zTFBCaS7QJGf2ShoeuORtGGysfeyxxsGw0qB4/9iLCqdZdEao2jF7tgDGFSvfeH8eL4T0VjpPK6yiF6xwiexuzDUTqDxj5KpzzeJPiRGKX/Y/QvxEjK+KLgKMNEpFWYzeIsnOU8D5N4mkmeiwom/C/G6OE33qWcfM0GAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8a48c76d3b34c310bc1ccdd643e45a40"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:41:14</sys_created_on>
+        <sys_id>a8b500a83bf04350bc1ccdd643e45a0d</sys_id>
+        <sys_mod_count>46</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:39</sys_updated_on>
+        <ui_id>ffff389f-d076-4fc8-93b9-6bc0d75e8a78</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXXPaOBT9K4yeCSvjjxjeMmGz053ddoakfQkZjyzJQV1hU0tOwnr473ttydgFQmGHPqTtSya6V1c+9/gcyeK+RIKhMboMkyEfjYY4djB2MQ59ikOXx+5lcOkSilEfpWTBYWbOaZYzGD8RWVSBsrzOOdGcRc6AFnnOU71eQ54JtZRk9clOgwidC8kgj8b3D320JDmsqHmOxuVW6lhIksRcwtRpg2kbo14tqzHLaLEAXJFogn/ZyonN9N5NIANFFRzcR/xF85RxwJEQqXgfLUjKiM7yFRrrvIAA9Mw+pHK1mTEXqTZ9LsiLEv/Cg91hNS/h0Bi1HGyGkeXHhJMJ0eQWVqa6yDd0ZYJyZShhPCGF1NfdmJnwYalFlpoSTWLZVGeyWKTvDSFos0DndRQKQPBl1WeF3LSV3M6z52kD8kakNSO2RZlRIjcjonUu4kJXcErEJa8pXpDlUqSP0TLPnkRdDFAWg0cJg0Eis2d4phKP6YDQCvcAWCWDG4hP6vAnkouqib9hGShe95FaqWtJlGpbAQ6jL0WFxDRmW4hqFgwFVR3NxVJfwVOeuMW87lu5x/SgtmgrJbNcq/aXyAlHgecGUS7UP9FzhKPC/MufKhp3dP+xN4Vs73ebPc0DR+BsPHBngW7htg6oh1Gd+9oAdVnvvUlY/TuH9W8jrQGMcvboP8RvSP+2rTdvgG9pn3uB68Ofy8TFztDBIQ/CkI4woWEQ+J7baggQQA9ERvCqFazduuAM2/sRMBppX1kcvWmD41WAVu4KXkz6uCX12yZoZT48Ueav7/NO8DMJvRB3WyybyA7P38cR1eM+puJLwd9VOgqGcTDCIbtgCY4vvND1Lwjl+IIHjs99FlDfcb+Di7BzaGdm4R6RJoLL7odTk9g1UydzmqmOQLVjqhsL6zW41lL1cN8JUtdvnSDns1aI8Vvy1s/0EUUPio13DpLPWZGnBxwQzYWqlfGqEzozTnPEESAbR/xpUG4bYhv8//GD+8sPP74fPP+g1Dof5xtV0yxlokKsOq4wOzNXU/6ZU62u0tUf92WpNNGCDkKS+DQkoRsn2HN9HFOHUsbgRsI9n4yC9fph10VnWPE01x1BxebuXkiuvkWN9Vz7vWeLur5rvxJt0nrPO9dt/o1Z7we/zzTBCuo+0UB4n1nX7fF1UKPJqNUkK4BYors/A5QzZNqdofEMpVnKZ6g/Q9WsqBJlHYYZ0NQmUcfKtRkXObHlTmfY1jKyUvVMReecgaLr6FeRqLaQjZ/jF7cjGGlcOyl4b2Io2SWpuYQ1OA0rYuekvLUT6pV+uxPdE9M/24np/TLtOa5c0eZSAsch7JlnvFM9/AdiWBE0hhYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a8b500a83bf04350bc1ccdd643e45a0d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2b3a6335531003003bf1d9109ec58759</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 10:53:04</sys_created_on>
+        <sys_id>b026d8683bb44350bc1ccdd643e45a34</sys_id>
+        <sys_mod_count>44</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:39</sys_updated_on>
+        <ui_id>fa43ec4b-bd1f-48cd-9eaf-783b4000a7cd</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VwW7aQBD9FbRnRG0cG8KtSsSpSaQkSg8hWGN7DKsutrO7DqGIf++sdw00SVPS9pBIlTiwM7Oz7z3eDLdrxjM2YjgIIAqCMAx8zwvok+R+dux7x5iGw0GYsi4rYIFUqUF9izUkAin2AKI2wcfYHx5HR0EUS07pZezZL6aYyjKuKgGrG1d9SanOtU2lcy4yiQUb3d51WQWSXtEo2Wj9JHUoTAEJCiq9dhBfgq1XlY3RMW4KbOzL/t3OuU2UMjN4vC7DR41FhgQkB6GwyxZQZKBLuWIjLWsKSITsohCrbcWcF5oaMlP7qPh3enbombociVmKNrc9xk4pG85PQcMVdU51LV1pOi95ispqkmEOtdAn+zFbcFFpXhb2imVtb5eiXhTnVhK2bdD+MBSpFYHAyvA0yB2N/GpeLi9blGNeNJK4pChTENsTaC15UmuDZ80SoH4tAOcGFLig5vECqooXs7iS5QNvGhK+RW8m6NDLRbkkIIrPih6khkyPpIbemOKnTfgGJDeNz6gNXd50mVqpEwFK7fiRsPF9bdBZto5XbKUxV1LJK/2ZHnhAR2HTdTPRf9VsUbIzV85RZHEzDGpvKpQGjZOabmb+1JBX9rBen5BRNGax30trSZrqzWaq5qXUhnIDiQjb4nEtci6EUayZmc4l3tMzupOXstNM0hkUMEM5JeYkSyPtTJZ15R6btOM3YaMJ27+hJqw7sWibXB+jBMLMC4PUt4SjYIhhBL6fesOjflNOIsc8O7B+83z4/4uyefPaO8CJ7dobGyt2blorvmzQdv/hgiTQaBNPd6BL2l67Pei/vgdd5JBFGIWe95F2oV3xf7wK38va2/sn/M0CzPPXbDcY7Py1BK73Fp/3fOybzm82/gEIWuN/tRB+BuSMnpSlQCieOpx+z09jh8u5u//P3H30kaz9t3/z78Xbv3L03Q8vOKej6AoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b026d8683bb44350bc1ccdd643e45a34"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>b241a2f6-0c24-4b13-93e1-333630a33f3c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 03:12:20</sys_created_on>
+        <sys_id>b0790ad53bb00310bc1ccdd643e45ae5</sys_id>
+        <sys_mod_count>26</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:39</sys_updated_on>
+        <ui_id>04ff2fc4-843d-4840-ae16-4c9dcdcfe3c7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5GfqyhpSkX7htpVmsRAKhsvDCzHvgVvzsdsp6Wr+t93nThpBIgVjRe0PsX3K+ec3hPf7IgUZEpGIKJ4Eo95EifJMIqGp6M4HSdpPBQJA4jJgOQsA6zUwAst8LxmqnKB3W6mgVkQNA55pTXkdr/HvJCmVGx77cswwh+kEpgn05vbASmZxokWNJnunqSOhaRYCgpLly2mpxjttnRnUfAqQ1xUtsFz3zn3meDzHDPY5ODE0YDAo4VcAAJZMWVgQDKWC2YLvSVTqysMIGlxmattV/Egc9sQzdijkb/xzaPI1a0AmXEvQnekXqAmvJozy65wMreV7vQqJAfTaCJgxSplZ/1YU3BZWlnkTYtlqWq7C1Vl+UWjCOkG9P6PyiAIKB1Ph7yhtbp6KDbLFuRC5rUknqIqOFPdiVmrZVpZB2dHQEGtccbKUub3tNTFWtbNCCUL7xUewpUqNvhOI+/zkHGHO0RVWbjA+LwOXzMtHYkvOAab9wNitmammDEHKqgh/VU5JA0xT4HWKtQS0HoTXDPXsrRn+Ko1eOD7gV/69OS1DeOTw0L1Zh4W/5HGp5PxKBlTLc1PuqERrZpHWDtBn1ngW7DEbPDJZ99mhyPAtnb4Wi/By+C9I57Fzvu9wUWT8H44eTc/nH4kP3gaH94Qf7NBNHz1Q9vbpHrzTc8CxuKH/3sVRYk4uUNSjq9pzkv4ARxvhSDd9tY+OCudDMjjmTv+adbbvHQE49ZLCwlKmBckaI0EGZKwQBtJnpjJJ4Nrn+wumHdzVDyO6t8H8tV/c8/c/gHFlk1fXgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b0790ad53bb00310bc1ccdd643e45ae5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 11:05:25</sys_created_on>
+        <sys_id>b85fb4713bb80710bc1ccdd643e45a19</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:40</sys_updated_on>
+        <ui_id>ce208a5b-5606-45cb-8169-91c1b2bdfbde</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TW2/aMBj9K8jPKEoIRcDbBEOa1LUS7XjpKsvYX8Cac5ntcBniv+9z4gCjHaJSH1ZpPMXfxT7ncM7TjkhBhqQLIowGUY/HURx3wrDT70bzXjyPOiJmABFpk4ylgJMaeK4FnldMla6w2400MAuCRgEvtYbM7vfYF9IUim1nfgwrfCmVwD4ZPj23ScE03mhBk+HurHUtJMXmoHB02mA6x2i3hTuLnJcp4qKyKd76zbHvtL6MsYNLDk4UtglsLGQCEEjClIE2SVkmmM31lgytLrGApMV9praHiaXMbE00ZRsjf+HL3dDNJYDMuBfhcKReoLqcjJllD3gzt6U+6JVLDqbWREDCSmVHp7V64L6wMs/qFcvmqtnOVZlmd7Ui5HDByf9RGgQBhePpkNe0kodlvp42ICcyqyTxFFXOmTqcmLVazkvr4OwIKKg0TllRyGxBC52vZLWMUNJgofAQJCpf45tGLrKAcYc7QFVZMMH6uCrPmJaOxFe8Bpf3bWK2ZqSYMUcqqCH9WTokNTFPgVYqVBLQyglumWtZ2E/41Ao88H3bmz7sXHQYHA1Ved2cmF4aapn5QbnKDYjvZRjGwun30vcXJt+WhyvQNnmYSFDCvALf58FCihAt0JrOn5F49M3WzDcPqXi3WES9sPr9D8e/G475zSW78cHRXSd3HgOyoVF/0OvGPaolun9NQ1rWn7Bygr7IybfWFLutz777tmxcAbbJxmNlgtfBN/E4r92e7rbu6oaPxc27paL/kfLgaXz4QPwtBs+/AcrEs3oaCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b85fb4713bb80710bc1ccdd643e45a19"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 03:55:08</sys_created_on>
+        <sys_id>caffd3373b340310bc1ccdd643e45a26</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:39</sys_updated_on>
+        <ui_id>4666045f-bcbf-4bf5-928e-9d3a2306affe</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTY/aMBD9K8jnKEoIi4BbBUWqtN2V2JbLdmU58QSsOh+1HT6K+O+dJE6IYLXLSntB5ZSZN2O/ebxJng9EcDIhA+CeP/aHUeAHQd/z+qOBHw6D0O/zgAH4xCEpSwArFUSZ4hhvmCzKxOEwVcAMcOq7UaEUpOZ4RJwLnUu2X9oyzERrITniZPL84pCcKTzRgCKTwxl0LSXJQpBYumg4nXM0+7yMeRYVCfKiokne286ZRXrfZohgU0nH9xwCOwMpByQSM6nBIQlLOTOZ2pOJUQUmcGj+mMp9W7EWqakHTdhOi79488Ar62LAySIrQhtSK1CdjmfMsCc8OTKFavXKRAS61oRDzApppt1cXfCYG5GldYthoWy6M1kk6UOtCGkP6PwfhUYSkJdzlszrseKndbZdNCTnIq0ksSPKLGKyjZgxSoSFKekcCEioNE5Ynot0RXOVbUTVjFQSdyUxcGOZbfFOLVapy6KSt4uqMneO+VmVXjIlyiG+4zHYfHSI3uupZFqfRkEN6Z+iZFIPZkeglQqVBLRyQtkcKZGbL3jVBizxo2NNH9695bBofDJU58yT8XfUH42Hg2BIldC/6ZZ6tKgfYVMKerECP3sLRHtfLfqxdbiCbLMOPyoTvE7ebsRF7r7b23uoAbsPd5+2D6Nb2gc7xs0vxHtr4PXffNF2nFQ5X3dWQBt88f8qPC/g40u/n6Ef8/sVrBq/zwVIrl+h2ZgdEqRlgNa0zwxvwd7Sgu1H4NNc7w+96ndD3v9vvgUv/wAXORDbAgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=caffd3373b340310bc1ccdd643e45a26"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 11:02:16</sys_created_on>
+        <sys_id>eb3890203bf44350bc1ccdd643e45a91</sys_id>
+        <sys_mod_count>38</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:39</sys_updated_on>
+        <ui_id>377fd104-381d-49a1-842c-ba4f96dce976</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5Wf2yhpQmn7NtEhTWIgsY0Xhqwb+wYsnI/ZTqGL+t93kzilAsRA4wWtT/H9yjmn98SXDVOSLVmCMowW0UzEURxPw3A6T6J0FqfRVMaAGLExKyBHqjQoSiPpvAZdt4GmOTIIDiWPAlEbg4Xbbikvla00bC58GUXEjdKS8mx5eTVmFRia6NCwZfMo9VpIGlLUVHo+YHqM0W2q9ixLUeeEi6sheOI7Vz4z+rKiDDW1cKJwzPDeYSGRgGSgLY5ZDoUEV5oNWzpTU4BIy7NCb3YVN6pwPdEc7q36TW9OwrYuQ2ImvAi7I/cC9eFsBQ6+0WTharPTq1QCba+JxAxq7Y72Y33BWeVUWfQtDlI9dJe6zovTXhG2G7D3f9SWQGDV8myR97Sybzfl3fkA8lgVnSSeoi4F6N0JnDMqrV0Lp2GosdM4h6pSxTWvTLlWXTNByYNrTYcg0+UdvdOq6yIA0eIOSFUIjim+6sIXYFRL4iuNoebtmNmNPdJg7QMV0pD/qlskPTFPgXcqdBLwbhPaZmFU5T7Rq9bogW/HfunTg5c2TCweFmpv5sPi3/Novpgl8YwbZW/5HQ953T/iuhX0iQV+jM4pO/rss2+zwyvADnb43i3B8+C9I57ETvZ7R6d9wvvh4N38MP9IfvA0Prwh/maDcPrih3Zvk7rNt3sWcGBv7c86DGPZNBkkMYoknaQyyibJXMjJAiGbHM7jNAnDEA6FDPpP9XMXxD/NepuXXsF48NKxQi3tMxIMRsKcSDjkvSSPzOSTowuf3F0w7+aoaBZ2vw/kq//mnrn6A+wfcw1eCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=eb3890203bf44350bc1ccdd643e45a91"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <generation_source/>
+        <order>12</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 11:02:58</sys_created_on>
+        <sys_id>f56814603bf44350bc1ccdd643e45abb</sys_id>
+        <sys_mod_count>39</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:05:39</sys_updated_on>
+        <ui_id>be69bcec-5214-4789-8e75-498f26e8b41e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW+jOBSG/0qX6ziLwRDTu1HSait1p1Kanb2YD3TwR2MNgQwfbbNR//sacAoJaabdSStV2rv6mOO85/V5euDz2lLcOrVIwAQFgukIO7aNbd93GeAocn0W2ZEg1sBKYCH0k5lgacb1+hbisgqs1xKIKxiJUMSxRIQyjgIBEo2oGxHbtmHE+HBa5z086Eyu8mUMq0/mAB1hcxXzTCTW6eevA2sJmf6tQmTW6Xpn67liY4hErB+dbtTuqi9Wy2rNU1YuRFKEahO8NJkTs3NyMdE7OqmSgweWuC9EwoXWISHOxcBaQMKhSLOVdVpkpQ5kAvhVEq8en5irpGjqXMB9rv7RP+w61XNS6MKY8eBxGRp/mrCcQAHX+mRWlNmjXaliIm8s4UJCGRfjbqx54GpZqDRpUgqI4k12GpeL5GNjiPV4QOc6ylyLEMuqzkp5U5a8nqd3043Ic5XUjpgS45RB/LiCoshUVBaVnLVVqtk+s5vwfrulivX1h7XoME/LrDZpeja+mk7Cvz/Mxn+cTcPp2fVsejGenVUZIhb10QtYLlVyEy6z9FbVCnW9i+FNrBdDGad3urBc3SRDYJU5Q311MDzX8Ukd/gSZqn70T32MTq5U/pWoH6W4qBtPSuxi30cY2y4iOPJRQIWHbOEB8Rzie75jPQysfJWPY8jz1mN9ueGPsrKocdx4G9bX05RZd2iVzDK1LD5oebfCOPow2GDqHex8aBu9c2aL6n2IaeAT1w8zlX8P70K7+aOA/Hufy6neOpk1Wy8E9OcyN4DO6r7cL9sw2otddnNPPjYbhlDnMKEm0iLa9PYeQqn9jgg1Zf06oltebxO65bbKw6ZPjej61LfC0NFdTEnkIj1ePEQCKRG1KUFEgM08h48IZv8Bw5/Cd3jsyLaLWZpwVdWVd+DLCyjEb19K23Y58r51l3hr5fRRfFHuUYep7LA67pa1r1QDbC92ue8AA6x7rJFavWm8I2SPNVS3zN4mdsvuNyFTcOpHnk2RkJQi4o4oCrDjIN8HjjFhXNqvOyBtfqibZec9tlALkZZFKGO46VBq9+Hb/G97GVfPULLh6iyp/7UaRU9KNHRFaRoLSHZnoW6n38+NUoMWeeEsPMTWOyLraMOwdXpnEna9fhOuGAOqRxugwGUCET9iiEomkSsiT7peRKOR/QoTjx3u4aDfqrzMoL7FlqgjfPA9Q8eGpUkr4GlphqT6bnbjl/2DDE7e/zj9Ek49u3e+ANuN12JqrvMmsMqrrtAM9ykTGEZeVH3UASJOgBEExEGBL0aCSOq7ELwCZRQf7G7Zb+WczQUvY3Fcyp6hY0PZdSvgaWmGsrbRtwGbduKGMP9ohNHeyyBbJF1x+3jrVPUuuZPXAjI2P1ciru7TfMU9QWP3WrZB7F7M20w3x8EuFwxhrl8dieM7iLpkhEYBjWyiWy9yxRG5+/ovhR34mvUUAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f56814603bf44350bc1ccdd643e45abb"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=d8f53e9c3b740350bc1ccdd643e45a78"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=d8f53e9c3b740350bc1ccdd643e45a78^sys_idNOT IN38398e953bb00310bc1ccdd643e45a2e,701a42593bb00310bc1ccdd643e45a43"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">de1ac2593bb00310bc1ccdd643e45a14</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 03:11:14</sys_created_on>
+        <sys_id>38398e953bb00310bc1ccdd643e45a2e</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:44</sys_updated_on>
+        <ui_id>b241a2f6-0c24-4b13-93e1-333630a33f3c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTW/bMAz9K4PPjiHbcb5uxYYCA7YVWItetsKgJbrRJlueJCfNgvz3Uf5IgzXBhqHH+WQ9io/v0aT3gW5d0zp7p6+slY91sPryEAay9hi974MaKgxWAde1kE7qOu+AMNiAan3A4DfkDgVBQtpGwe7+ZYSvpRIGB/YGDHE4NMFq/1vI7RrMFRSoiODWGVk/UroUdCoZlPGSxzxNZmnCWLKYxsUsLeJEpICQ0r0x8e0o9s2HDgkvuvD1CLdjJW2ElxWzMMAnh7Ug+asSlMUwqKAW4LTZHRGDIG5q9QysZe2ILvCXn6z8SdxJlvmLJZJHjn3weMyHlvUwX2vJ8abxAnvEQaGGHK5VW9Wfeh++2VhCq9zYbEJaS3zYeNFexSCpvF3r7eex4LWsO4NDUGkO6ngCR20oWofWfxhUWBFRXkHTUHPyxuiN7JJJSxU9KjpEpdJbKuonJwLuhUfUI4iuCX/XwfdgpHfxkWgouZdZgJU876aM6JwhC4euLfmP1gvqDQ5W8r4bdMFyIxt3RXU2OKg+hC9H9GQ69/uSnnSxLCeCzWeTackXk2VaLCezgjMxz3AB80VE2sgdqNw6cHg4fG0ZS8Xl0X4t2tfYiyVkZRaz7PxeTGfn9uLMRlxehuQPy+A/31/uAmPs/zKcLoO0eT/Ug7eu+D/vwoMf/L6C7edGIJeWhNx57P34V/eBHQ2A5KfQVpvv3sIzdvgF14mO2R8GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9a1ac2593bb00310bc1ccdd643e45a18</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>b241a2f6-0c24-4b13-93e1-333630a33f3c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 03:15:03</sys_created_on>
+        <sys_id>701a42593bb00310bc1ccdd643e45a43</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:44</sys_updated_on>
+        <ui_id>47bf116f-221a-4a79-a9ce-6c79c5735fd8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=d8f53e9c3b740350bc1ccdd643e45a78^sys_idNOT IN120ef8733b3c4310bc1ccdd643e45a52,160ef8733b3c4310bc1ccdd643e45a4e,160ef8733b3c4310bc1ccdd643e45a53,1a0ef8733b3c4310bc1ccdd643e45a4f,1e0ef8733b3c4310bc1ccdd643e45a50,520ef8733b3c4310bc1ccdd643e45a51,560ef8733b3c4310bc1ccdd643e45a52,5a0ef8733b3c4310bc1ccdd643e45a4c,5a0ef8733b3c4310bc1ccdd643e45a4e,5a0ef8733b3c4310bc1ccdd643e45a53,5e0ef8733b3c4310bc1ccdd643e45a4f,920ef8733b3c4310bc1ccdd643e45a50,960ef8733b3c4310bc1ccdd643e45a51,9a0ef8733b3c4310bc1ccdd643e45a4d,9a0ef8733b3c4310bc1ccdd643e45a52,9e0ef8733b3c4310bc1ccdd643e45a4e,d20ef8733b3c4310bc1ccdd643e45a4f,d60ef8733b3c4310bc1ccdd643e45a50,da0ef8733b3c4310bc1ccdd643e45a51,de0ef8733b3c4310bc1ccdd643e45a4d,de0ef8733b3c4310bc1ccdd643e45a52"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_risk_domain_level_3}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>120ef8733b3c4310bc1ccdd643e45a52</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>b5b7e229-f10b-45ec-ae9c-12b222fc67d1</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>160ef8733b3c4310bc1ccdd643e45a4e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5bc57161-9f73-4469-a0fa-38f9954b6914</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.description}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>160ef8733b3c4310bc1ccdd643e45a53</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a7714bad-3786-4a05-93ac-2736f520979c</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_feedback_channel}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>1a0ef8733b3c4310bc1ccdd643e45a4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>6f0ed5a7-ab4c-43b6-afc4-0f27d42959a8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_effected_to}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>1e0ef8733b3c4310bc1ccdd643e45a50</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f0d2cb44-41ac-4476-ae31-110f8803116d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_hn_number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>520ef8733b3c4310bc1ccdd643e45a51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>30d3fa12-58d8-46b6-b13a-cb1581c60223</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.title}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>560ef8733b3c4310bc1ccdd643e45a52</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7a6624ca-6531-4600-baae-2d812581ae21</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_department}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>5a0ef8733b3c4310bc1ccdd643e45a4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a2f1c831-91fb-466a-abdc-7587fe432316</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_occurrence_type}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>5a0ef8733b3c4310bc1ccdd643e45a4e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>9ca50b61-4f62-48d1-8ac6-583239d1849b</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_severity}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>5a0ef8733b3c4310bc1ccdd643e45a53</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>801855a0-976e-4e16-899a-fd450a830bdd</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>5e0ef8733b3c4310bc1ccdd643e45a4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f3736e66-8094-493b-9a00-9d0c730add64</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_risk_domain_level_2}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>920ef8733b3c4310bc1ccdd643e45a50</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>2e01b66e-eb27-44b9-a515-927904f82933</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_place_of_discover}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>960ef8733b3c4310bc1ccdd643e45a51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c53b27e0-8048-4150-9326-2e3617bdf487</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_feedback_channel}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>9a0ef8733b3c4310bc1ccdd643e45a4d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>1abc922a-77b2-4910-8bb1-3f967d0a0a07</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_ipsg}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>9a0ef8733b3c4310bc1ccdd643e45a52</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>de3d43e7-b453-4154-aa39-556d5fd080d4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_risk_domain_level_1}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>9e0ef8733b3c4310bc1ccdd643e45a4e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a4044412-3198-4333-801a-7c420922c0fe</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_prevention_guideline}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>d20ef8733b3c4310bc1ccdd643e45a4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>03022448-c61f-43bd-9f1d-807e1cab1b69</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_discovered_on}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>d60ef8733b3c4310bc1ccdd643e45a50</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5aa77d54-8204-45a6-b11d-cfec3935e1f9</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_sentinel_event}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>da0ef8733b3c4310bc1ccdd643e45a51</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>14c2b4da-8777-4cc4-b168-3947d119590e</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_impact}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>de0ef8733b3c4310bc1ccdd643e45a4d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>25cf3f5a-aea3-4f6a-aa02-94e2fc7bbe73</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>d8f53e9c3b740350bc1ccdd643e45a78</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_sys_created_on}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:38</sys_created_on>
+        <sys_id>de0ef8733b3c4310bc1ccdd643e45a52</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:38</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>418dc611-0a64-4e9d-86f8-d00b141c5558</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=d8f53e9c3b740350bc1ccdd643e45a78"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d8f53e9c3b740350bc1ccdd643e45a78</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 04:20:24</sys_created_on>
+        <sys_id>744cb2543bf40350bc1ccdd643e45a23</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 04:20:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d8f53e9c3b740350bc1ccdd643e45a78</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 04:20:24</sys_created_on>
+        <sys_id>cd4cb2543bf40350bc1ccdd643e45a49</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 04:20:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_d8f53e9c3b740350bc1ccdd643e45a78"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_d8f53e9c3b740350bc1ccdd643e45a78"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description>SiPH_Risk_Flow</description>
+        <flow_priority/>
+        <internal_name>siph_risk_flow</internal_name>
+        <label_cache>[{"name":"ffff389f-d076-4fc8-93b9-6bc0d75e8a78.approval_state","label":"5 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"b241a2f6-0c24-4b13-93e1-333630a33f3c":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.8af5c8a83bf04350bc1ccdd643e45a96}}","label":"Risk Event Approver","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"ffff389f-d076-4fc8-93b9-6bc0d75e8a78":["approval_conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛U Risk Event Record","reference":"x_1896436_risk_w_0_u_risk_event","reference_display":"U Risk Event","type":"reference","base_type":"reference","usedInstances":{"8feea552-108b-479d-b19b-fa3c18bc058b":["record"],"ab8f1418-1217-4552-b5b6-030fc151c365":["risk_event"],"dd1877ad-5c4b-47c4-aebc-a123cbe34885":["record"],"86a96623-ed8d-4aa5-a6d0-b0932ac6adbc":["record"],"ffff389f-d076-4fc8-93b9-6bc0d75e8a78":["record"],"fa43ec4b-bd1f-48cd-9eaf-783b4000a7cd":["tasks"],"377fd104-381d-49a1-842c-ba4f96dce976":["record"],"04ff2fc4-843d-4840-ae16-4c9dcdcfe3c7":["record"],"f450539e-ccf7-4f22-810f-08f3643193a3":["record"],"82b7c41a-028d-47d4-92ee-690be9e0b893":["risk_event_sys_id"],"ce208a5b-5606-45cb-8169-91c1b2bdfbde":["record"],"91090a3c-a1d7-433f-be12-096c29d74171":["record",null],"4666045f-bcbf-4bf5-928e-9d3a2306affe":["record"]},"attributes":{}},{"name":"fa43ec4b-bd1f-48cd-9eaf-783b4000a7cd.Record","label":"10 - Create Task➛Risk Task Record","reference":"x_1896436_risk_w_0_risk_task","reference_display":"Risk Task","type":"reference","base_type":"reference","usedInstances":{"377fd104-381d-49a1-842c-ba4f96dce976":["tasks"],"be69bcec-5214-4789-8e75-498f26e8b41e":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.019ad92ec7230010393d265c95c260dd}}","label":"Analytics Settings Managers","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"ffff389f-d076-4fc8-93b9-6bc0d75e8a78":["approval_conditions"]}},{"name":"{{static.6816f79cc0a8016401c5a33be04be441}}","label":"System Administrator","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"ffff389f-d076-4fc8-93b9-6bc0d75e8a78":["approval_conditions"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛U Risk Event Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"sys_id","usedInstances":{"82b7c41a-028d-47d4-92ee-690be9e0b893":["risk_event_sys_id"]}},{"name":"Created_1.current.opened_by.email","label":"Trigger - Record Created➛U Risk Event Record➛Opened by➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":["ah_to"]}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛U Risk Event Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"number","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null,"ah_subject"]}},{"name":"Created_1.current.u_department","label":"Trigger - Record Created➛U Risk Event Record➛หน่วยงาน","reference":"","reference_display":"หน่วยงาน","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_department","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"คลินิคตรวจสุขภาพ"}},"sequence":0.0,"label":"คลินิคตรวจสุขภาพ","image":"","selected":false,"used":false,"rawLabel":"คลินิคตรวจสุขภาพ","missing":false,"reference":false,"value":"้health_check"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"คลินิคผู้ป่วยฉุกเฉิน"}},"sequence":1.0,"label":"คลินิคผู้ป่วยฉุกเฉิน","image":"","selected":false,"used":false,"rawLabel":"คลินิคผู้ป่วยฉุกเฉิน","missing":false,"reference":false,"value":"emergency"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ศูนย์ตา"}},"sequence":2.0,"label":"ศูนย์ตา","image":"","selected":false,"used":false,"rawLabel":"ศูนย์ตา","missing":false,"reference":false,"value":"optic"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_place_of_discover","label":"Trigger - Record Created➛U Risk Event Record➛สถานที่เกิดเหตุ","reference":"","reference_display":"สถานที่เกิดเหตุ","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_place_of_discover","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_sys_created_on","label":"Trigger - Record Created➛U Risk Event Record➛วันที่บันทึก","reference":"","reference_display":"วันที่บันทึก","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_sys_created_on","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_discovered_on","label":"Trigger - Record Created➛U Risk Event Record➛วันที่และเวลาเกิดเหตุ","reference":"","reference_display":"วันที่และเวลาเกิดเหตุ","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_discovered_on","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_effected_to","label":"Trigger - Record Created➛U Risk Event Record➛ผู้เสียหาย","reference":"","reference_display":"ผู้เสียหาย","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_effected_to","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ผู้ป่วย"}},"sequence":0.0,"label":"ผู้ป่วย","image":"","selected":false,"used":false,"rawLabel":"ผู้ป่วย","missing":false,"reference":false,"value":"ผู้ป่วย"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ญาติ"}},"sequence":1.0,"label":"ญาติ","image":"","selected":false,"used":false,"rawLabel":"ญาติ","missing":false,"reference":false,"value":"ญาติ"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"บุคลากร"}},"sequence":2.0,"label":"บุคลากร","image":"","selected":false,"used":false,"rawLabel":"บุคลากร","missing":false,"reference":false,"value":"บุคลากร"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"องค์กร"}},"sequence":3.0,"label":"องค์กร","image":"","selected":false,"used":false,"rawLabel":"องค์กร","missing":false,"reference":false,"value":"องค์กร"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_hn_number","label":"Trigger - Record Created➛U Risk Event Record➛HN Number","reference":"","reference_display":"HN Number","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_hn_number","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_occurrence_type","label":"Trigger - Record Created➛U Risk Event Record➛ประเภทเหตุการณ์","reference":"","reference_display":"ประเภทเหตุการณ์","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_occurrence_type","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Occurrence"}},"sequence":0.0,"label":"Occurrence","image":"","selected":false,"used":false,"rawLabel":"Occurrence","missing":false,"reference":false,"value":"occurrence"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Customer Feedback"}},"sequence":1.0,"label":"Customer Feedback","image":"","selected":false,"used":false,"rawLabel":"Customer Feedback","missing":false,"reference":false,"value":"customer_feedback"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_feedback_channel","label":"Trigger - Record Created➛U Risk Event Record➛ช่องทาง","reference":"","reference_display":"ช่องทาง","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_feedback_channel","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"E-mail"}},"sequence":0.0,"label":"E-mail","image":"","selected":false,"used":false,"rawLabel":"E-mail","missing":false,"reference":false,"value":"e_mail"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Telephone"}},"sequence":1.0,"label":"Telephone","image":"","selected":false,"used":false,"rawLabel":"Telephone","missing":false,"reference":false,"value":"telephone"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Direct"}},"sequence":2.0,"label":"Direct","image":"","selected":false,"used":false,"rawLabel":"Direct","missing":false,"reference":false,"value":"direct"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Letter"}},"sequence":3.0,"label":"Letter","image":"","selected":false,"used":false,"rawLabel":"Letter","missing":false,"reference":false,"value":"letter"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"Positive"}},"sequence":4.0,"label":"Positive","image":"","selected":false,"used":false,"rawLabel":"Positive","missing":false,"reference":false,"value":"positive"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_sentinel_event","label":"Trigger - Record Created➛U Risk Event Record➛Sentinel event","reference":"","reference_display":"Sentinel event","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_sentinel_event","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ผู้ป่วยเสียชีวิตหรือพิการถาวรจากการหกล้ม"}},"sequence":0.0,"label":"ผู้ป่วยเสียชีวิตหรือพิการถาวรจากการหกล้ม","image":"","selected":false,"used":false,"rawLabel":"ผู้ป่วยเสียชีวิตหรือพิการถาวรจากการหกล้ม","missing":false,"reference":false,"value":"sentinent_event_1"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การผ่าตัดผิดผู้ป่วย ผิดตำแหน่ง หรือผิดหัตถการ"}},"sequence":1.0,"label":"การผ่าตัดผิดผู้ป่วย ผิดตำแหน่ง หรือผิดหัตถการ","image":"","selected":false,"used":false,"rawLabel":"การผ่าตัดผิดผู้ป่วย ผิดตำแหน่ง หรือผิดหัตถการ","missing":false,"reference":false,"value":"sentinent_event_2"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"สิ่งแปลกปลอมค้างในร่างกายผู้ป่วยหลังผ่าตัด"}},"sequence":2.0,"label":"สิ่งแปลกปลอมค้างในร่างกายผู้ป่วยหลังผ่าตัด","image":"","selected":false,"used":false,"rawLabel":"สิ่งแปลกปลอมค้างในร่างกายผู้ป่วยหลังผ่าตัด","missing":false,"reference":false,"value":"sentinent_event_3"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ผู้ป่วยฆ่าตัวตายภายใน รพ. หรือภายใน 72 ชม. หลังจำหน่าย"}},"sequence":3.0,"label":"ผู้ป่วยฆ่าตัวตายภายใน รพ. หรือภายใน 72 ชม. หลังจำหน่าย","image":"","selected":false,"used":false,"rawLabel":"ผู้ป่วยฆ่าตัวตายภายใน รพ. หรือภายใน 72 ชม. หลังจำหน่าย","missing":false,"reference":false,"value":"sentinent_event_4"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ผู้ป่วยได้รับเลือด/ส่วนประกอบของเลือดผิดหมู่"}},"sequence":4.0,"label":"ผู้ป่วยได้รับเลือด/ส่วนประกอบของเลือดผิดหมู่","image":"","selected":false,"used":false,"rawLabel":"ผู้ป่วยได้รับเลือด/ส่วนประกอบของเลือดผิดหมู่","missing":false,"reference":false,"value":"sentinent_event_5"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ทารกถูกส่งมอบผิดคน"}},"sequence":5.0,"label":"ทารกถูกส่งมอบผิดคน","image":"","selected":false,"used":false,"rawLabel":"ทารกถูกส่งมอบผิดคน","missing":false,"reference":false,"value":"sentinent_event_6"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การติดเชื้อรุนแรงที่ส่งผลให้เสียชีวิตหรือพิการ"}},"sequence":6.0,"label":"การติดเชื้อรุนแรงที่ส่งผลให้เสียชีวิตหรือพิการ","image":"","selected":false,"used":false,"rawLabel":"การติดเชื้อรุนแรงที่ส่งผลให้เสียชีวิตหรือพิการ","missing":false,"reference":false,"value":"sentinent_event_7"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_ipsg","label":"Trigger - Record Created➛U Risk Event Record➛IPSG","reference":"","reference_display":"IPSG","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_ipsg","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"N/A"}},"sequence":0.0,"label":"N/A","image":"","selected":false,"used":false,"rawLabel":"N/A","missing":false,"reference":false,"value":"ipsg_0"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"IPSG1 Identify Patients Correctly"}},"sequence":1.0,"label":"IPSG1 Identify Patients Correctly","image":"","selected":false,"used":false,"rawLabel":"IPSG1 Identify Patients Correctly","missing":false,"reference":false,"value":"ipsg_1"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"IPSG2 Improve Effective Communication"}},"sequence":2.0,"label":"IPSG2 Improve Effective Communication","image":"","selected":false,"used":false,"rawLabel":"IPSG2 Improve Effective Communication","missing":false,"reference":false,"value":"ipsg_2"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"IPSG3 Improve the Safety of High-Alert Medications"}},"sequence":3.0,"label":"IPSG3 Improve the Safety of High-Alert Medications","image":"","selected":false,"used":false,"rawLabel":"IPSG3 Improve the Safety of High-Alert Medications","missing":false,"reference":false,"value":"ipsg_3"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"IPSG4 Ensure Correct-Site, Correct-Procedure, Correct-Patient Surgery"}},"sequence":4.0,"label":"IPSG4 Ensure Correct-Site, Correct-Procedure, Correct-Patient Surgery","image":"","selected":false,"used":false,"rawLabel":"IPSG4 Ensure Correct-Site, Correct-Procedure, Correct-Patient Surgery","missing":false,"reference":false,"value":"ipsg_4"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"IPSG5 Reduce the Risk of Health Care-Associated Infections"}},"sequence":5.0,"label":"IPSG5 Reduce the Risk of Health Care-Associated Infections","image":"","selected":false,"used":false,"rawLabel":"IPSG5 Reduce the Risk of Health Care-Associated Infections","missing":false,"reference":false,"value":"ipsg_5"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_risk_domain_level_1","label":"Trigger - Record Created➛U Risk Event Record➛Risk Domain Level 1","reference":"","reference_display":"Risk Domain Level 1","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_risk_domain_level_1","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"กระบวนการทำงาน (Operational)"}},"sequence":0.0,"label":"กระบวนการทำงาน (Operational)","image":"","selected":false,"used":false,"rawLabel":"กระบวนการทำงาน (Operational)","missing":false,"reference":false,"value":"operational"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"บุคลากร (Human capital)"}},"sequence":1.0,"label":"บุคลากร (Human capital)","image":"","selected":false,"used":false,"rawLabel":"บุคลากร (Human capital)","missing":false,"reference":false,"value":"human_capital"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การดูแลรักษา/ความปลอดภัยของผู้ป่วย (Clinical/Patient safety)"}},"sequence":2.0,"label":"การดูแลรักษา/ความปลอดภัยของผู้ป่วย (Clinical/Patient safety)","image":"","selected":false,"used":false,"rawLabel":"การดูแลรักษา/ความปลอดภัยของผู้ป่วย (Clinical/Patient safety)","missing":false,"reference":false,"value":"clinical_patient_safety"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"อันตราย/ความเสี่ยงต่างๆ ที่เกิดจากอาคาร/สถานที่/สิ่งแวดล้อม(Hazard)"}},"sequence":3.0,"label":"อันตราย/ความเสี่ยงต่างๆ ที่เกิดจากอาคาร/สถานที่/สิ่งแวดล้อม(Hazard)","image":"","selected":false,"used":false,"rawLabel":"อันตราย/ความเสี่ยงต่างๆ ที่เกิดจากอาคาร/สถานที่/สิ่งแวดล้อม(Hazard)","missing":false,"reference":false,"value":"hazard"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_risk_domain_level_2","label":"Trigger - Record Created➛U Risk Event Record➛Risk Domain Level 2","reference":"","reference_display":"Risk Domain Level 2","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_risk_domain_level_2","choices":[{"label":"-- None --","sequence":-1.0,"image":"","selected":false,"used":false,"rawLabel":"-- None --","missing":false,"reference":false,"value":""},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"เวชระเบียน"}},"sequence":0.0,"label":"เวชระเบียน","image":"","selected":false,"used":false,"rawLabel":"เวชระเบียน","missing":false,"reference":false,"value":"medical_records"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การนัดหมาย"}},"sequence":1.0,"label":"การนัดหมาย","image":"","selected":false,"used":false,"rawLabel":"การนัดหมาย","missing":false,"reference":false,"value":"appointments"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การเคลื่อนย้าย"}},"sequence":2.0,"label":"การเคลื่อนย้าย","image":"","selected":false,"used":false,"rawLabel":"การเคลื่อนย้าย","missing":false,"reference":false,"value":"moving"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"กระบวนการคัดเลือกพนักงาน"}},"sequence":3.0,"label":"กระบวนการคัดเลือกพนักงาน","image":"","selected":false,"used":false,"rawLabel":"กระบวนการคัดเลือกพนักงาน","missing":false,"reference":false,"value":"employee_selection_process"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การบาดเจ็บจากการทำงาน"}},"sequence":4.0,"label":"การบาดเจ็บจากการทำงาน","image":"","selected":false,"used":false,"rawLabel":"การบาดเจ็บจากการทำงาน","missing":false,"reference":false,"value":"work_injuries"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_risk_domain_level_3","label":"Trigger - Record Created➛U Risk Event Record➛Risk Domain Level 3","reference":"","reference_display":"Risk Domain Level 3","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_risk_domain_level_3","choices":[{"label":"-- None --","sequence":-1.0,"image":"","selected":false,"used":false,"rawLabel":"-- None --","missing":false,"reference":false,"value":""},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ผิด HN"}},"sequence":0.0,"label":"ผิด HN","image":"","selected":false,"used":false,"rawLabel":"ผิด HN","missing":false,"reference":false,"value":"wrong_hn"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"เอกสารปน"}},"sequence":1.0,"label":"เอกสารปน","image":"","selected":false,"used":false,"rawLabel":"เอกสารปน","missing":false,"reference":false,"value":"mixed_docs"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ร้องเรียน/แนะนำ"}},"sequence":2.0,"label":"ร้องเรียน/แนะนำ","image":"","selected":false,"used":false,"rawLabel":"ร้องเรียน/แนะนำ","missing":false,"reference":false,"value":"complain"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.title","label":"Trigger - Record Created➛U Risk Event Record➛Title","reference":"","reference_display":"Title","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"title","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.description","label":"Trigger - Record Created➛U Risk Event Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"description","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_prevention_guideline","label":"Trigger - Record Created➛U Risk Event Record➛แนวทางการป้องกันการเกิดเหตุการณ์ซ้ำ","reference":"","reference_display":"แนวทางการป้องกันการเกิดเหตุการณ์ซ้ำ","type":"string","base_type":"string","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_prevention_guideline","usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_impact","label":"Trigger - Record Created➛U Risk Event Record➛ผลกระทบ","reference":"","reference_display":"ผลกระทบ","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_impact","choices":[{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"การรักษาพยาบาลยา"}},"sequence":0.0,"label":"การรักษาพยาบาลยา","image":"","selected":false,"used":false,"rawLabel":"การรักษาพยาบาลยา","missing":false,"reference":false,"value":"impact_1"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"สารน้ำ/ เลือดและส่วนประกอบของเลือด"}},"sequence":1.0,"label":"สารน้ำ/ เลือดและส่วนประกอบของเลือด","image":"","selected":false,"used":false,"rawLabel":"สารน้ำ/ เลือดและส่วนประกอบของเลือด","missing":false,"reference":false,"value":"impact_2"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ค่าใช้จ่าย/ ค่าชดใช้"}},"sequence":2.0,"label":"ค่าใช้จ่าย/ ค่าชดใช้","image":"","selected":false,"used":false,"rawLabel":"ค่าใช้จ่าย/ ค่าชดใช้","missing":false,"reference":false,"value":"impact_3"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ชื่อเสียง/ ภาพลักษณ์"}},"sequence":3.0,"label":"ชื่อเสียง/ ภาพลักษณ์","image":"","selected":false,"used":false,"rawLabel":"ชื่อเสียง/ ภาพลักษณ์","missing":false,"reference":false,"value":"impact_4"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"สิ่งแวดล้อม"}},"sequence":4.0,"label":"สิ่งแวดล้อม","image":"","selected":false,"used":false,"rawLabel":"สิ่งแวดล้อม","missing":false,"reference":false,"value":"impact_5"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}},{"name":"Created_1.current.u_severity","label":"Trigger - Record Created➛U Risk Event Record➛ระดับความรุนแรง","reference":"","reference_display":"ระดับความรุนแรง","type":"choice","base_type":"choice","parent_table_name":"x_1896436_risk_w_0_u_risk_event","column_name":"u_severity","choices":[{"label":"-- None --","sequence":-1.0,"image":"","selected":false,"used":false,"rawLabel":"-- None --","missing":false,"reference":false,"value":""},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ระดับที่ 1 Negligible / Insignificant"}},"sequence":0.0,"label":"ระดับที่ 1 Negligible / Insignificant","image":"","selected":false,"used":false,"rawLabel":"ระดับที่ 1 Negligible / Insignificant","missing":false,"reference":false,"value":"severity_1"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ระดับที่ 2 Minor"}},"sequence":1.0,"label":"ระดับที่ 2 Minor","image":"","selected":false,"used":false,"rawLabel":"ระดับที่ 2 Minor","missing":false,"reference":false,"value":"severity_2"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ระดับที่ 3 Moderate"}},"sequence":2.0,"label":"ระดับที่ 3 Moderate","image":"","selected":false,"used":false,"rawLabel":"ระดับที่ 3 Moderate","missing":false,"reference":false,"value":"severity_3"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ระดับที่ 4 Major"}},"sequence":3.0,"label":"ระดับที่ 4 Major","image":"","selected":false,"used":false,"rawLabel":"ระดับที่ 4 Major","missing":false,"reference":false,"value":"severity_4"},{"parameters":{"name":"x_1896436_risk_w_0_u_risk_event","dependent_values":[""],"dependent_values_map":{"":"ระดับที่ 5 Catastrophic"}},"sequence":4.0,"label":"ระดับที่ 5 Catastrophic","image":"","selected":false,"used":false,"rawLabel":"ระดับที่ 5 Catastrophic","missing":false,"reference":false,"value":"severity_5"}],"usedInstances":{"91090a3c-a1d7-433f-be12-096c29d74171":[null]}}]</label_cache>
+        <master>true</master>
+        <name>SiPH_Risk_Flow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="SiPH_Risk_Flow">d8f53e9c3b740350bc1ccdd643e45a78</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 07:39:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ccc9abd83bbc0350bc1ccdd643e45a90</sys_id>
+        <sys_mod_count>23</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:53</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=ccc9abd83bbc0350bc1ccdd643e45a90"/>
+    <sys_variable_value action="delete_multiple" query="document_key=ccc9abd83bbc0350bc1ccdd643e45a90"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=ccc9abd83bbc0350bc1ccdd643e45a90"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=ccc9abd83bbc0350bc1ccdd643e45a90^sys_idNOT INccc9abd83bbc0350bc1ccdd643e45a93"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>ccc9abd83bbc0350bc1ccdd643e45a90</id>
+        <name>SiPH_Risk_Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 07:39:08</sys_created_on>
+        <sys_id>ccc9abd83bbc0350bc1ccdd643e45a93</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 07:39:08</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=ccc9abd83bbc0350bc1ccdd643e45a93"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=ccc9abd83bbc0350bc1ccdd643e45a90^sys_idNOT IN08c9abd83bbc0350bc1ccdd643e45acf,44c9abd83bbc0350bc1ccdd643e45a96"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</model>
+        <model_id>ccc9abd83bbc0350bc1ccdd643e45a90</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_ccc9abd83bbc0350bc1ccdd643e45a90</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 07:39:08</sys_created_on>
+        <sys_id>08c9abd83bbc0350bc1ccdd643e45acf</sys_id>
+        <sys_mod_count>45</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:51</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=08c9abd83bbc0350bc1ccdd643e45acf"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</model>
+        <model_id>ccc9abd83bbc0350bc1ccdd643e45a90</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_ccc9abd83bbc0350bc1ccdd643e45a90</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 07:39:08</sys_created_on>
+        <sys_id>44c9abd83bbc0350bc1ccdd643e45a96</sys_id>
+        <sys_mod_count>45</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:51</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=44c9abd83bbc0350bc1ccdd643e45a96"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=ccc9abd83bbc0350bc1ccdd643e45a90"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ccc9abd83bbc0350bc1ccdd643e45a90"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=ccc9abd83bbc0350bc1ccdd643e45a90^sys_idNOT INc8c9ebd83bbc0350bc1ccdd643e45a18"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 07:39:09</sys_created_on>
+        <sys_id>c8c9ebd83bbc0350bc1ccdd643e45a18</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 09:08:57</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227bOBD9FUFPu4AL6OJr3trExQboNljb2X0IUoGSSJsoTboSpcRb5N93qIst6+LYsdx1nhKREnnm8MyZoR9+6gy5mOlX+gy5DOsdnXKJA47YbL3CMCzVsMPRUs0tEfeRFMFav5JBhDs6CcRyhpcrhiS8TBALYVAEPg70K7Ojx4hFeLoOb31YCb5PlsnW1LNpeH52zOGo37X7TkDD786TYzhR+i+OMZfwpk9D2GP9d/bBvTaBWW2czXoLyvwAc/3q4bGjr1AA20gF4WdpiiocHvHQyMKGZ5u2ZRmGNeyabt92Tcu3ETYMWLDMSQm3rKFmGzR+lpj72N/wUWEtwMi/42y9eWMBpKcMLdFzSP+F1YeGeo9gwO7hdG7z6GR0pMPeQlAP360kFTwdSXGmk4JFS/41xa+IxARFTOZEwkgUwnp4pSArEBkiMl2Ip0m+4WfKk+iySSY8xDZPSMqAupHEoSKcUAbUOyk3oYiCBP1kfH03uXH++Ti7/mM8cSbj6Wxyez0b3+gvSVzOj0itmCLMsDhpOC+b0/9MMVMHyKOlC2g6eugFdCU/epLGufpeOltFXwvu04SViqq9fCrcVXUe/T5ZG0ajsL3Cjrm4v43/qgo4HTxOt/0+Qj5GDbp1SUG3xchroMkaEorR7VNwNnKIhLuG8T+JODOnt2r4CXEZOlI4yPedAkuQ8rCwClH4mN1s94NxOp+D7ClfRTJ8VdRpbC+vKjiIOHzgbM6jquOEtg1/X2gIaB4gC6f4R5SS/gEsieRUZfjJl2yDScQ1wTUvCoAjqcExa/lmWgJSSYPcLtE8IxoWZtiTBW2Q+7D49CcNQ8rnhWCasCQvVMGwdRFRbrmnYHhsM8WrRxKX4iml+tF5bpqEuJhYxkBluWnYLjGNgdFDxLcNw7MKeV4F04hSlgRzlnw/LtvDRKrsgNMvU5yBN4q5cpCU4908yElQEslM5bodaGZL0CwFrWSO9lHuuJFlOnyzq859obXcGSA/RvCFn8d4SOU/wB8JE0/gu6d7IxEBngci4n7ZlNQWGoW/O2+cxxVd5H3fj2L7hvZbdqi/X5pDbg8llzXi6xa80SamO8JdbIAl2uCGbm80cj1kETLoD7BllrxxC6MW27vwxFeOPa7TTZM/1go5rtP/Ec54AsCKSx4N8HR/zIRZ647p3PvwwacF5g5ADRymnK5ih3NGfZzPtZvtla3jbX6fmvFkOPJ65mDgDeDGAxlPuthFZtfqodGgbw97pYyvQNkHU9Yw80vuQeE6TIA0uMF9OnVZF/tzyjbEUqpydHINTz5H6X6F8qlOSEv8RQSaYle73b6oTTEUw+RifK6aLuSiUs0ByScY30GiOsOvgn+oQXfGixiHm8IhxDUgu7Teo6SoePcQTr6d4e6wNyJ2vR+RUZ0fbcE0w7z4XuRAKcSNoqprSg5NzLg2vxu7iDfkVkkmxfZiT//TFilm66RY5yPFPrnnynOx8Ur6FrDvqN4lTUhrRU9w7AhSa9uUaNlPk9jX3LUmFxi4ZdBlw86agnHGupJ2z5WqB8Na1vycraCpMymTciM0mNCCX0LLeapaSTft3q2xP0C9nt3QaY/Kd+s6QK/gvfgad7RE4jrF7S10x61bXrO21BUSalcRBxaxVqOur2SnRV1by16L+vQqte+XgRoUF1p/Hv8DEDId4+QfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=ccc9abd83bbc0350bc1ccdd643e45a90^sys_idNOT IN16989c603bf44350bc1ccdd643e45a30,1e989c603bf44350bc1ccdd643e45a31,36e6dce83bb44350bc1ccdd643e45a66,66bf30f13bb80710bc1ccdd643e45a86,7a56002c3bf04350bc1ccdd643e45a78,831e30b33b3c4310bc1ccdd643e45a9a,ab4e77543bb04350bc1ccdd643e45a70,dc202f373b340310bc1ccdd643e45a77,eb7847ad3b34c310bc1ccdd643e45a30,ee1ac2593bb00310bc1ccdd643e45afb,f256002c3bf04350bc1ccdd643e45a7a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 11:03:49</sys_created_on>
+        <sys_id>16989c603bf44350bc1ccdd643e45a30</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:53</sys_updated_on>
+        <ui_id>377fd104-381d-49a1-842c-ba4f96dce976</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5Wf2yhpQmn7NtEhTWIgsY0Xhqwb+wYsnI/ZTqGL+t93kzilAsRA4wWtT/H9yjmn98SXDVOSLVmCMowW0UzEURxPw3A6T6J0FqfRVMaAGLExKyBHqjQoSiPpvAZdt4GmOTIIDiWPAlEbg4Xbbikvla00bC58GUXEjdKS8mx5eTVmFRia6NCwZfMo9VpIGlLUVHo+YHqM0W2q9ixLUeeEi6sheOI7Vz4z+rKiDDW1cKJwzPDeYSGRgGSgLY5ZDoUEV5oNWzpTU4BIy7NCb3YVN6pwPdEc7q36TW9OwrYuQ2ImvAi7I/cC9eFsBQ6+0WTharPTq1QCba+JxAxq7Y72Y33BWeVUWfQtDlI9dJe6zovTXhG2G7D3f9SWQGDV8myR97Sybzfl3fkA8lgVnSSeoi4F6N0JnDMqrV0Lp2GosdM4h6pSxTWvTLlWXTNByYNrTYcg0+UdvdOq6yIA0eIOSFUIjim+6sIXYFRL4iuNoebtmNmNPdJg7QMV0pD/qlskPTFPgXcqdBLwbhPaZmFU5T7Rq9bogW/HfunTg5c2TCweFmpv5sPi3/Novpgl8YwbZW/5HQ953T/iuhX0iQV+jM4pO/rss2+zwyvADnb43i3B8+C9I57ETvZ7R6d9wvvh4N38MP9IfvA0Prwh/maDcPrih3Zvk7rNt3sWcGBv7c86DGPZNBkkMYoknaQyyibJXMjJAiGbHM7jNAnDEA6FDPpP9XMXxD/NepuXXsF48NKxQi3tMxIMRsKcSDjkvSSPzOSTowuf3F0w7+aoaBZ2vw/kq//mnrn6A+wfcw1eCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=16989c603bf44350bc1ccdd643e45a30"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>12</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 11:03:49</sys_created_on>
+        <sys_id>1e989c603bf44350bc1ccdd643e45a31</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:53</sys_updated_on>
+        <ui_id>be69bcec-5214-4789-8e75-498f26e8b41e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW+jOBSG/0qX6ziLwRDTu1HSait1p1Kanb2YD3TwR2MNgQwfbbNR//sacAoJaabdSStV2rv6mOO85/V5euDz2lLcOrVIwAQFgukIO7aNbd93GeAocn0W2ZEg1sBKYCH0k5lgacb1+hbisgqs1xKIKxiJUMSxRIQyjgIBEo2oGxHbtmHE+HBa5z086Eyu8mUMq0/mAB1hcxXzTCTW6eevA2sJmf6tQmTW6Xpn67liY4hErB+dbtTuqi9Wy2rNU1YuRFKEahO8NJkTs3NyMdE7OqmSgweWuC9EwoXWISHOxcBaQMKhSLOVdVpkpQ5kAvhVEq8en5irpGjqXMB9rv7RP+w61XNS6MKY8eBxGRp/mrCcQAHX+mRWlNmjXaliIm8s4UJCGRfjbqx54GpZqDRpUgqI4k12GpeL5GNjiPV4QOc6ylyLEMuqzkp5U5a8nqd3043Ic5XUjpgS45RB/LiCoshUVBaVnLVVqtk+s5vwfrulivX1h7XoME/LrDZpeja+mk7Cvz/Mxn+cTcPp2fVsejGenVUZIhb10QtYLlVyEy6z9FbVCnW9i+FNrBdDGad3urBc3SRDYJU5Q311MDzX8Ukd/gSZqn70T32MTq5U/pWoH6W4qBtPSuxi30cY2y4iOPJRQIWHbOEB8Rzie75jPQysfJWPY8jz1mN9ueGPsrKocdx4G9bX05RZd2iVzDK1LD5oebfCOPow2GDqHex8aBu9c2aL6n2IaeAT1w8zlX8P70K7+aOA/Hufy6neOpk1Wy8E9OcyN4DO6r7cL9sw2otddnNPPjYbhlDnMKEm0iLa9PYeQqn9jgg1Zf06oltebxO65bbKw6ZPjej61LfC0NFdTEnkIj1ePEQCKRG1KUFEgM08h48IZv8Bw5/Cd3jsyLaLWZpwVdWVd+DLCyjEb19K23Y58r51l3hr5fRRfFHuUYep7LA67pa1r1QDbC92ue8AA6x7rJFavWm8I2SPNVS3zN4mdsvuNyFTcOpHnk2RkJQi4o4oCrDjIN8HjjFhXNqvOyBtfqibZec9tlALkZZFKGO46VBq9+Hb/G97GVfPULLh6iyp/7UaRU9KNHRFaRoLSHZnoW6n38+NUoMWeeEsPMTWOyLraMOwdXpnEna9fhOuGAOqRxugwGUCET9iiEomkSsiT7peRKOR/QoTjx3u4aDfqrzMoL7FlqgjfPA9Q8eGpUkr4GlphqT6bnbjl/2DDE7e/zj9Ek49u3e+ANuN12JqrvMmsMqrrtAM9ykTGEZeVH3UASJOgBEExEGBL0aCSOq7ELwCZRQf7G7Zb+WczQUvY3Fcyp6hY0PZdSvgaWmGsrbRtwGbduKGMP9ohNHeyyBbJF1x+3jrVPUuuZPXAjI2P1ciru7TfMU9QWP3WrZB7F7M20w3x8EuFwxhrl8dieM7iLpkhEYBjWyiWy9yxRG5+/ovhR34mvUUAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1e989c603bf44350bc1ccdd643e45a31"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2b3a6335531003003bf1d9109ec58759</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 10:56:29</sys_created_on>
+        <sys_id>36e6dce83bb44350bc1ccdd643e45a66</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:53</sys_updated_on>
+        <ui_id>fa43ec4b-bd1f-48cd-9eaf-783b4000a7cd</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VwW7aQBD9FbRnRG0cG8KtSsSpSaQkSg8hWGN7DKsutrO7DqGIf++sdw00SVPS9pBIlTiwM7Oz7z3eDLdrxjM2YjgIIAqCMAx8zwvok+R+dux7x5iGw0GYsi4rYIFUqUF9izUkAin2AKI2wcfYHx5HR0EUS07pZezZL6aYyjKuKgGrG1d9SanOtU2lcy4yiQUb3d51WQWSXtEo2Wj9JHUoTAEJCiq9dhBfgq1XlY3RMW4KbOzL/t3OuU2UMjN4vC7DR41FhgQkB6GwyxZQZKBLuWIjLWsKSITsohCrbcWcF5oaMlP7qPh3enbombociVmKNrc9xk4pG85PQcMVdU51LV1pOi95ispqkmEOtdAn+zFbcFFpXhb2imVtb5eiXhTnVhK2bdD+MBSpFYHAyvA0yB2N/GpeLi9blGNeNJK4pChTENsTaC15UmuDZ80SoH4tAOcGFLig5vECqooXs7iS5QNvGhK+RW8m6NDLRbkkIIrPih6khkyPpIbemOKnTfgGJDeNz6gNXd50mVqpEwFK7fiRsPF9bdBZto5XbKUxV1LJK/2ZHnhAR2HTdTPRf9VsUbIzV85RZHEzDGpvKpQGjZOabmb+1JBX9rBen5BRNGax30trSZrqzWaq5qXUhnIDiQjb4nEtci6EUayZmc4l3tMzupOXstNM0hkUMEM5JeYkSyPtTJZ15R6btOM3YaMJ27+hJqw7sWibXB+jBMLMC4PUt4SjYIhhBL6fesOjflNOIsc8O7B+83z4/4uyefPaO8CJ7dobGyt2blorvmzQdv/hgiTQaBNPd6BL2l67Pei/vgdd5JBFGIWe95F2oV3xf7wK38va2/sn/M0CzPPXbDcY7Py1BK73Fp/3fOybzm82/gEIWuN/tRB+BuSMnpSlQCieOpx+z09jh8u5u//P3H30kaz9t3/z78Xbv3L03Q8vOKej6AoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=36e6dce83bb44350bc1ccdd643e45a66"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 11:07:11</sys_created_on>
+        <sys_id>66bf30f13bb80710bc1ccdd643e45a86</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:53</sys_updated_on>
+        <ui_id>ce208a5b-5606-45cb-8169-91c1b2bdfbde</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TW2/aMBj9K8jPKEoIRcDbBEOa1LUS7XjpKsvYX8Cac5ntcBniv+9z4gCjHaJSH1ZpPMXfxT7ncM7TjkhBhqQLIowGUY/HURx3wrDT70bzXjyPOiJmABFpk4ylgJMaeK4FnldMla6w2400MAuCRgEvtYbM7vfYF9IUim1nfgwrfCmVwD4ZPj23ScE03mhBk+HurHUtJMXmoHB02mA6x2i3hTuLnJcp4qKyKd76zbHvtL6MsYNLDk4UtglsLGQCEEjClIE2SVkmmM31lgytLrGApMV9praHiaXMbE00ZRsjf+HL3dDNJYDMuBfhcKReoLqcjJllD3gzt6U+6JVLDqbWREDCSmVHp7V64L6wMs/qFcvmqtnOVZlmd7Ui5HDByf9RGgQBhePpkNe0kodlvp42ICcyqyTxFFXOmTqcmLVazkvr4OwIKKg0TllRyGxBC52vZLWMUNJgofAQJCpf45tGLrKAcYc7QFVZMMH6uCrPmJaOxFe8Bpf3bWK2ZqSYMUcqqCH9WTokNTFPgVYqVBLQyglumWtZ2E/41Ao88H3bmz7sXHQYHA1Ved2cmF4aapn5QbnKDYjvZRjGwun30vcXJt+WhyvQNnmYSFDCvALf58FCihAt0JrOn5F49M3WzDcPqXi3WES9sPr9D8e/G475zSW78cHRXSd3HgOyoVF/0OvGPaolun9NQ1rWn7Bygr7IybfWFLutz777tmxcAbbJxmNlgtfBN/E4r92e7rbu6oaPxc27paL/kfLgaXz4QPwtBs+/AcrEs3oaCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=66bf30f13bb80710bc1ccdd643e45a86"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:44:07</sys_created_on>
+        <sys_id>7a56002c3bf04350bc1ccdd643e45a78</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <ui_id>86a96623-ed8d-4aa5-a6d0-b0932ac6adbc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW/iOBSG/0qVa8zGiROc3o2Aait1pxIwsxezo8jxR7HWJEw+2rKo/32dxCGBUKbdoZUq7R05/uA97zkPh3zbWpJZlxYKKMcEQTyCjm1D2/ddSmAUuT6N7Igja2DFZMX1zpTTJGX6+Z6oogxst+OUk5yzEA5pkaY8zp+e9DqT2VqRzVezTUfoUiqm163Lb98H1pqk+sacp9bl9mDppZIUibjSW2eNpkON+WZdPrOEFiutK5RN8MacnJiVi+uJXtGHSjlwYPHHnMeMax2CqIwPrBWJGcmTdGNd5mmhAzpndhurzW7HUsZ5neeKPGbyH/3FrlPuE1wnRo0Hu8fQ+FOHxYTkZK5vpnmR7uxKJOVZbQnjghQqH3dj9YbbdS6TuD6Sk0g1pxNVrOLPtSHW7oJOOYpMi+DrMs9SeZ2WmC+Th1kj8krGlSMmRZVQonZPJM9TGRV5KWdrFXJxzOw6fNxuIZUuf1iJDrOkSCuTZtPx7WwS/vlpMf59Ogtn0/lidj1eTMsTXPHq6hVZr2V8F67T5F5WCnW+q+Gd0g9DoZIHnVgm7+IhoaU5Q106MrzS8UkV/kpSWX7pH/oafbhU+SWWPwp+XTWeENCFvg8gtF2AYOSDAHMP2NwjyHOQ7/mO9TSwsk02ViTLWo91ccMfRWlR7bjxNqzKU6dZdWh5mKZynX/S8u65cfRp0MDonex80jZ6584WyMcQ4sBHrh+mMvs7fAjtsKg/8vuy0j00v1zM9OrF1Ky+EtOfi20wXVTdeVy8IbUXu+mevfhcLxhOndOcmkgLat3hRzjF9gfi1KT166Dueb3P6Z7bMgvrbjWiq1vfC0ZH9zJGkQvcCHkABUIAbGMEECc29Rw2QpD+Bxh/iuDp4SPaLqZJzGSZV9ZBMMv1QPyrsG2X4T5vB6tnHYuiw9u4K+2YXANdL3Zz7AIDnXuu4Yhs+yNhd67xuGf2PnV7dr8LXZxhP/JsDLjAGCB3hEEAHQf4PmEQIsqE/bajzmanull0/nfmcsWTIg+FIncd0uw+Xs3v0+u4eoGShqtpXP08GkXPSjR0RUmiOIkP55lup9+ujFKDFnrlPDvF1gci62wDrXX6YJp1vX4XriglWI8nAgKXcoD8iAIsqAAujzzhehGORvYbTC16uoeDfquyIiVVFVuizvDq9gIdDUuTVsDz0gxJVW0O4zf9iwxO3v84/RJOPbsP3uXahbdiaqnPTcgmK7tCM9ynjEMy8qLy9YwA5AQQkAA5IPD5iCOBfZcEb0AZhie7W/RbOaNLzgrFz0vZC3Q0lM1bAc9LM5S1jb4P2KwTN4T5ZyMM9/4M0lXcFXeMt05WH5I7MeckpcsryVVZT/Mm9gyN3bLsg9gtzPtMN8eBLuMUQKb/OiLHdwB20QiMAhzZSLde5PIzcvf9XyEc7WalFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7a56002c3bf04350bc1ccdd643e45a78"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:57</sys_created_on>
+        <sys_id>831e30b33b3c4310bc1ccdd643e45a9a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 02:51:14</sys_updated_on>
+        <ui_id>91090a3c-a1d7-433f-be12-096c29d74171</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=831e30b33b3c4310bc1ccdd643e45a9a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:08:57</sys_created_on>
+        <sys_id>ab4e77543bb04350bc1ccdd643e45a70</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <ui_id>dd1877ad-5c4b-47c4-aebc-a123cbe34885</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPEYoJRJS3CYY0qR9Su/WlVJZjX6g152O2Q8sQ/303jkNRizoq9WHVeML3wz7n+B7nbkuUJBMyBBnTM5qKhCbJII4H4yHN0iSjA5lwAEoiUvAcsNKAKI3E9Zrruglst1MD3IFktC9qY6Bwux3mpbKV5pvbUIYR8aC0xDyZ3N1HpOIGd3RgyGT7InUqJM0z0Fh63WF6idFtqmYtS1HniIupLngeOmch0/s2www2NXBoHBF4clBIQCBLri1EJOeF5K40GzJxpsYAkpZXhd7sKx5U4VqiOX+y6jeePIybuiUgMxFE2C9ZEKgNL2fc8RvcWbja7PUqlQDbaiJhyWvtpoextuCqcqos2hbHM911l7rOi8tWEbLf4OA+aosgoGp4NshbWsubh/LxugM5V4WXJFDUpeB6v+LOGZXVroGzJaDBa5zzqlLFilWmXCvfjFDy/krjor/U5SOeadWq6HPR4O6jqrw/x/jMh2+5UQ2JC9wGm3cRsRs71dzaZyqoIftVN0haYoEC8yp4CZifhKZZGFW5L3jUGgLwXRSGPhu9NWHi7HmgDvZ8HvwnRsdn6TBJmVH2J3tkMavbv7BuBH1lgR+9a8z2vobs++xwAtjODt/9EBwHHxzxKnZ+2Nu7bBPBD6MP88P4M/kh0Pj0hvibDeLBmw/twST5ybcHFkAQiNCzXJmyrhZ1HCdyu+gmf0EmC+KH/oIXfAXGLki0aNt9bgBpxnGyR4mgcYLNePAYRimnVMTj4cCXI198uU+sP/Lp+UdRvs//J9xS5/+5Ai3tkWvrzA850nbA2mt88QCEZO82JPcfxQ97BWga+98negv+m2/j/R/uk4ChEgoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ab4e77543bb04350bc1ccdd643e45a70"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 03:55:50</sys_created_on>
+        <sys_id>dc202f373b340310bc1ccdd643e45a77</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:50</sys_updated_on>
+        <ui_id>4666045f-bcbf-4bf5-928e-9d3a2306affe</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTY/aMBD9K8jnKEoIi4BbBUWqtN2V2JbLdmU58QSsOh+1HT6K+O+dJE6IYLXLSntB5ZSZN2O/ebxJng9EcDIhA+CeP/aHUeAHQd/z+qOBHw6D0O/zgAH4xCEpSwArFUSZ4hhvmCzKxOEwVcAMcOq7UaEUpOZ4RJwLnUu2X9oyzERrITniZPL84pCcKTzRgCKTwxl0LSXJQpBYumg4nXM0+7yMeRYVCfKiokne286ZRXrfZohgU0nH9xwCOwMpByQSM6nBIQlLOTOZ2pOJUQUmcGj+mMp9W7EWqakHTdhOi79488Ar62LAySIrQhtSK1CdjmfMsCc8OTKFavXKRAS61oRDzApppt1cXfCYG5GldYthoWy6M1kk6UOtCGkP6PwfhUYSkJdzlszrseKndbZdNCTnIq0ksSPKLGKyjZgxSoSFKekcCEioNE5Ynot0RXOVbUTVjFQSdyUxcGOZbfFOLVapy6KSt4uqMneO+VmVXjIlyiG+4zHYfHSI3uupZFqfRkEN6Z+iZFIPZkeglQqVBLRyQtkcKZGbL3jVBizxo2NNH9695bBofDJU58yT8XfUH42Hg2BIldC/6ZZ6tKgfYVMKerECP3sLRHtfLfqxdbiCbLMOPyoTvE7ebsRF7r7b23uoAbsPd5+2D6Nb2gc7xs0vxHtr4PXffNF2nFQ5X3dWQBt88f8qPC/g40u/n6Ef8/sVrBq/zwVIrl+h2ZgdEqRlgNa0zwxvwd7Sgu1H4NNc7w+96ndD3v9vvgUv/wAXORDbAgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=dc202f373b340310bc1ccdd643e45a77"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Assign Risk Action">9bd5bb1d3bb44310bc1ccdd643e45ad8</action_type>
+        <action_type_parent display_value="Assign Risk Action">64733f553bb44310bc1ccdd643e45a87</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9bd5bb1d3bb44310bc1ccdd643e45ad8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 02:26:14</sys_created_on>
+        <sys_id>eb7847ad3b34c310bc1ccdd643e45a30</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <ui_id>82b7c41a-028d-47d4-92ee-690be9e0b893</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1T0WrbMBT9Fz3bxnbs1MlbSSkMthXWrS+lmCvpOhGTZVeW02Yh/76r2klGQ0sKexp71Ln3Suecq3O/ZUqyOZNc5pwncsJ5lk2SmItECCmn2QSzHCSygBmokTqt6n6WuEbjym7TlTQdsDXo3te224VFcCjLJBK9tdQUDU27HbVJ1bUaNnfndYuV0pJANr9/CFgLlt53aNl8+6p0rgANHPUbCt4R5zatL3XOKrMcz5/Hq273YGOlp5YEDJ8dGonEqQLdYcBqMBJcYzcHhFTLG6OPwEoZR7cx3/zcqV/0XhHHse+skHQKHKqHYzlaOcDVFTggKr1wvR1bxapRArvBIYkV9Not/sSGhpvWqcYMIw643k83uq/N18EUdrhgvzlC+o5IYOuleu6jkOp21Tx927O8VubFlbGoGwH6cAJH3vHeeT5b1qvvr2wekBOjUWPt11ND2xJStrZZq5dXiHQdLTUdoko3T8SuU0sTgfAKI1oBRNeEX73Ad2CVl/uFrqFh/9wPox57/OQ/U5GnKaQ5D6e8SMKs4NNwVhU8jHGG0zTFBCaS7QJGf2ShoeuORtGGysfeyxxsGw0qB4/9iLCqdZdEao2jF7tgDGFSvfeH8eL4T0VjpPK6yiF6xwiexuzDUTqDxj5KpzzeJPiRGKX/Y/QvxEjK+KLgKMNEpFWYzeIsnOU8D5N4mkmeiwom/C/G6OE33qWcfM0GAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=eb7847ad3b34c310bc1ccdd643e45a30"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>b241a2f6-0c24-4b13-93e1-333630a33f3c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 03:15:10</sys_created_on>
+        <sys_id>ee1ac2593bb00310bc1ccdd643e45afb</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <ui_id>04ff2fc4-843d-4840-ae16-4c9dcdcfe3c7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5GfqyhpSkX7htpVmsRAKhsvDCzHvgVvzsdsp6Wr+t93nThpBIgVjRe0PsX3K+ec3hPf7IgUZEpGIKJ4Eo95EifJMIqGp6M4HSdpPBQJA4jJgOQsA6zUwAst8LxmqnKB3W6mgVkQNA55pTXkdr/HvJCmVGx77cswwh+kEpgn05vbASmZxokWNJnunqSOhaRYCgpLly2mpxjttnRnUfAqQ1xUtsFz3zn3meDzHDPY5ODE0YDAo4VcAAJZMWVgQDKWC2YLvSVTqysMIGlxmattV/Egc9sQzdijkb/xzaPI1a0AmXEvQnekXqAmvJozy65wMreV7vQqJAfTaCJgxSplZ/1YU3BZWlnkTYtlqWq7C1Vl+UWjCOkG9P6PyiAIKB1Ph7yhtbp6KDbLFuRC5rUknqIqOFPdiVmrZVpZB2dHQEGtccbKUub3tNTFWtbNCCUL7xUewpUqNvhOI+/zkHGHO0RVWbjA+LwOXzMtHYkvOAab9wNitmammDEHKqgh/VU5JA0xT4HWKtQS0HoTXDPXsrRn+Ko1eOD7gV/69OS1DeOTw0L1Zh4W/5HGp5PxKBlTLc1PuqERrZpHWDtBn1ngW7DEbPDJZ99mhyPAtnb4Wi/By+C9I57Fzvu9wUWT8H44eTc/nH4kP3gaH94Qf7NBNHz1Q9vbpHrzTc8CxuKH/3sVRYk4uUNSjq9pzkv4ARxvhSDd9tY+OCudDMjjmTv+adbbvHQE49ZLCwlKmBckaI0EGZKwQBtJnpjJJ4Nrn+wumHdzVDyO6t8H8tV/c8/c/gHFlk1fXgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ee1ac2593bb00310bc1ccdd643e45afb"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 09:44:07</sys_created_on>
+        <sys_id>f256002c3bf04350bc1ccdd643e45a7a</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <ui_id>ffff389f-d076-4fc8-93b9-6bc0d75e8a78</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXXPaOBT9K4yeCSvjjxjeMmGz053ddoakfQkZjyzJQV1hU0tOwnr473ttydgFQmGHPqTtSya6V1c+9/gcyeK+RIKhMboMkyEfjYY4djB2MQ59ikOXx+5lcOkSilEfpWTBYWbOaZYzGD8RWVSBsrzOOdGcRc6AFnnOU71eQ54JtZRk9clOgwidC8kgj8b3D320JDmsqHmOxuVW6lhIksRcwtRpg2kbo14tqzHLaLEAXJFogn/ZyonN9N5NIANFFRzcR/xF85RxwJEQqXgfLUjKiM7yFRrrvIAA9Mw+pHK1mTEXqTZ9LsiLEv/Cg91hNS/h0Bi1HGyGkeXHhJMJ0eQWVqa6yDd0ZYJyZShhPCGF1NfdmJnwYalFlpoSTWLZVGeyWKTvDSFos0DndRQKQPBl1WeF3LSV3M6z52kD8kakNSO2RZlRIjcjonUu4kJXcErEJa8pXpDlUqSP0TLPnkRdDFAWg0cJg0Eis2d4phKP6YDQCvcAWCWDG4hP6vAnkouqib9hGShe95FaqWtJlGpbAQ6jL0WFxDRmW4hqFgwFVR3NxVJfwVOeuMW87lu5x/SgtmgrJbNcq/aXyAlHgecGUS7UP9FzhKPC/MufKhp3dP+xN4Vs73ebPc0DR+BsPHBngW7htg6oh1Gd+9oAdVnvvUlY/TuH9W8jrQGMcvboP8RvSP+2rTdvgG9pn3uB68Ofy8TFztDBIQ/CkI4woWEQ+J7baggQQA9ERvCqFazduuAM2/sRMBppX1kcvWmD41WAVu4KXkz6uCX12yZoZT48Ueav7/NO8DMJvRB3WyybyA7P38cR1eM+puJLwd9VOgqGcTDCIbtgCY4vvND1Lwjl+IIHjs99FlDfcb+Di7BzaGdm4R6RJoLL7odTk9g1UydzmqmOQLVjqhsL6zW41lL1cN8JUtdvnSDns1aI8Vvy1s/0EUUPio13DpLPWZGnBxwQzYWqlfGqEzozTnPEESAbR/xpUG4bYhv8//GD+8sPP74fPP+g1Dof5xtV0yxlokKsOq4wOzNXU/6ZU62u0tUf92WpNNGCDkKS+DQkoRsn2HN9HFOHUsbgRsI9n4yC9fph10VnWPE01x1BxebuXkiuvkWN9Vz7vWeLur5rvxJt0nrPO9dt/o1Z7we/zzTBCuo+0UB4n1nX7fF1UKPJqNUkK4BYors/A5QzZNqdofEMpVnKZ6g/Q9WsqBJlHYYZ0NQmUcfKtRkXObHlTmfY1jKyUvVMReecgaLr6FeRqLaQjZ/jF7cjGGlcOyl4b2Io2SWpuYQ1OA0rYuekvLUT6pV+uxPdE9M/24np/TLtOa5c0eZSAsch7JlnvFM9/AdiWBE0hhYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f256002c3bf04350bc1ccdd643e45a7a"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=ccc9abd83bbc0350bc1ccdd643e45a90"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=ccc9abd83bbc0350bc1ccdd643e45a90^sys_idNOT IN2e1a06593bb00310bc1ccdd643e45a00,e21ac2593bb00310bc1ccdd643e45afe"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9a1ac2593bb00310bc1ccdd643e45a18</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>b241a2f6-0c24-4b13-93e1-333630a33f3c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 03:15:10</sys_created_on>
+        <sys_id>2e1a06593bb00310bc1ccdd643e45a00</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:53</sys_updated_on>
+        <ui_id>47bf116f-221a-4a79-a9ce-6c79c5735fd8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">de1ac2593bb00310bc1ccdd643e45a14</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SiPH_Risk_Flow">ccc9abd83bbc0350bc1ccdd643e45a90</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 03:15:10</sys_created_on>
+        <sys_id>e21ac2593bb00310bc1ccdd643e45afe</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:52</sys_updated_on>
+        <ui_id>b241a2f6-0c24-4b13-93e1-333630a33f3c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWaAsy69b4CBAgbQBmiCXNhBWJBWzpUSVpOy4gv+9Sz1sI3HQBs2xOomz3OXMiAM1RNeuqp290xfWyseSLL8+BESWHsP3hpRQCLIkTJdcOqnLtAUCsgFV+4IR3wVzgiPEpa0U7O5fVthaKm5EP70CgzOcMGTZPCtJjo05hTxasIjF42k8pnQ8n0TZNM6iMY9BQIwDFWRC4dbVQOvDdYsEr/J1u8rj1hlZPvbr637K7QBqwz2riAZEPDlRcmS/zEFZEZACSg5Om90BMQL4TamOwFqWDscRv/nJyl944DhJ/MZcoEQmuuJhmfaOdXB+CQ6QSs1cbfqtbK0lE7Yzh4scauVWp1i34abyUrsWB5kaurWqi/Jz5wg5DBg+ECK1RRKi8ko99V5HfrvW2y8DyytZtq70RaUZqMMKHHqX1c7zaYhQosBBaQFVhY6mldEb2TYjlyJ8VLgIc6W3eKi/bSEwTzxEYyG8Qvyyhe/BSK/iE47B5o5mBlaytL2ZOA5tEmQfELuzKwXWHkWiu+nP2lPsJPfi0s4f38KMrNwFnrwRvY598PKin9zxpsnxieeLfMTpbDqa5Gw+WsTZYjTNGOWzRMxhNg+RLeoFlVoHTuz332pKY/56QN5r7NvStYAkTyKanE/XZHouXWdy9cZIjf8QKf89/zJRlNL/kfrnSEmbdkHotbWHv2OiHnx8ujMPXjNpkdqdxz4Ofxhf2OHlkuwU2mrzw4s6YvvfhUI5easGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=ccc9abd83bbc0350bc1ccdd643e45a90^sys_idNOT IN131e70b33b3c4310bc1ccdd643e45a28,171e70b33b3c4310bc1ccdd643e45a29,171e70b33b3c4310bc1ccdd643e45a37,1b1e70b33b3c4310bc1ccdd643e45a2a,1b1e70b33b3c4310bc1ccdd643e45a38,1f1e70b33b3c4310bc1ccdd643e45a39,531e70b33b3c4310bc1ccdd643e45a3a,571e70b33b3c4310bc1ccdd643e45a28,5b1e70b33b3c4310bc1ccdd643e45a29,5b1e70b33b3c4310bc1ccdd643e45a37,5f1e70b33b3c4310bc1ccdd643e45a38,931e70b33b3c4310bc1ccdd643e45a39,971e70b33b3c4310bc1ccdd643e45a3a,9b1e70b33b3c4310bc1ccdd643e45a28,9f1e70b33b3c4310bc1ccdd643e45a29,9f1e70b33b3c4310bc1ccdd643e45a37,d31e70b33b3c4310bc1ccdd643e45a2a,d31e70b33b3c4310bc1ccdd643e45a38,d71e70b33b3c4310bc1ccdd643e45a39,db1e70b33b3c4310bc1ccdd643e45a27,df1e70b33b3c4310bc1ccdd643e45a28"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_feedback_channel}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>131e70b33b3c4310bc1ccdd643e45a28</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>1abc922a-77b2-4910-8bb1-3f967d0a0a07</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_risk_domain_level_1}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>171e70b33b3c4310bc1ccdd643e45a29</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a4044412-3198-4333-801a-7c420922c0fe</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_effected_to}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>171e70b33b3c4310bc1ccdd643e45a37</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f0d2cb44-41ac-4476-ae31-110f8803116d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_risk_domain_level_2}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>1b1e70b33b3c4310bc1ccdd643e45a2a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>2e01b66e-eb27-44b9-a515-927904f82933</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_place_of_discover}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:59</sys_created_on>
+        <sys_id>1b1e70b33b3c4310bc1ccdd643e45a38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c53b27e0-8048-4150-9326-2e3617bdf487</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_sys_created_on}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:59</sys_created_on>
+        <sys_id>1f1e70b33b3c4310bc1ccdd643e45a39</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>418dc611-0a64-4e9d-86f8-d00b141c5558</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.description}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:59</sys_created_on>
+        <sys_id>531e70b33b3c4310bc1ccdd643e45a3a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a7714bad-3786-4a05-93ac-2736f520979c</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_impact}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>571e70b33b3c4310bc1ccdd643e45a28</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>25cf3f5a-aea3-4f6a-aa02-94e2fc7bbe73</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_prevention_guideline}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>5b1e70b33b3c4310bc1ccdd643e45a29</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>03022448-c61f-43bd-9f1d-807e1cab1b69</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_hn_number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>5b1e70b33b3c4310bc1ccdd643e45a37</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>30d3fa12-58d8-46b6-b13a-cb1581c60223</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_sentinel_event}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:59</sys_created_on>
+        <sys_id>5f1e70b33b3c4310bc1ccdd643e45a38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>14c2b4da-8777-4cc4-b168-3947d119590e</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.title}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:59</sys_created_on>
+        <sys_id>931e70b33b3c4310bc1ccdd643e45a39</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7a6624ca-6531-4600-baae-2d812581ae21</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_severity}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:59</sys_created_on>
+        <sys_id>971e70b33b3c4310bc1ccdd643e45a3a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>801855a0-976e-4e16-899a-fd450a830bdd</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>9b1e70b33b3c4310bc1ccdd643e45a28</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5bc57161-9f73-4469-a0fa-38f9954b6914</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_feedback_channel}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>9f1e70b33b3c4310bc1ccdd643e45a29</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>6f0ed5a7-ab4c-43b6-afc4-0f27d42959a8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_discovered_on}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:59</sys_created_on>
+        <sys_id>9f1e70b33b3c4310bc1ccdd643e45a37</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5aa77d54-8204-45a6-b11d-cfec3935e1f9</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>d31e70b33b3c4310bc1ccdd643e45a2a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f3736e66-8094-493b-9a00-9d0c730add64</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_risk_domain_level_3}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:59</sys_created_on>
+        <sys_id>d31e70b33b3c4310bc1ccdd643e45a38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>b5b7e229-f10b-45ec-ae9c-12b222fc67d1</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_ipsg}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:59</sys_created_on>
+        <sys_id>d71e70b33b3c4310bc1ccdd643e45a39</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>de3d43e7-b453-4154-aa39-556d5fd080d4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_department}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>db1e70b33b3c4310bc1ccdd643e45a27</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a2f1c831-91fb-466a-abdc-7587fe432316</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>ccc9abd83bbc0350bc1ccdd643e45a90</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.u_occurrence_type}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 16:07:58</sys_created_on>
+        <sys_id>df1e70b33b3c4310bc1ccdd643e45a28</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 16:07:58</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>9ca50b61-4f62-48d1-8ac6-583239d1849b</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=ccc9abd83bbc0350bc1ccdd643e45a90"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ccc9abd83bbc0350bc1ccdd643e45a90</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 07:39:08</sys_created_on>
+        <sys_id>00c9abd83bbc0350bc1ccdd643e45ad7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 07:39:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ccc9abd83bbc0350bc1ccdd643e45a90</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 07:39:08</sys_created_on>
+        <sys_id>ccc9abd83bbc0350bc1ccdd643e45ab1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 07:39:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_ccc9abd83bbc0350bc1ccdd643e45a90"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_ccc9abd83bbc0350bc1ccdd643e45a90"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>d8f53e9c3b740350bc1ccdd643e45a78</sys_id>
+        <latest_snapshot>ccc9abd83bbc0350bc1ccdd643e45a90</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch1-03-23-2026_03-31-2026_1137.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=d8f53e9c3b740350bc1ccdd643e45a78^sys_idNOT IN90c9ebd83bbc0350bc1ccdd643e45a3d"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"90c9ebd83bbc0350bc1ccdd643e45a3d","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>d8f53e9c3b740350bc1ccdd643e45a78</plan_id>
+        <snapshot>029f545c3b41c310bc1ccdd643e45a92</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 07:39:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>90c9ebd83bbc0350bc1ccdd643e45a3d</sys_id>
+        <sys_mod_count>23</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 03:55:55</sys_updated_on>
+        <trigger display_value="">e9206f373b340310bc1ccdd643e45adc</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=d8f53e9c3b740350bc1ccdd643e45a78"/>
+</record_update>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="DELETE">
+        <active>true</active>
+        <answer>Risk Event Request</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Risk Event Request</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">a4e1b861bc7032108bb2f58e8d11a100</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-07 23:58:47</sys_created_on>
+        <sys_id>346082103bbccf10bc1ccdd643e45a0b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Risk Event Request</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_wizard_answer_346082103bbccf10bc1ccdd643e45a0b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-07 23:58:47</sys_updated_on>
+        <table/>
+        <target_url>x_1896436_risk_w_0_risk_event_request.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sys_wizard_answer_346082103bbccf10bc1ccdd643e45a0b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer"><sys_wizard_answer action="INSERT_OR_UPDATE"><active>true</active><answer>Risk Event Request</answer><button_label/><dependent_value/><element/><name>Risk Event Request</name><next_question/><order>100</order><payload_name/><question display_value="Task" name="Task">a4e1b861bc7032108bb2f58e8d11a100</question><roles/><script/><sys_class_name>sys_wizard_answer</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-07 23:58:47</sys_created_on><sys_id>346082103bbccf10bc1ccdd643e45a0b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Risk Event Request</sys_name><sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package><sys_policy/><sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope><sys_update_name>sys_wizard_answer_346082103bbccf10bc1ccdd643e45a0b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-07 23:58:47</sys_updated_on><table/><target_url>x_1896436_risk_w_0_risk_event_request.do</target_url><type>1</type></sys_wizard_answer></record_update>]]></payload>
+        <payload_hash>-548576054</payload_hash>
+        <record_name>Risk Event Request</record_name>
+        <reverted_from/>
+        <source>07094a113b100310bc1ccdd643e45ab2</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2026-04-16 06:39:10</sys_created_on>
+        <sys_id>5ed07f103b304350bc1ccdd643e45a29</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19d9503d6b00000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Answer</type>
+        <update_guid>1ed07f10d93043508d4c0f726eebe629</update_guid>
+        <update_guid_history>1ed07f10d93043508d4c0f726eebe629:-548576054</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 08:10:09</sys_created_on>
+        <sys_db_object display_value="" name="sys_wizard_answer">sys_wizard_answer</sys_db_object>
+        <sys_id>2106b6704e6544d2848497d493ef0a24</sys_id>
+        <sys_metadata>346082103bbccf10bc1ccdd643e45a0b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Risk Event Request</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent display_value="Task">a4e1b861bc7032108bb2f58e8d11a100</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sys_wizard_answer_346082103bbccf10bc1ccdd643e45a0b</sys_update_name>
+        <sys_update_version display_value="sys_wizard_answer_346082103bbccf10bc1ccdd643e45a0b">5ed07f103b304350bc1ccdd643e45a29</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 08:10:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="DELETE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Record Default copy">b396f5b33b24cb10bc1ccdd643e45a20</macroponent>
+        <name>Reload overview state</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+
+    const payload = event.payload || {};
+
+    if (payload.selectedTabLabel !== 'Overview') {
+        return;
+    }
+    console.log("called");
+     // reload
+    api.data.look_up_u_risk_record.execute();
+
+    // รอ tick นึงให้ data update
+    setTimeout(() => {
+
+        const state =
+            api.data.look_up_u_risk_record?.output?.state ||
+            api.data.look_up_u_risk_record?.value?.state ||
+            api.data.look_up_u_risk_record?.output?.result?.state;
+
+        console.log('STATE = ', state);
+
+        api.setState('riskState', state);
+
+    }, 500);
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 04:16:45</sys_created_on>
+        <sys_id>5a0d93bb3bf00310bc1ccdd643e45a08</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Reload overview state</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_ux_client_script_5a0d93bb3bf00310bc1ccdd643e45a08</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:42:42</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sys_ux_client_script_5a0d93bb3bf00310bc1ccdd643e45a08</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ux_client_script"&gt;&lt;sys_ux_client_script action="INSERT_OR_UPDATE"&gt;&lt;controller_preset/&gt;&lt;includes/&gt;&lt;macroponent display_value="Record Default copy"&gt;b396f5b33b24cb10bc1ccdd643e45a20&lt;/macroponent&gt;&lt;name&gt;Reload overview state&lt;/name&gt;&lt;preset/&gt;&lt;required_translations&gt;[]&lt;/required_translations&gt;&lt;script&gt;&lt;![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+
+    const payload = event.payload || {};
+
+    if (payload.selectedTabLabel !== 'Overview') {
+        return;
+    }
+    console.log("called");
+     // reload
+    api.data.look_up_u_risk_record.execute();
+
+    // รอ tick นึงให้ data update
+    setTimeout(() =&gt; {
+
+        const state =
+            api.data.look_up_u_risk_record?.output?.state ||
+            api.data.look_up_u_risk_record?.value?.state ||
+            api.data.look_up_u_risk_record?.output?.result?.state;
+
+        console.log('STATE = ', state);
+
+        api.setState('riskState', state);
+
+    }, 500);
+}]]&gt;&lt;/script&gt;&lt;script_api_version&gt;2.0.0&lt;/script_api_version&gt;&lt;sys_class_name&gt;sys_ux_client_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-19 04:16:45&lt;/sys_created_on&gt;&lt;sys_id&gt;5a0d93bb3bf00310bc1ccdd643e45a08&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_name&gt;Reload overview state&lt;/sys_name&gt;&lt;sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0"&gt;afbde83f3b688b10bc1ccdd643e45a4e&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Risk Workspace"&gt;afbde83f3b688b10bc1ccdd643e45a4e&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ux_client_script_5a0d93bb3bf00310bc1ccdd643e45a08&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-19 04:42:42&lt;/sys_updated_on&gt;&lt;target&gt;macroponent&lt;/target&gt;&lt;type&gt;default&lt;/type&gt;&lt;/sys_ux_client_script&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>433896703</payload_hash>
+        <record_name>Reload overview state</record_name>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 04:42:42</sys_created_on>
+        <sys_id>fada27333bb40310bc1ccdd643e45a12</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e3e8b15ae0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:42:42</sys_updated_on>
+        <type>UX Client Script</type>
+        <update_guid>bada2733ebb403100583957296f59211</update_guid>
+        <update_guid_history>bada2733ebb403100583957296f59211:433896703,26b9e77f13740310074de290f880011c:1593713402,0cb8afbb24740310cc806724c871a7c2:-51638198,fa17a3f77a74031015a9459c3c9532bb:1870561317,e94663774274031033d70a7d50b881e7:-965452883,59556fb399740310e84cb28746378700:-918686357,fae4eb73737403107d8f74d8cf94da04:-1825521687</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 04:53:58</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_client_script">sys_ux_client_script</sys_db_object>
+        <sys_id>9f1e1881f46f4ff89b63c82c981f2b59</sys_id>
+        <sys_metadata>5a0d93bb3bf00310bc1ccdd643e45a08</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reload overview state</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sys_ux_client_script_5a0d93bb3bf00310bc1ccdd643e45a08</sys_update_name>
+        <sys_update_version display_value="sys_ux_client_script_5a0d93bb3bf00310bc1ccdd643e45a08">fada27333bb40310bc1ccdd643e45a12</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:53:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

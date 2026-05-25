@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-07 04:24:34</sys_created_on>
+        <sys_id>4ca371483bf44f10bc1ccdd643e45a6e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1896436_risk_w_0_test_risk.x_1896436_risk_w_0.admin</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_security_acl display_value="x_1896436_risk_w_0_test_risk">f39371483bf44f10bc1ccdd643e45a4a</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_4ca371483bf44f10bc1ccdd643e45a6e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-07 04:24:34</sys_updated_on>
+        <sys_user_role display_value="x_1896436_risk_w_0.admin" name="x_1896436_risk_w_0.admin">77bde83f3b688b10bc1ccdd643e45a98</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sys_security_acl_role_4ca371483bf44f10bc1ccdd643e45a6e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-07 04:24:34</sys_created_on><sys_id>4ca371483bf44f10bc1ccdd643e45a6e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1896436_risk_w_0_test_risk.x_1896436_risk_w_0.admin</sys_name><sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package><sys_policy/><sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope><sys_security_acl display_value="x_1896436_risk_w_0_test_risk">f39371483bf44f10bc1ccdd643e45a4a</sys_security_acl><sys_update_name>sys_security_acl_role_4ca371483bf44f10bc1ccdd643e45a6e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-07 04:24:34</sys_updated_on><sys_user_role display_value="x_1896436_risk_w_0.admin" name="x_1896436_risk_w_0.admin">77bde83f3b688b10bc1ccdd643e45a98</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1022641208</payload_hash>
+        <record_name>x_1896436_risk_w_0_test_risk.x_1896436_risk_w_0.admin</record_name>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-07 04:24:34</sys_created_on>
+        <sys_id>0ca371483bf44f10bc1ccdd643e45a78</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e00ae28c30000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-07 04:24:34</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>c8a37148c7f44f10db397fad27e46977</update_guid>
+        <update_guid_history>c8a37148c7f44f10db397fad27e46977:-1022641208</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1896436_risk_w_0_test_risk.x_1896436_risk_w_0.admin">ede0b3503b304350bc1ccdd643e45a39</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 08:10:22</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>0f25e4f8d63e44ee81357c3825c4bdb9</sys_id>
+        <sys_metadata>4ca371483bf44f10bc1ccdd643e45a6e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1896436_risk_w_0_test_risk.x_1896436_risk_w_0.admin</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent display_value="">f39371483bf44f10bc1ccdd643e45a4a</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_4ca371483bf44f10bc1ccdd643e45a6e</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_4ca371483bf44f10bc1ccdd643e45a6e">0ca371483bf44f10bc1ccdd643e45a78</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 08:10:22</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

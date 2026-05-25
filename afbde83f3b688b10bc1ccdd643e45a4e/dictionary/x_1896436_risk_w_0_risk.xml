@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="356feb593b744310bc1ccdd643e45a19" label="Risk" max_length="40" name="x_1896436_risk_w_0_risk" type="collection">
+        <element label="Risk Event" max_length="32" name="risk_event" reference="x_1896436_risk_w_0_u_risk_event" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="Title" max_length="1024" name="title" type="string"/>
+        <element label="Description" max_length="2048" name="description" type="string"/>
+        <element label="Risk Template" max_length="32" name="risk_template" reference="x_1896436_risk_w_0_risk_task_template" type="reference"/>
+        <index name="index">
+            <element name="risk_event"/>
+        </index>
+        <index name="index2">
+            <element name="risk_template"/>
+        </index>
+        <index name="index3">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

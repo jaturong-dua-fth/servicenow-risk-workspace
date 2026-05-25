@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_1896436_risk_w_0_u_risk_event" version="2" view="">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="U Risk Event - Default view" name="x_1896436_risk_w_0_u_risk_event" related_list="NULL" sys_domain="global" view="Default view">d016d2a43b058710bc1ccdd643e45afc</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>REL:fd6983613b74c310bc1ccdd643e45ae4</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 06:27:43</sys_created_on>
+            <sys_id>e416d2a43b058710bc1ccdd643e45afd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 06:27:43</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="U Risk Event - Default view" name="x_1896436_risk_w_0_u_risk_event" related_list="NULL" sys_domain="global" view="Default view">d016d2a43b058710bc1ccdd643e45afc</list_id>
+            <order_by/>
+            <position>1</position>
+            <related_list>REL:1d8758ac3bb44350bc1ccdd643e45af7</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 06:27:43</sys_created_on>
+            <sys_id>6c16d2a43b058710bc1ccdd643e45afd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 06:27:43</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="U Risk Event - Default view" name="x_1896436_risk_w_0_u_risk_event" related_list="NULL" sys_domain="global" view="Default view">d016d2a43b058710bc1ccdd643e45afc</list_id>
+            <order_by/>
+            <position>2</position>
+            <related_list>REL:f32a40e43b344350bc1ccdd643e45a97</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 06:27:43</sys_created_on>
+            <sys_id>e016d2a43b058710bc1ccdd643e45afe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 06:27:43</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>U Risk Event - Default view</calculated_name>
+            <filter/>
+            <name>x_1896436_risk_w_0_u_risk_event</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 06:27:42</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d016d2a43b058710bc1ccdd643e45afc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>U Risk Event - Default view</sys_name>
+            <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+            <sys_update_name>sys_ui_related_x_1896436_risk_w_0_u_risk_event_null</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 06:27:42</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>

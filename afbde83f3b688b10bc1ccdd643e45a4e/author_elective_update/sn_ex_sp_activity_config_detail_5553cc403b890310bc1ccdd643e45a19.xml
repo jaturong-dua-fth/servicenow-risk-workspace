@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_ex_sp_activity_config_detail">
+    <sn_ex_sp_activity_config_detail action="DELETE">
+        <action_group_record/>
+        <active>true</active>
+        <activity_configuration display_value="Occurrence">d94204cc3b490310bc1ccdd643e45a51</activity_configuration>
+        <badge/>
+        <badge_color/>
+        <card_mapping_script/>
+        <conditions table="x_1896436_risk_w_0_u_risk_event">opened_byDYNAMIC90d1921e5f510100a9ad2572f2b477fe^EQ<item endquery="false" field="opened_by" goto="false" newquery="false" operator="DYNAMIC" or="false" value="90d1921e5f510100a9ad2572f2b477fe"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </conditions>
+        <description/>
+        <external_link/>
+        <field_1/>
+        <field_2/>
+        <image/>
+        <internal_link/>
+        <list_view_mapping>BASIC</list_view_mapping>
+        <order>100</order>
+        <sys_class_name>sn_ex_sp_activity_config_detail</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 06:30:41</sys_created_on>
+        <sys_id>5553cc403b890310bc1ccdd643e45a19</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sn_ex_sp_activity_config_detail_5553cc403b890310bc1ccdd643e45a19</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 06:30:41</sys_updated_on>
+        <table>x_1896436_risk_w_0_u_risk_event</table>
+        <target_page/>
+        <title/>
+    </sn_ex_sp_activity_config_detail>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sn_ex_sp_activity_config_detail_5553cc403b890310bc1ccdd643e45a19</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_ex_sp_activity_config_detail"><sn_ex_sp_activity_config_detail action="INSERT_OR_UPDATE"><action_group_record/><active>true</active><activity_configuration display_value="Occurrence">d94204cc3b490310bc1ccdd643e45a51</activity_configuration><badge/><badge_color/><card_mapping_script/><conditions table="x_1896436_risk_w_0_u_risk_event">opened_byDYNAMIC90d1921e5f510100a9ad2572f2b477fe^EQ<item endquery="false" field="opened_by" goto="false" newquery="false" operator="DYNAMIC" or="false" value="90d1921e5f510100a9ad2572f2b477fe"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></conditions><description/><external_link/><field_1/><field_2/><image/><internal_link/><list_view_mapping>BASIC</list_view_mapping><order>100</order><sys_class_name>sn_ex_sp_activity_config_detail</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-19 06:30:41</sys_created_on><sys_id>5553cc403b890310bc1ccdd643e45a19</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package><sys_policy/><sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope><sys_update_name>sn_ex_sp_activity_config_detail_5553cc403b890310bc1ccdd643e45a19</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-19 06:30:41</sys_updated_on><table>x_1896436_risk_w_0_u_risk_event</table><target_page/><title/></sn_ex_sp_activity_config_detail></record_update>]]></payload>
+        <payload_hash>-716242361</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 06:30:42</sys_created_on>
+        <sys_id>7c9348403b890310bc1ccdd643e45a9f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e3eedf4e40000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 06:30:42</sys_updated_on>
+        <type>Activity Configuration Detail</type>
+        <update_guid>3c93484012890310c95de81908d8629e</update_guid>
+        <update_guid_history>3c93484012890310c95de81908d8629e:-716242361</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">623018cc3bc90310bc1ccdd643e45a8e</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 07:26:02</sys_created_on>
+        <sys_db_object display_value="" name="sn_ex_sp_activity_config_detail">sn_ex_sp_activity_config_detail</sys_db_object>
+        <sys_id>00fb9db05c8b40fe815dc6dd0df06261</sys_id>
+        <sys_metadata>5553cc403b890310bc1ccdd643e45a19</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sn_ex_sp_activity_config_detail_5553cc403b890310bc1ccdd643e45a19</sys_update_name>
+        <sys_update_version display_value="sn_ex_sp_activity_config_detail_5553cc403b890310bc1ccdd643e45a19">7c9348403b890310bc1ccdd643e45a9f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 07:26:02</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

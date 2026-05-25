@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Details" section_id="29c4312c3b8d4710bc1ccdd643e45ae3" sys_domain="global" table="x_1896436_risk_w_0_u_risk_event" version="3" view="User_form">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_department</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:03</sys_created_on>
+            <sys_id>82ad75283b018710bc1ccdd643e45a6f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:03</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_place_of_discover</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:03</sys_created_on>
+            <sys_id>caad75283b018710bc1ccdd643e45a70</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:03</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_effected_to</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:03</sys_created_on>
+            <sys_id>5aad75283b018710bc1ccdd643e45a71</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:03</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_occurrence_type</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:03</sys_created_on>
+            <sys_id>d6ad75283b018710bc1ccdd643e45a72</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:03</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_sentinel_event</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:04</sys_created_on>
+            <sys_id>56ad75283b018710bc1ccdd643e45a73</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_risk_domain_level_1</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:04</sys_created_on>
+            <sys_id>d2ad75283b018710bc1ccdd643e45a74</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_risk_domain_level_3</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:04</sys_created_on>
+            <sys_id>52ad75283b018710bc1ccdd643e45a75</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:04</sys_created_on>
+            <sys_id>dead75283b018710bc1ccdd643e45a75</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:04</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_sys_created_on</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:04</sys_created_on>
+            <sys_id>6ead75283b018710bc1ccdd643e45a76</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_discovered_on</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:04</sys_created_on>
+            <sys_id>eaad75283b018710bc1ccdd643e45a77</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_hn_number</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:05</sys_created_on>
+            <sys_id>6aad75283b018710bc1ccdd643e45a78</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:05</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_feedback_channel</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:05</sys_created_on>
+            <sys_id>2aad75283b018710bc1ccdd643e45ad0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:05</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_ipsg</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:05</sys_created_on>
+            <sys_id>a6ad75283b018710bc1ccdd643e45ad1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:05</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_risk_domain_level_2</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:05</sys_created_on>
+            <sys_id>26ad75283b018710bc1ccdd643e45ad2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:05</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:05</sys_created_on>
+            <sys_id>a2ad75283b018710bc1ccdd643e45ad3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:05</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>title</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:05</sys_created_on>
+            <sys_id>22ad75283b018710bc1ccdd643e45ad4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:05</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:05</sys_created_on>
+            <sys_id>aead75283b018710bc1ccdd643e45ad4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:05</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_prevention_guideline</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:05</sys_created_on>
+            <sys_id>2ead75283b018710bc1ccdd643e45ad5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:05</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:05</sys_created_on>
+            <sys_id>aaad75283b018710bc1ccdd643e45ad6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:05</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_impact</element>
+            <position>19</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:06</sys_created_on>
+            <sys_id>3aad75283b018710bc1ccdd643e45ad7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>20</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:06</sys_created_on>
+            <sys_id>b6ad75283b018710bc1ccdd643e45ad8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:06</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_severity</element>
+            <position>21</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:41:06</sys_created_on>
+            <sys_id>36ad75283b018710bc1ccdd643e45ad9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1896436_risk_w_0_u_risk_event" sys_domain="global" view="70c4312c3b8d4710bc1ccdd643e45a76">29c4312c3b8d4710bc1ccdd643e45ae3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:41:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Details</caption>
+            <header>false</header>
+            <name>x_1896436_risk_w_0_u_risk_event</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-21 04:02:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>29c4312c3b8d4710bc1ccdd643e45ae3</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_name>x_1896436_risk_w_0_u_risk_event</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+            <sys_update_name>sys_ui_section_29c4312c3b8d4710bc1ccdd643e45ae3</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-21 04:40:51</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="User form" name="User_form">70c4312c3b8d4710bc1ccdd643e45a76</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

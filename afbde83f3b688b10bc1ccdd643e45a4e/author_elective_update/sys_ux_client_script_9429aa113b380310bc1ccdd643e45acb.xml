@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="DELETE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="form default">3fccba943bf40350bc1ccdd643e45a7e</macroponent>
+        <name>input_2/now_default/value</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+	return api.state.formData.u_hn_number == "HN0001" ? "สมชาย สายลม" : "สมหญิง จริงใจ";
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 07:54:16</sys_created_on>
+        <sys_id>9429aa113b380310bc1ccdd643e45acb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>input_2/now_default/value</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_update_name>sys_ux_client_script_9429aa113b380310bc1ccdd643e45acb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 07:54:16</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</application>
+        <file_path/>
+        <instance_id>00f607df478bae5021f3e676706d43b0</instance_id>
+        <instance_name>dev352312</instance_name>
+        <name>sys_ux_client_script_9429aa113b380310bc1ccdd643e45acb</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ux_client_script"&gt;&lt;sys_ux_client_script action="INSERT_OR_UPDATE"&gt;&lt;controller_preset/&gt;&lt;includes/&gt;&lt;macroponent display_value="form default"&gt;3fccba943bf40350bc1ccdd643e45a7e&lt;/macroponent&gt;&lt;name&gt;input_2/now_default/value&lt;/name&gt;&lt;preset/&gt;&lt;required_translations&gt;[]&lt;/required_translations&gt;&lt;script&gt;&lt;![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+	return api.state.formData.u_hn_number == "HN0001" ? "สมชาย สายลม" : "สมหญิง จริงใจ";
+}]]&gt;&lt;/script&gt;&lt;script_api_version&gt;2.0.0&lt;/script_api_version&gt;&lt;sys_class_name&gt;sys_ux_client_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-11 07:54:16&lt;/sys_created_on&gt;&lt;sys_id&gt;9429aa113b380310bc1ccdd643e45acb&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;input_2/now_default/value&lt;/sys_name&gt;&lt;sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0"&gt;afbde83f3b688b10bc1ccdd643e45a4e&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Risk Workspace"&gt;afbde83f3b688b10bc1ccdd643e45a4e&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ux_client_script_9429aa113b380310bc1ccdd643e45acb&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-11 07:54:16&lt;/sys_updated_on&gt;&lt;target&gt;macroponent&lt;/target&gt;&lt;type&gt;transform&lt;/type&gt;&lt;/sys_ux_client_script&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1004123637</payload_hash>
+        <record_name>input_2/now_default/value</record_name>
+        <reverted_from/>
+        <source>a7bde83f3b688b10bc1ccdd643e45a91</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 07:54:16</sys_created_on>
+        <sys_id>c7f94bd13bbc0310bc1ccdd643e45acd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e1607973e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 07:54:16</sys_updated_on>
+        <type>UX Client Script</type>
+        <update_guid>87f94bd1debc03106153161f292b35cc</update_guid>
+        <update_guid_history>87f94bd1debc03106153161f292b35cc:-1004123637</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 08:07:09</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_client_script">sys_ux_client_script</sys_db_object>
+        <sys_id>19610104bae64fcc87ce1371a1930071</sys_id>
+        <sys_metadata>9429aa113b380310bc1ccdd643e45acb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>input_2/now_default/value</sys_name>
+        <sys_package display_value="Risk Workspace" source="x_1896436_risk_w_0">afbde83f3b688b10bc1ccdd643e45a4e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Risk Workspace">afbde83f3b688b10bc1ccdd643e45a4e</sys_scope>
+        <sys_scope_delete display_value="">7c51bb1425704a64ad15f5783c2ae301</sys_scope_delete>
+        <sys_update_name>sys_ux_client_script_9429aa113b380310bc1ccdd643e45acb</sys_update_name>
+        <sys_update_version display_value="sys_ux_client_script_9429aa113b380310bc1ccdd643e45acb">c7f94bd13bbc0310bc1ccdd643e45acd</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 08:07:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
